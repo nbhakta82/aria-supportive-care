@@ -2,6 +2,13 @@
 
 ## Not released yet
 
+- **Every box in the methotrexate pathway is sized to its text.** A check now fails on a loose or cramped box.
+- **Three items from the team's draft added:** the "No" answer to the opening question, lower glucarpidase doses where supply is limited, and ARIA's Fluid Calculations Care Tool.
+- What a reader is told differently: patients not receiving high-dose methotrexate are sent to other pathways (draft wording, not the CPR's); where glucarpidase is scarce, that lower doses (as low as 10 units/kg) have been used.
+- A copy of the page in St. Jude Sans can be built locally.
+
+## 0.1.1, December 2026
+
 - **Looks more like ARIA's four pathways:** the drawing stands straight on the grey (no white card); no bullets; a box keeps its shadow under the mouse; no pop-up hints; only titled cards are clickable; ARIA's tab arrow, tab icons, button styles and title size; white text card.
 - **About half the words** in the methotrexate pathway (947 to about 510). The detail that left the drawing is in the tabs. The CPR's flowchart outcomes are now titled cards.
 - On a phone the whole drawing is scaled to the screen, as on ARIA.

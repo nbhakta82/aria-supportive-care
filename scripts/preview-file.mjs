@@ -41,7 +41,17 @@ html = html.replace('</body>', () => `<script type="module">${js}</script>\n</bo
 const left = html.match(/(?:src|href)="\.?\/assets\/[^"]+"/)
 if (left) throw new Error(`The file still needs ${left[0]}`)
 
+// St. Jude Sans is licensed: it is never in this repository or a release. With ARIA_FONTS=<folder holding
+// ARIA's font files> a second copy is written for viewing on this computer only, in ARIA's own lettering.
+let name = 'ARIA-supportive-care.html'
+if (process.env.ARIA_FONTS) {
+  const faces = [['regular', 400], ['regular-italic', 400, 'italic'], ['book', 600], ['medium', 700], ['bold', 800]]
+    .map(([file, weight, style = 'normal']) => `@font-face{font-family:'St. Jude Sans';font-weight:${weight};font-style:${style};src:url(${data(`${process.env.ARIA_FONTS}/sjs-${file}.woff2`, 'font/woff2')}) format('woff2')}`)
+  html = html.replace('</head>', () => `<style>${faces.join('')}</style>\n</head>`)
+  name = 'ARIA-supportive-care-with-StJude-font.html'
+}
+
 mkdirSync(out, { recursive: true })
-writeFileSync(`${out}/ARIA-supportive-care.html`, html)
+writeFileSync(`${out}/${name}`, html)
 rmSync(work, { recursive: true, force: true })
-console.log(`${out}/ARIA-supportive-care.html written (${Math.round(html.length / 1024)} kB)`)
+console.log(`${out}/${name} written (${Math.round(html.length / 1024)} kB)`)
