@@ -15,6 +15,8 @@ This project is private, so it has no public website like the [disease pages](ht
 | Topic | Stage | Guideline (CPR) | Open it (after `npm run dev`) | Questions for experts |
 |---|---|---|---|---|
 | Methotrexate-related nephrotoxicity | Pathway and text, draft, not reviewed | 1.6, October 2026 | [Open](http://localhost:5173/#/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity) | 1 to 11 |
+| Pancreatitis | Pathway and text, draft, not reviewed | 1.6, September 2026 | [Open](http://localhost:5173/#/care-book/supportive-care/topics/pancreatitis) | 12 to 29 |
+| Sepsis | Pathway and text, draft, not reviewed | 1.6, June 2026 | [Open](http://localhost:5173/#/care-book/supportive-care/topics/sepsis) | 30 to 44 |
 
 In the one-file preview the same addresses work: add everything from `#/` on to the file's address. A test checks this table against the topics.
 
@@ -59,7 +61,7 @@ Both formats use the same documents, so a topic moves from text to graphical wit
 | [Add a topic](docs/ADD-A-TOPIC.md) | **What the topic team sends:** the CPR as PDF and Word, and whether global review is done |
 | [Pathway design](docs/PATHWAY-DESIGN.md) | The rules of the graphical format and the choices made for methotrexate |
 | [Questions for experts](docs/QUESTIONS.md) | How open points are asked and answered |
-| [Compare with ARIA](docs/COMPARE-WITH-ARIA.md) | Page by page against the running ARIA Guide, required for every new topic: [methotrexate](docs/aria-comparison/METH_SUPP.md) |
+| [Compare with ARIA](docs/COMPARE-WITH-ARIA.md) | Page by page against the running ARIA Guide, required for every new topic: [methotrexate](docs/aria-comparison/METH_SUPP.md), [pancreatitis](docs/aria-comparison/PANC_SUPP.md), [sepsis](docs/aria-comparison/SEPSIS_SUPP.md) |
 | [Redesign options](docs/UI-PROPOSALS.md) | Options for the director to decide, with clickable mock-ups |
 | [Fixed rules](RULES.md), [version control](docs/VERSION-CONTROL.md) | What does not change without Nickhill; releases; going back |
 | [AGENTS.md](AGENTS.md) | Rules for AI agents |

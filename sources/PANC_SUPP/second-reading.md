@@ -1,0 +1,10 @@
+# Second reading of the pancreatitis pathway (rule R8)
+
+27 December 2026. Designed by Claude Fable 5.2 from CPR 1.6 only; checked and built by Claude; read box by box and line by line against the CPR by GPT 6.2 Sol, which did not see the reasons of either. Text and data only. **Not reviewed by a clinician.**
+
+- **First pass** (33 boxes, 30 lines): 5 to fix, 8 to improve. Fixed: oral feeding does not wait for enzymes; NJ is reserved for those who do not tolerate oral or NG feeding; "only documented infection" left the general medicines card, because page 18 also allows strong suspicion (question for experts); enzymes need not be normal within 72 hours in mild Grade 3; imaging leads to the necrosis card only "if pancreatic necrosis"; **asparaginase no longer hangs on the question about imaging.**
+- **Second pass** (redrawn and shortened): 3 to fix. Monitoring adjusted to clinical status; early enteral feeding with the CPR's conditions; fluids and monitoring run side by side.
+- **Third pass** (final): one box, necrosis (purpose of the needle aspiration, signs of ileus), corrected. "If no contraindications" for early enteral feeding was not adopted: page 18 does not say it.
+- **Closing check** after the last edits: no error left.
+- Not adopted: the abbreviations CT and MRI are not spelled out. The two ultrasound sentences stand under ARP Monitoring, where page 21 has them, although the text speaks of progression to CP.
+- The words "together, as each applies", "Criteria for AP not met" and "Continue monitoring" are not the CPR's; their boxes say so.

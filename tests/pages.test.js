@@ -86,6 +86,12 @@ test.each(TOPICS)('from $name every other topic is one step away', async (t) => 
   wrapper.unmount()
 })
 
+test('bullets of a fourth level are shown', async () => {
+  const { wrapper } = await open(`${BASE}/topics/sepsis/nutrition`)
+  expect(wrapper.find('.ag-content li li li li').text()).toContain('Escalating or high-dose vasoactive support')
+  wrapper.unmount()
+})
+
 test('an unknown topic or part says so instead of showing something else', async () => {
   const { wrapper, router } = await open(`${BASE}/topics/no-such-topic`)
   expect(wrapper.text()).toContain('No page for this topic')

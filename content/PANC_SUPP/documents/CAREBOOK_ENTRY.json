@@ -1,0 +1,46 @@
+{
+ "_id": "CAREBOOK_ENTRY",
+ "carebook_val": {
+  "itemCode": "PANC_SUPP",
+  "itemName": "Pancreatitis",
+  "isDataAvailable": "true",
+  "tabOrder": "SUPP2,SUPP3,SUPP7,SUPP5,SUPP6"
+ },
+ "carebook_tabs_val": [
+  {
+   "subMenu": "Diagnosis",
+   "subMenuCode": "SUPP2",
+   "tabSno": "2",
+   "display": "Visible",
+   "itemCodeMapList": "PANC_SUPP"
+  },
+  {
+   "subMenu": "Prevention & Prophylaxis",
+   "subMenuCode": "SUPP3",
+   "tabSno": "3",
+   "display": "Visible",
+   "itemCodeMapList": "PANC_SUPP"
+  },
+  {
+   "subMenu": "Management",
+   "subMenuCode": "SUPP7",
+   "tabSno": "4",
+   "display": "Visible",
+   "itemCodeMapList": "PANC_SUPP"
+  },
+  {
+   "subMenu": "Monitoring & Assessment",
+   "subMenuCode": "SUPP5",
+   "tabSno": "5",
+   "display": "Visible",
+   "itemCodeMapList": "PANC_SUPP"
+  },
+  {
+   "subMenu": "Resources",
+   "subMenuCode": "SUPP6",
+   "tabSno": "6",
+   "display": "Visible",
+   "itemCodeMapList": "PANC_SUPP"
+  }
+ ]
+}

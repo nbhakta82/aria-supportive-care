@@ -1,0 +1,881 @@
+{
+ "meta": {
+  "topic": "Pancreatitis",
+  "status": "DRAFT - not clinically reviewed. Open questions for the experts are in work/design-PANC_SUPP.md.",
+  "sourceOfTruth": "ARIA Guide Pancreatitits CPR_v1.6 LW 5 NOV 2026.pdf (Version 1.6, September 2026). Page numbers are PDF pages.",
+  "rootId": "Pancreatitis_Sep2026",
+  "title": "Pancreatitis clinical pathway",
+  "description": "For children with cancer and suspected pancreatitis: the criteria for acute pancreatitis, fluids by hemodynamic compromise, monitoring with nutrition, analgesia and medications to avoid, imaging and pancreatic necrosis on deterioration, reintroduction of asparaginase by grade, and cards for acute recurrent and chronic pancreatitis."
+ },
+ "width": 1222,
+ "nodes": [
+  {
+   "id": "NODE_DECISION_Criteria for acute pancreatitis",
+   "kind": "decision",
+   "title": [
+    "At least 2 of 3:",
+    "abdominal pain,",
+    "serum lipase or amylase",
+    "≥3 times ULN,",
+    "AP on imaging?"
+   ],
+   "cx": 755,
+   "y": 5,
+   "source": "p.12: \"Use the following criteria to diagnose AP\"; \"At least two of the following symptoms:\"; \"Abdominal pain\"; \"Serum lipase or serum amylase ≥3 times the upper limit of normal (ULN)\"; \"Characteristic findings of AP with imaging\""
+  },
+  {
+   "id": "NODE_OVERVIEW_Pancreatitis",
+   "kind": "title",
+   "title": [
+    "Pancreatitis"
+   ],
+   "opens": "OVERVIEW",
+   "x": 15,
+   "w": 230,
+   "h": 66,
+   "middle": "NODE_DECISION_Criteria for acute pancreatitis",
+   "source": "p.11: \"Pancreatitis refers to inflammation of the pancreas which can be acute or chronic.\""
+  },
+  {
+   "id": "NODE_DIAGNOSISAP_Suspected acute pancreatitis",
+   "kind": "section",
+   "title": [
+    "Suspected Acute",
+    "Pancreatitis"
+   ],
+   "text": [
+    "Measure both lipase and amylase.",
+    "First-line imaging: transabdominal ultrasonography.",
+    "Clinical deterioration, complicated case or suspected pancreatic necrosis: abdominal CT or MRI with contrast."
+   ],
+   "opens": "DIAGNOSISAP",
+   "x": 285,
+   "w": 330,
+   "h": 66,
+   "middle": "NODE_DECISION_Criteria for acute pancreatitis",
+   "source": "p.12: \"Assess for the following symptoms, which are suggestive of AP\"; \"Diffuse, epigastric, persistent or minimally easing abdominal pain\"; \"It is important to measure both lipase and amylase.\"; \"Use transabdominal ultrasonography as first-line imaging.\"; \"Use abdominal CT or MRI with contrast in patients with clinical deterioration, complicated cases, or suspected pancreatic necrosis.\""
+  },
+  {
+   "id": "NODE_ASPARAGINASE_Criteria not met",
+   "kind": "section",
+   "title": [
+    "Criteria for AP Not Met"
+   ],
+   "text": [
+    "On asparaginase with enzyme elevation or radiographic findings only (asymptomatic, Grade 2): hold asparaginase until amylase/lipase return to normal and/or the other signs subside, then resume.",
+    "",
+    "Before re-exposure, consider the anti-leukemic benefit. Pseudocysts: should not be re-exposed."
+   ],
+   "opens": "ASPARAGINASE",
+   "x": 905,
+   "w": 302,
+   "h": 46,
+   "middle": "NODE_DECISION_Criteria for acute pancreatitis",
+   "source": "p.20: \"For asymptomatic (Grade 2) pancreatitis (enzyme elevation or radiographic findings only)\"; \"Hold asparaginase until amylase/lipase return to normal and/or the other signs subside, and then resume.\"; \"Consider the anticipated anti-leukemic benefit of completing asparaginase treatment prior to re-exposure to asparaginase following pancreatitis.\"; \"Patients with the presence of pseudocysts should not be re-exposed.\" The heading is not guideline wording. Basis, p.12: \"Use the following criteria to diagnose AP\""
+  },
+  {
+   "id": "NODE_RISK_Risk stratification",
+   "kind": "section",
+   "title": [
+    "Risk Stratification"
+   ],
+   "text": [
+    "No pediatric-specific prognostic system can be recommended."
+   ],
+   "opens": "RISK",
+   "x": 15,
+   "w": 230,
+   "under": [
+    "NODE_OVERVIEW_Pancreatitis"
+   ],
+   "gap": 24,
+   "source": "p.14: \"There are no pediatric-specific prognostic systems that can be recommended.\""
+  },
+  {
+   "id": "NODE_DECISION_Hemodynamic compromise",
+   "kind": "decision",
+   "title": [
+    "Hemodynamic",
+    "compromise?"
+   ],
+   "cx": 755,
+   "under": [
+    "NODE_DECISION_Criteria for acute pancreatitis",
+    "NODE_DIAGNOSISAP_Suspected acute pancreatitis"
+   ],
+   "gap": 50,
+   "source": "p.15: \"Administer a 10-20 mL/kg bolus in patients with hemodynamic compromise.\"; \"for patients with hemodynamic compromise\""
+  },
+  {
+   "id": "NODE_FLUIDS_Fluid replacement",
+   "kind": "section",
+   "title": [
+    "Fluid Replacement"
+   ],
+   "text": [
+    "Crystalloids as initial fluid replacement: Lactated Ringers or sodium chloride 0.9%."
+   ],
+   "opens": "FLUIDS",
+   "x": 285,
+   "w": 330,
+   "middle": "NODE_DECISION_Hemodynamic compromise",
+   "source": "p.15: \"Use crystalloids as initial fluid replacement therapy:\"; \"Lactated Ringers or sodium chloride 0.9%\""
+  },
+  {
+   "id": "NODE_FLUIDS_Hemodynamic compromise",
+   "kind": "section",
+   "title": [
+    "Hemodynamic Compromise"
+   ],
+   "text": [
+    "10-20 mL/kg bolus. Not stabilized after the initial bolus: see the ARIA sepsis recommendations.",
+    "",
+    "Early, aggressive fluids at 1.5-2 times maintenance rate in the first 24-48 hours."
+   ],
+   "opens": "FLUIDS",
+   "x": 895,
+   "w": 312,
+   "middle": "NODE_DECISION_Hemodynamic compromise",
+   "source": "p.15: \"Administer a 10-20 mL/kg bolus in patients with hemodynamic compromise.\"; \"Use early, aggressive fluid management at a rate of 1.5-2 times maintenance rate in the first 24-48 hours for patients with hemodynamic compromise.\"; \"If patients do not stabilize following initial bolus, refer to the ARIA Guide Sepsis and Septic Shock Clinical Practice Recommendations as needed to stabilize patients.\""
+  },
+  {
+   "id": "NODE_NOTE_Acute management",
+   "kind": "note",
+   "align": "center",
+   "text": [
+    "Acute management: together, as each applies"
+   ],
+   "w": 290,
+   "cx": 755,
+   "under": [
+    "NODE_DECISION_Hemodynamic compromise"
+   ],
+   "gap": 56,
+   "source": "An arrangement, not guideline wording. p.15 to p.20 list these parts of the management of acute pancreatitis side by side."
+  },
+  {
+   "id": "NODE_MONITORAP_Monitoring",
+   "kind": "section",
+   "title": [
+    "Monitoring"
+   ],
+   "text": [
+    "First 48 hours: vital signs every 4 hours (inpatient ward or aggressive hydration), adjusted to clinical status; screen routinely for acute kidney injury.",
+    "",
+    "Abnormal vital signs or labs: nephrologist assessment."
+   ],
+   "opens": "MONITORAP",
+   "x": 15,
+   "w": 150,
+   "h": 66,
+   "under": [
+    "NODE_NOTE_Acute management",
+    "NODE_FLUIDS_Hemodynamic compromise",
+    "NODE_RISK_Risk stratification"
+   ],
+   "gap": 44,
+   "source": "p.20: \"Obtain vital signs (oxygen saturation, blood pressure and respiratory rate) every 4 hours for the first 48 hours for patients admitted to inpatient wards or receiving aggressive hydration.\"; \"Screen for acute kidney injury (blood urea nitrogen, creatinine, and urine output) routinely in the first 48 hours.\"; \"Abnormal vital signs or laboratory studies should prompt nephrologist assessment.\" p.20: \"Adjust frequency based on clinical status.\" p.20: \"Adjust frequency based on clinical status.\""
+  },
+  {
+   "id": "NODE_NUTRITION_Nutrition",
+   "kind": "section",
+   "title": [
+    "Nutrition"
+   ],
+   "text": [
+    "Mild AP: oral feeding as soon as tolerated, within the first 24-48 hours, even with systemic inflammation and before amylase/lipase decrease.",
+    "Severe AP: consider withholding enteral nutrition until severe symptoms resolve, with gastroenterologist guidance.",
+    "",
+    "Adequate oral feeding not tolerated within the first 72 hours and no contraindications for gut feeding (severe AP): NG tube; reserve NJ if oral or NG is not tolerated.",
+    "Enteral not tolerated and more nutrition necessary: total parenteral nutrition, if available.",
+    "Pancreatic laceration, fracture or duct disruption: stop oral/enteral nutrition."
+   ],
+   "opens": "NUTRITION",
+   "x": 177,
+   "w": 408,
+   "h": 66,
+   "under": [
+    "NODE_NOTE_Acute management",
+    "NODE_FLUIDS_Hemodynamic compromise",
+    "NODE_RISK_Risk stratification"
+   ],
+   "gap": 44,
+   "source": "p.15: \"Start oral feeding as soon as tolerated for mild AP, within the first 24-48 hours\"; \"For patients with severe AP, consider withholding enteral nutrition until severe symptoms have resolved, with guidance from a gastroenterologist.\"; \"Start enteral tube feeding via nasogastric (NG) or nasojejunal (NJ) tubes if adequate oral feeding is not tolerated within the first 72 hours and there are no contraindications for gut feeding (severe AP).\"; p.16: \"If enteral nutrition is not tolerated and additional nutrition is necessary, start total/complete parenteral nutrition, if available.\" p.15: \"Stop oral/enteral nutrition in cases of pancreatic laceration, fracture, or duct disruption.\" p.15: \"in the presence of systemic inflammation and before amylase and/or lipase values have decreased.\"; \"Reserve NJ tube feeding for those unable to tolerate oral or NG tube feeding.\""
+  },
+  {
+   "id": "NODE_ANALGESIA_Analgesia",
+   "kind": "section",
+   "title": [
+    "Analgesia"
+   ],
+   "text": [
+    "Mild pain: paracetamol (acetaminophen); consider contraindications if immunosuppressed and/or thrombocytopenic.",
+    "Not controlled: opioids.",
+    "Moderate or severe pain: strong opioids.",
+    "Ibuprofen is not recommended for children receiving chemotherapy."
+   ],
+   "opens": "ANALGESIA",
+   "x": 597,
+   "w": 210,
+   "h": 66,
+   "under": [
+    "NODE_NOTE_Acute management",
+    "NODE_FLUIDS_Hemodynamic compromise",
+    "NODE_RISK_Risk stratification"
+   ],
+   "gap": 44,
+   "source": "p.16: \"Use paracetamol/acetaminophen for mild pain.\"; \"Ibuprofen is not recommended due to contraindications for children receiving chemotherapy. If adequate pain control is not achieved with paracetamol/acetaminophen alone, use opioids.\"; \"Use strong opioids for moderate or severe pain.\" p.16: \"Consider contraindications for patients who are immunosuppressed and/or thrombocytopenic.\""
+  },
+  {
+   "id": "NODE_AVOID_Medications to avoid",
+   "kind": "section",
+   "title": [
+    "Medications",
+    "to Avoid"
+   ],
+   "text": [
+    "Do not routinely use: prophylactic antibiotics, regardless of severity; antioxidants.",
+    "Do not use: anti-proteases; probiotics.",
+    "",
+    "Antibiotics may be required for concurrent infections, fever, hemodynamic instability or other signs of septic shock."
+   ],
+   "opens": "AVOID",
+   "x": 819,
+   "w": 190,
+   "h": 66,
+   "under": [
+    "NODE_NOTE_Acute management",
+    "NODE_FLUIDS_Hemodynamic compromise",
+    "NODE_RISK_Risk stratification"
+   ],
+   "gap": 44,
+   "source": "p.16: \"Do not routinely use prophylactic antibiotics, regardless of severity.\"; \"Do not routinely use antioxidants for the standard management of AP.\"; \"Do not use anti-proteases.\"; \"Do not use probiotics.\"; \"Consider the use of antibiotics only in cases of documented infected necrosis.\"; \"Antibiotics may be required for concurrent infections or in patients who present with fever, hemodynamic instability or other signs of septic shock.\""
+  },
+  {
+   "id": "NODE_SURGERY_Surgical treatment",
+   "kind": "section",
+   "title": [
+    "Surgical",
+    "Treatment"
+   ],
+   "text": [
+    "Cholelithiasis-associated AP: cholecystectomy is recommended."
+   ],
+   "opens": "SURGERY",
+   "x": 1033,
+   "w": 174,
+   "h": 66,
+   "under": [
+    "NODE_NOTE_Acute management",
+    "NODE_FLUIDS_Hemodynamic compromise",
+    "NODE_RISK_Risk stratification"
+   ],
+   "gap": 44,
+   "source": "p.15: \"Cholecystectomy is recommended for patients with cholelithiasis-associated AP.\""
+  },
+  {
+   "id": "NODE_PSYCHOSOCIAL_Psychosocial assessment",
+   "kind": "section",
+   "title": [
+    "Psychosocial",
+    "Assessment"
+   ],
+   "opens": "PSYCHOSOCIAL",
+   "x": 1033,
+   "w": 174,
+   "h": 66,
+   "under": [
+    "NODE_SURGERY_Surgical treatment"
+   ],
+   "gap": 24,
+   "source": "p.20: \"Early psychosocial assessment and family-centred counselling should be integrated into the treatment approach.\""
+  },
+  {
+   "id": "NODE_DECISION_Deterioration or suspected necrosis",
+   "kind": "decision",
+   "title": [
+    "Clinical",
+    "deterioration,",
+    "complicated case or",
+    "suspected pancreatic",
+    "necrosis?"
+   ],
+   "cx": 110,
+   "under": [
+    "NODE_MONITORAP_Monitoring"
+   ],
+   "gap": 50,
+   "source": "p.12: \"Use abdominal CT or MRI with contrast in patients with clinical deterioration, complicated cases, or suspected pancreatic necrosis.\""
+  },
+  {
+   "id": "NODE_DIAGNOSISAP_CT or MRI with contrast",
+   "kind": "section",
+   "title": [
+    "Abdominal CT or MRI",
+    "with Contrast"
+   ],
+   "opens": "DIAGNOSISAP",
+   "x": 280,
+   "w": 240,
+   "h": 66,
+   "middle": "NODE_DECISION_Deterioration or suspected necrosis",
+   "source": "p.12: \"Use abdominal CT or MRI with contrast in patients with clinical deterioration, complicated cases, or suspected pancreatic necrosis.\""
+  },
+  {
+   "id": "NODE_NECROSIS_Pancreatic necrosis",
+   "kind": "section",
+   "title": [
+    "If Pancreatic Necrosis"
+   ],
+   "text": [
+    "Do not routinely use CT-guided fine-needle aspiration for Gram stain and cultures, or antifungal agents.",
+    "Antimicrobials for culture-proven or strongly suspected infection.",
+    "Initiate enteral feeding early; try oral immediately if no nausea and vomiting, signs of severe ileus or luminal obstruction.",
+    "Oral not possible: NG, duodenal or NJ tube feeding as soon as possible, if there are no contraindications for gut feeding. Total parenteral nutrition only when oral or enteral feeds are not possible or tolerated. Pancreatic laceration, fracture or duct disruption: stop oral/enteral nutrition."
+   ],
+   "opens": "NECROSIS",
+   "x": 571.5,
+   "w": 331,
+   "h": 66,
+   "middle": "NODE_DECISION_Deterioration or suspected necrosis",
+   "source": "p.18: \"Use a multidisciplinary approach for optimal management of pancreatic necrosis\"; \"where available\"; \"Do not routinely use CT-guided fine-needle aspiration for Gram stain and cultures.\"; \"Do not routinely use antifungal agents.\"; \"Do not routinely use antibiotic prophylaxis.\"; \"Use antimicrobial therapy for culture-proven infection in pancreatic necrosis, or when infection is strongly suspected\" p.18: \"Initiate enteral feeding early to decrease the risk of infected necrosis.\" p.18: \"Try oral nutrition immediately in patients without nausea and vomiting, signs of severe ileus, or gastrointestinal luminal obstruction.\"; \"Initiate enteral nutrition via NG/duodenal/NJ tube as soon as possible when oral nutrition is not possible.\"; \"Use total parenteral nutrition (TPN) only when oral or enteral feeds are not possible or tolerated.\"; p.15: \"Stop oral/enteral nutrition in cases of pancreatic laceration, fracture, or duct disruption.\"; \"there are no contraindications for gut feeding\""
+  },
+  {
+   "id": "NODE_ADAPT_Expertise limited",
+   "kind": "adaptation",
+   "heading": [
+    "Expertise limited:"
+   ],
+   "text": [
+    "Consider transferring patients with significant pancreatic necrosis to an appropriate tertiary care center."
+   ],
+   "x": 945,
+   "w": 262,
+   "middle": "NODE_NECROSIS_Pancreatic necrosis",
+   "source": "p.18: \"Consider transferring patients with significant pancreatic necrosis to an appropriate tertiary care center if expertise is limited.\""
+  },
+  {
+   "id": "NODE_NECROSIS_Infected or symptomatic collections",
+   "kind": "section",
+   "title": [
+    "Infected or Symptomatic",
+    "Necrotic Collections"
+   ],
+   "text": [
+    "Consider percutaneous drainage, if available, in the first 2 weeks.",
+    "",
+    "Infected necrosis: debridement; avoid it in the first 2 weeks; if possible, delay until 4 weeks."
+   ],
+   "opens": "NECROSIS",
+   "x": 280,
+   "w": 340,
+   "h": 66,
+   "under": [
+    "NODE_NECROSIS_Pancreatic necrosis",
+    "NODE_ADAPT_Expertise limited",
+    "NODE_DIAGNOSISAP_CT or MRI with contrast"
+   ],
+   "gap": 50,
+   "source": "p.18: \"For patients with infected or symptomatic necrotic collections\"; \"Consider percutaneous drainage, if available, in the early, acute period (first 2 weeks).\"; \"Perform debridement for patients with infected necrosis.\"; \"Avoid debridement in the early, acute period (first 2 weeks).\"; p.19: \"If possible, delay debridement until 4 weeks.\""
+  },
+  {
+   "id": "NODE_NECROSIS_Sterile necrosis",
+   "kind": "section",
+   "title": [
+    "Sterile Necrosis"
+   ],
+   "text": [
+    "Persistently ill or associated complications:",
+    "consider drainage and/or debridement."
+   ],
+   "opens": "NECROSIS",
+   "x": 632,
+   "w": 210,
+   "h": 66,
+   "under": [
+    "NODE_NECROSIS_Pancreatic necrosis",
+    "NODE_ADAPT_Expertise limited",
+    "NODE_DIAGNOSISAP_CT or MRI with contrast"
+   ],
+   "gap": 50,
+   "source": "p.19: \"For patients with sterile pancreatic necrosis who are persistently ill (abdominal pain, nausea, vomiting, and nutritional failure) or who have associated complications, consider drainage and/or debridement.\""
+  },
+  {
+   "id": "NODE_NECROSIS_Walled-off necrosis",
+   "kind": "section",
+   "title": [
+    "Walled-Off Necrosis"
+   ],
+   "text": [
+    "First line: percutaneous or transmural endoscopic drainage (if available).",
+    "",
+    "Too ill for endoscopic or surgical intervention: consider percutaneous drainage in the first 2 weeks."
+   ],
+   "opens": "NECROSIS",
+   "x": 854,
+   "w": 353,
+   "h": 66,
+   "under": [
+    "NODE_NECROSIS_Pancreatic necrosis",
+    "NODE_ADAPT_Expertise limited",
+    "NODE_DIAGNOSISAP_CT or MRI with contrast"
+   ],
+   "gap": 50,
+   "source": "p.19: \"For patients with WON, use percutaneous drainage or transmural endoscopic drainage (if available) as first-line, non-surgical approaches.\"; \"Endoscopic drainage, if available, may be preferred due to a lower risk of forming a pancreatocutaneous fistula.\"; \"Consider percutaneous drainage in the early, acute period (first 2 weeks) for patients with walled-off necrosis who are too ill to undergo endoscopic or surgical intervention.\""
+  },
+  {
+   "id": "NODE_NOTE_Continue monitoring",
+   "kind": "note",
+   "align": "center",
+   "text": [
+    "Continue monitoring."
+   ],
+   "x": 45,
+   "w": 160,
+   "under": [
+    "NODE_DECISION_Deterioration or suspected necrosis"
+   ],
+   "gap": 56,
+   "source": "p.20 heading \"Acute Pancreatitis\" under Monitoring and Assessment; the words are not guideline wording. Basis: \"Adjust frequency based on clinical status.\""
+  },
+  {
+   "id": "NODE_ASPARAGINASE_Reintroduction of asparaginase",
+   "kind": "section",
+   "title": [
+    "Reintroduction of Asparaginase"
+   ],
+   "text": [
+    "After asparaginase-associated pancreatitis. First consider the anticipated anti-leukemic benefit of completing treatment. Pseudocysts: should not be re-exposed."
+   ],
+   "opens": "ASPARAGINASE",
+   "x": 321,
+   "w": 580,
+   "under": [
+    "NODE_NECROSIS_Infected or symptomatic collections",
+    "NODE_NECROSIS_Sterile necrosis",
+    "NODE_NECROSIS_Walled-off necrosis",
+    "NODE_NOTE_Continue monitoring"
+   ],
+   "gap": 46,
+   "source": "p.20: \"Consider the anticipated anti-leukemic benefit of completing asparaginase treatment prior to re-exposure to asparaginase following pancreatitis.\"; \"Patients with the presence of pseudocysts should not be re-exposed.\""
+  },
+  {
+   "id": "NODE_ASPARAGINASE_Asymptomatic Grade 2",
+   "kind": "section",
+   "title": [
+    "Asymptomatic (Grade 2)"
+   ],
+   "text": [
+    "Enzyme elevation or radiographic findings only.",
+    "",
+    "Hold asparaginase until amylase/lipase return to normal and/or the other signs subside, then resume."
+   ],
+   "opens": "ASPARAGINASE",
+   "x": 15,
+   "w": 362,
+   "under": [
+    "NODE_ASPARAGINASE_Reintroduction of asparaginase"
+   ],
+   "gap": 40,
+   "source": "p.20: \"For asymptomatic (Grade 2) pancreatitis (enzyme elevation or radiographic findings only)\"; \"Hold asparaginase until amylase/lipase return to normal and/or the other signs subside, and then resume.\""
+  },
+  {
+   "id": "NODE_ASPARAGINASE_Mild Grade 3",
+   "kind": "section",
+   "title": [
+    "Mild Grade 3"
+   ],
+   "text": [
+    "Signs/symptoms <72 hours and no significant complications; amylase/lipase need not normalize within 72 hours.",
+    "",
+    "Provider may continue or omit future doses. Amylase/lipase normalized before any future dose."
+   ],
+   "opens": "ASPARAGINASE",
+   "x": 395,
+   "w": 480,
+   "under": [
+    "NODE_ASPARAGINASE_Reintroduction of asparaginase"
+   ],
+   "gap": 40,
+   "source": "p.20: \"For mild Grade 3 pancreatitis (signs/symptoms lasting <72 hours and the absence of significant complications; amylase/lipase do not have to normalize within 72 hours)\"; \"Treating provider may choose to either continue or omit future protocol-prescribed doses of asparaginase.\"; \"Ensure amylase/lipase are normalized prior to administration of future asparaginase doses.\""
+  },
+  {
+   "id": "NODE_ASPARAGINASE_Significant Grade 3 or Grade 4",
+   "kind": "section",
+   "title": [
+    "Significant Grade 3 or Grade 4"
+   ],
+   "text": [
+    "Grade 3: signs/symptoms ≥72 hours or significant complications.",
+    "",
+    "Discontinue asparaginase permanently."
+   ],
+   "opens": "ASPARAGINASE",
+   "x": 893,
+   "w": 314,
+   "under": [
+    "NODE_ASPARAGINASE_Reintroduction of asparaginase"
+   ],
+   "gap": 40,
+   "source": "p.20: \"For significant Grade 3 (signs/symptoms lasting ≥72 hours or the presence of significant complications), or Grade 4 pancreatitis\"; \"Discontinue asparaginase permanently.\""
+  },
+  {
+   "id": "NODE_DIAGNOSISARP_Acute recurrent pancreatitis",
+   "kind": "section",
+   "title": [
+    "Acute Recurrent",
+    "Pancreatitis (ARP)"
+   ],
+   "opens": "DIAGNOSISARP",
+   "x": 15,
+   "w": 188,
+   "h": 66,
+   "under": [
+    "NODE_ASPARAGINASE_Asymptomatic Grade 2",
+    "NODE_ASPARAGINASE_Mild Grade 3",
+    "NODE_ASPARAGINASE_Significant Grade 3 or Grade 4"
+   ],
+   "gap": 50,
+   "source": "p.13 heading: \"Acute Recurrent Pancreatitis (ARP)\"; \"Use the following criteria to diagnose ARP\""
+  },
+  {
+   "id": "NODE_MANAGEARP_ARP management",
+   "kind": "section",
+   "title": [
+    "ARP Management"
+   ],
+   "opens": "MANAGEARP",
+   "x": 212,
+   "w": 188,
+   "h": 66,
+   "under": [
+    "NODE_ASPARAGINASE_Asymptomatic Grade 2",
+    "NODE_ASPARAGINASE_Mild Grade 3",
+    "NODE_ASPARAGINASE_Significant Grade 3 or Grade 4"
+   ],
+   "gap": 50,
+   "source": "p.17 heading: \"Acute Recurrent Pancreatitis\""
+  },
+  {
+   "id": "NODE_MONITORARP_ARP monitoring",
+   "kind": "section",
+   "title": [
+    "ARP Monitoring"
+   ],
+   "opens": "MONITORARP",
+   "x": 409,
+   "w": 188,
+   "h": 66,
+   "under": [
+    "NODE_ASPARAGINASE_Asymptomatic Grade 2",
+    "NODE_ASPARAGINASE_Mild Grade 3",
+    "NODE_ASPARAGINASE_Significant Grade 3 or Grade 4"
+   ],
+   "gap": 50,
+   "source": "p.21 heading: \"Acute Recurrent Pancreatitis\""
+  },
+  {
+   "id": "NODE_DIAGNOSISCP_Chronic pancreatitis",
+   "kind": "section",
+   "title": [
+    "Chronic",
+    "Pancreatitis (CP)"
+   ],
+   "opens": "DIAGNOSISCP",
+   "x": 625,
+   "w": 188,
+   "h": 66,
+   "under": [
+    "NODE_ASPARAGINASE_Asymptomatic Grade 2",
+    "NODE_ASPARAGINASE_Mild Grade 3",
+    "NODE_ASPARAGINASE_Significant Grade 3 or Grade 4"
+   ],
+   "gap": 50,
+   "source": "p.13 heading: \"Chronic Pancreatitis (CP)\""
+  },
+  {
+   "id": "NODE_MANAGECP_CP management",
+   "kind": "section",
+   "title": [
+    "CP Management"
+   ],
+   "opens": "MANAGECP",
+   "x": 822,
+   "w": 188,
+   "h": 66,
+   "under": [
+    "NODE_ASPARAGINASE_Asymptomatic Grade 2",
+    "NODE_ASPARAGINASE_Mild Grade 3",
+    "NODE_ASPARAGINASE_Significant Grade 3 or Grade 4"
+   ],
+   "gap": 50,
+   "source": "p.17 heading: \"Chronic Pancreatitis\""
+  },
+  {
+   "id": "NODE_MONITORCP_CP monitoring",
+   "kind": "section",
+   "title": [
+    "CP Monitoring"
+   ],
+   "opens": "MONITORCP",
+   "x": 1019,
+   "w": 188,
+   "h": 66,
+   "under": [
+    "NODE_ASPARAGINASE_Asymptomatic Grade 2",
+    "NODE_ASPARAGINASE_Mild Grade 3",
+    "NODE_ASPARAGINASE_Significant Grade 3 or Grade 4"
+   ],
+   "gap": 50,
+   "source": "p.21 heading: \"Chronic Pancreatitis\""
+  },
+  {
+   "id": "NODE_ADAPT_Limited access to MRI",
+   "kind": "adaptation",
+   "heading": [
+    "Limited access to MRI, or sedation needed:"
+   ],
+   "text": [
+    "Abdominal ultrasonography may also be used; if negative, progression to CP is not ruled out. Consider referral for MRI, when possible."
+   ],
+   "opens": null,
+   "x": 183,
+   "w": 390,
+   "under": [
+    "NODE_MONITORARP_ARP monitoring"
+   ],
+   "gap": 26,
+   "source": "p.21: \"Abdominal ultrasonography may also be used for monitoring in settings with limited access to MRI\"; \"Consider referral to a center able to perform MRI, when possible.\"; \"negative abdominal ultrasonography does not rule out CP.\" p.21: \"to assess for progression to CP\""
+  },
+  {
+   "id": "NODE_TEXT_Abbreviations",
+   "kind": "text",
+   "text": [
+    "AP, acute pancreatitis; NG, nasogastric; NJ, nasojejunal; ULN, upper limit of normal."
+   ],
+   "x": 15,
+   "w": 1192,
+   "under": [
+    "NODE_ADAPT_Limited access to MRI"
+   ],
+   "gap": 24,
+   "source": "p.9 Abbreviations List: \"Acute pancreatitis\"; \"Nasogastric\"; \"Nasojejunal\"; \"Upper limit of normal\""
+  }
+ ],
+ "rows": [
+  [
+   "NODE_MONITORAP_Monitoring",
+   "NODE_NUTRITION_Nutrition",
+   "NODE_ANALGESIA_Analgesia",
+   "NODE_AVOID_Medications to avoid"
+  ],
+  [
+   "NODE_NECROSIS_Infected or symptomatic collections",
+   "NODE_NECROSIS_Sterile necrosis",
+   "NODE_NECROSIS_Walled-off necrosis"
+  ],
+  [
+   "NODE_ASPARAGINASE_Asymptomatic Grade 2",
+   "NODE_ASPARAGINASE_Mild Grade 3",
+   "NODE_ASPARAGINASE_Significant Grade 3 or Grade 4"
+  ]
+ ],
+ "edges": [
+  {
+   "from": "NODE_OVERVIEW_Pancreatitis",
+   "to": "NODE_DIAGNOSISAP_Suspected acute pancreatitis",
+   "out": "right",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_OVERVIEW_Pancreatitis",
+   "to": "NODE_RISK_Risk stratification",
+   "style": "leader"
+  },
+  {
+   "from": "NODE_DIAGNOSISAP_Suspected acute pancreatitis",
+   "to": "NODE_DECISION_Criteria for acute pancreatitis",
+   "out": "right",
+   "into": "left"
+  },
+  {
+   "from": "NODE_DECISION_Criteria for acute pancreatitis",
+   "to": "NODE_ASPARAGINASE_Criteria not met",
+   "out": "right",
+   "into": "left",
+   "label": "No"
+  },
+  {
+   "from": "NODE_DECISION_Criteria for acute pancreatitis",
+   "to": "NODE_FLUIDS_Fluid replacement",
+   "label": "Yes",
+   "before": 60
+  },
+  {
+   "from": "NODE_FLUIDS_Fluid replacement",
+   "to": "NODE_DECISION_Hemodynamic compromise",
+   "out": "right",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_DECISION_Hemodynamic compromise",
+   "to": "NODE_FLUIDS_Hemodynamic compromise",
+   "out": "right",
+   "into": "left",
+   "label": "Yes"
+  },
+  {
+   "from": "NODE_MONITORAP_Monitoring",
+   "to": "NODE_DECISION_Deterioration or suspected necrosis",
+   "startX": 110,
+   "endX": 110
+  },
+  {
+   "from": "NODE_DECISION_Deterioration or suspected necrosis",
+   "to": "NODE_DIAGNOSISAP_CT or MRI with contrast",
+   "out": "right",
+   "into": "left",
+   "label": "Yes"
+  },
+  {
+   "from": "NODE_DIAGNOSISAP_CT or MRI with contrast",
+   "to": "NODE_NECROSIS_Pancreatic necrosis",
+   "out": "right",
+   "into": "left"
+  },
+  {
+   "from": "NODE_NECROSIS_Pancreatic necrosis",
+   "to": "NODE_ADAPT_Expertise limited",
+   "out": "right",
+   "into": "left",
+   "style": "leader"
+  },
+  {
+   "from": "NODE_NECROSIS_Pancreatic necrosis",
+   "to": "NODE_NECROSIS_Infected or symptomatic collections",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NECROSIS_Pancreatic necrosis",
+   "to": "NODE_NECROSIS_Sterile necrosis",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NECROSIS_Pancreatic necrosis",
+   "to": "NODE_NECROSIS_Walled-off necrosis",
+   "style": "line"
+  },
+  {
+   "from": "NODE_DECISION_Deterioration or suspected necrosis",
+   "to": "NODE_NOTE_Continue monitoring",
+   "label": "No"
+  },
+  {
+   "from": "NODE_ASPARAGINASE_Reintroduction of asparaginase",
+   "to": "NODE_ASPARAGINASE_Asymptomatic Grade 2",
+   "style": "line",
+   "before": 20
+  },
+  {
+   "from": "NODE_ASPARAGINASE_Reintroduction of asparaginase",
+   "to": "NODE_ASPARAGINASE_Mild Grade 3",
+   "style": "line",
+   "before": 20
+  },
+  {
+   "from": "NODE_ASPARAGINASE_Reintroduction of asparaginase",
+   "to": "NODE_ASPARAGINASE_Significant Grade 3 or Grade 4",
+   "style": "line",
+   "before": 20
+  },
+  {
+   "from": "NODE_DIAGNOSISARP_Acute recurrent pancreatitis",
+   "to": "NODE_MANAGEARP_ARP management",
+   "out": "right",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_MANAGEARP_ARP management",
+   "to": "NODE_MONITORARP_ARP monitoring",
+   "out": "right",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_DIAGNOSISCP_Chronic pancreatitis",
+   "to": "NODE_MANAGECP_CP management",
+   "out": "right",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_MANAGECP_CP management",
+   "to": "NODE_MONITORCP_CP monitoring",
+   "out": "right",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_MONITORARP_ARP monitoring",
+   "to": "NODE_ADAPT_Limited access to MRI",
+   "out": "bottom",
+   "into": "top",
+   "endX": 503,
+   "style": "leader"
+  },
+  {
+   "from": "NODE_DECISION_Hemodynamic compromise",
+   "to": "NODE_NOTE_Acute management",
+   "label": "No"
+  },
+  {
+   "from": "NODE_FLUIDS_Hemodynamic compromise",
+   "to": "NODE_NOTE_Acute management",
+   "out": "bottom",
+   "into": "right",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Acute management",
+   "to": "NODE_MONITORAP_Monitoring",
+   "before": 20,
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Acute management",
+   "to": "NODE_NUTRITION_Nutrition",
+   "before": 20,
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Acute management",
+   "to": "NODE_ANALGESIA_Analgesia",
+   "before": 20,
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Acute management",
+   "to": "NODE_AVOID_Medications to avoid",
+   "before": 20,
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Acute management",
+   "to": "NODE_SURGERY_Surgical treatment",
+   "before": 20,
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Acute management",
+   "to": "NODE_PSYCHOSOCIAL_Psychosocial assessment",
+   "into": "left",
+   "row": "NODE_SURGERY_Surgical treatment",
+   "before": 20,
+   "via": 1021,
+   "style": "line"
+  }
+ ]
+}

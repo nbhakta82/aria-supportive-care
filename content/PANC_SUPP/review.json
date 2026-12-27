@@ -1,0 +1,88 @@
+{
+ "comment": "Notes \"Under review\" on the pages; the numbers are those of src/host/review-form.json.",
+ "points": [
+  {
+   "number": 13,
+   "sections": [
+    "NUTRITION",
+    "ANALGESIA"
+   ],
+   "pathway": true,
+   "note": "\"Mild\" and \"severe\" acute pancreatitis are not defined in the guideline."
+  },
+  {
+   "number": 14,
+   "sections": [
+    "FLUIDS"
+   ],
+   "pathway": true,
+   "note": "No fluid rate is given for a child without hemodynamic compromise."
+  },
+  {
+   "number": 16,
+   "sections": [
+    "NUTRITION"
+   ],
+   "pathway": true,
+   "note": "It is unclear whether severe acute pancreatitis rules out tube feeding or calls for it."
+  },
+  {
+   "number": 19,
+   "sections": [
+    "AVOID",
+    "NECROSIS"
+   ],
+   "pathway": true,
+   "note": "For infected necrosis, page 16 says documented infection only and page 18 also strong suspicion. Page 16 also says antibiotics may be required for concurrent infections or with fever, hemodynamic instability or other signs of septic shock."
+  },
+  {
+   "number": 22,
+   "sections": [
+    "ASPARAGINASE"
+   ],
+   "pathway": true,
+   "note": "After Grade 2, \"and/or\" leaves open whether enzymes must be normal before asparaginase restarts."
+  },
+  {
+   "number": 28,
+   "sections": [
+    "ASPARAGINASE"
+   ],
+   "pathway": true,
+   "note": "No grading system is named, and \"significant complications\" are not listed."
+  },
+  {
+   "number": 12,
+   "sections": [
+    "OVERVIEW",
+    "DIAGNOSISARP"
+   ],
+   "pathway": false,
+   "note": "Pages 11 and 13 define acute recurrent pancreatitis differently."
+  },
+  {
+   "number": 17,
+   "sections": [
+    "NUTRITION"
+   ],
+   "pathway": false,
+   "note": "The two triglyceride values (10 mmol/L, 1000 mg/dL) are not the same level."
+  },
+  {
+   "number": 27,
+   "sections": [
+    "NUTRITION"
+   ],
+   "pathway": false,
+   "note": "The sentence on combined enteral and parenteral nutrition contradicts itself."
+  },
+  {
+   "number": 24,
+   "sections": [
+    "MANAGECP"
+   ],
+   "pathway": false,
+   "note": "Words seem to be missing in the sentence on ERCP."
+  }
+ ]
+}

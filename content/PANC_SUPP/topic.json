@@ -1,0 +1,205 @@
+{
+ "comment": "The recipe of this topic: which parts of the CPR go to which tab and section. See docs/ADD-A-TOPIC.md.",
+ "key": "PANC_SUPP",
+ "slug": "pancreatitis",
+ "name": "Pancreatitis",
+ "related": [
+  {
+   "key": "SEPSIS_SUPP",
+   "why": "if patients do not stabilize after the initial bolus (page 15)"
+  }
+ ],
+ "itemCode": null,
+ "stage": "pathway",
+ "start": {"section": "FLUIDS", "label": "acute management"},
+ "review": {
+  "level": "global",
+  "note": "Pages built from the CPR; the pages themselves are not yet reviewed. The lead asked for the pathway on 27 December 2026. The CPR describes global context review as part of its method, but the files do not say when it was completed for this version: to be confirmed."
+ },
+ "pagesVersion": "0.1.0",
+ "reviewed": false,
+ "tabs": [
+  {
+   "code": "SUPP15",
+   "label": "Background",
+   "sections": [
+    {
+     "code": "OVERVIEW",
+     "label": "Background and Definition(s)",
+     "from": [
+      "Background and Definition(s)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SUPP2",
+   "label": "Diagnosis",
+   "sections": [
+    {
+     "code": "DIAGNOSISAP",
+     "label": "Acute Pancreatitis (AP)",
+     "from": [
+      "Diagnosis > Acute Pancreatitis (AP)"
+     ]
+    },
+    {
+     "code": "DIAGNOSISARP",
+     "label": "Acute Recurrent Pancreatitis (ARP)",
+     "from": [
+      "Diagnosis > Acute Recurrent Pancreatitis (ARP)"
+     ]
+    },
+    {
+     "code": "DIAGNOSISCP",
+     "label": "Chronic Pancreatitis (CP)",
+     "from": [
+      "Diagnosis > Chronic Pancreatitis (CP)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SUPP3",
+   "label": "Prevention & Prophylaxis",
+   "sections": [
+    {
+     "code": "RISK",
+     "label": "Risk Stratification",
+     "from": [
+      "Prevention/Prophylaxis > Risk Stratification"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SUPP7",
+   "label": "Management",
+   "sections": [
+    {
+     "code": "FLUIDS",
+     "label": "Acute Pancreatitis: Fluid Replacement",
+     "from": [
+      "Management > Acute Pancreatitis/",
+      "Management > Acute Pancreatitis > Fluid Replacement"
+     ]
+    },
+    {
+     "code": "SURGERY",
+     "label": "Acute Pancreatitis: Surgical Treatment",
+     "from": [
+      "Management > Acute Pancreatitis > Surgical Treatment"
+     ]
+    },
+    {
+     "code": "NUTRITION",
+     "label": "Acute Pancreatitis: Nutrition",
+     "from": [
+      "Management > Acute Pancreatitis > Nutrition"
+     ]
+    },
+    {
+     "code": "ANALGESIA",
+     "label": "Acute Pancreatitis: Analgesia",
+     "from": [
+      "Management > Acute Pancreatitis > Analgesia"
+     ]
+    },
+    {
+     "code": "AVOID",
+     "label": "Acute Pancreatitis: Medications to Avoid",
+     "from": [
+      "Management > Acute Pancreatitis > Medications to Avoid in Management of Acute Pancreatitis"
+     ]
+    },
+    {
+     "code": "MANAGEARP",
+     "label": "Acute Recurrent Pancreatitis",
+     "from": [
+      "Management > Acute Recurrent Pancreatitis"
+     ]
+    },
+    {
+     "code": "MANAGECP",
+     "label": "Chronic Pancreatitis",
+     "from": [
+      "Management > Chronic Pancreatitis"
+     ]
+    },
+    {
+     "code": "NECROSIS",
+     "label": "Pancreatic Necrosis",
+     "from": [
+      "Management > Pancreatic Necrosis"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SUPP5",
+   "label": "Monitoring & Assessment",
+   "sections": [
+    {
+     "code": "PSYCHOSOCIAL",
+     "label": "Psychosocial Assessment",
+     "from": [
+      "Monitoring and Assessment/"
+     ]
+    },
+    {
+     "code": "ASPARAGINASE",
+     "label": "Reintroduction of Asparaginase",
+     "from": [
+      "Monitoring and Assessment > Reintroduction of Asparaginase"
+     ]
+    },
+    {
+     "code": "MONITORAP",
+     "label": "Acute Pancreatitis",
+     "from": [
+      "Monitoring and Assessment > Acute Pancreatitis"
+     ]
+    },
+    {
+     "code": "MONITORARP",
+     "label": "Acute Recurrent Pancreatitis",
+     "from": [
+      "Monitoring and Assessment > Acute Recurrent Pancreatitis"
+     ]
+    },
+    {
+     "code": "MONITORCP",
+     "label": "Chronic Pancreatitis",
+     "from": [
+      "Monitoring and Assessment > Chronic Pancreatitis"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SUPP6",
+   "label": "Resources",
+   "sections": [
+    {
+     "code": "RESOURCES",
+     "label": "Patient and Family Education",
+     "from": [
+      "Resources"
+     ]
+    }
+   ]
+  }
+ ],
+ "about": {
+  "from": [
+   "Preface",
+   "Tall Man Lettering",
+   "Abbreviations List",
+   "Methodology",
+   "How to use this Document",
+   "Appendix I. Methodology",
+   "A Word About the Global Partners"
+  ]
+ },
+ "leftOut": []
+}

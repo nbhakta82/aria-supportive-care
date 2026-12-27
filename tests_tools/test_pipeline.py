@@ -72,6 +72,24 @@ class Pipeline(unittest.TestCase):
                     self.assertEqual(layout.layout(json.loads(plan.read_text(encoding="utf-8"))),
                                      json.loads((plan.parent / "pathway.json").read_text(encoding="utf-8")))
 
+    def block(self, topic, words):
+        blocks = json.loads((ROOT / "sources" / topic / "cpr.json").read_text(encoding="utf-8"))["blocks"]
+        return next(b for b in blocks if b.get("text", "").startswith(words))
+
+    def test_the_adapted_symbol_stands_where_the_pdf_prints_it(self):
+        # In Word the symbol is tied to the paragraph before
+        self.assertTrue(self.block("PANC_SUPP", "Consider transferring patients with significant").get("adapted"))
+        self.assertFalse(self.block("PANC_SUPP", "Use a multidisciplinary approach").get("adapted"))
+
+    def test_bullets_keep_their_level_and_or_keeps_its_place(self):
+        self.assertEqual(self.block("PANC_SUPP", "Consider a low-fat diet")["level"], 3)
+        self.assertEqual(self.block("SEPSIS_SUPP", "Escalating or high-dose")["level"], 4)
+        document = json.loads((ROOT / "content/PANC_SUPP/documents/SUPPORTIVE_CARE_DIAGNOSIS.json").read_text(encoding="utf-8"))
+        rows = document["supportive_care_diagnosis_val"][0]["diagnosis"][1]["sectiondetails"]
+        at = next(i for i, r in enumerate(rows) if r["description"] == "**OR**")
+        self.assertTrue(rows[at - 1]["description"].startswith("Pain completely resolves"))
+        self.assertTrue(rows[at + 1]["description"].startswith("Complete normalization"))
+
 
 if __name__ == "__main__":
     unittest.main()

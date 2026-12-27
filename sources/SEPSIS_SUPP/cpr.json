@@ -1,0 +1,4115 @@
+{
+ "meta": {
+  "title": "Sepsis and Septic Shock in Children with Cancer",
+  "version": "1.6",
+  "updated": "June 2026"
+ },
+ "blocks": [
+  {
+   "kind": "h1",
+   "text": "Preface",
+   "section": "Preface",
+   "id": "b001",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "**Comprehensive Management Guidelines for Childhood Cancer; Developing a Global Platform for Resource Adapted Child Cancer Treatment and Care.** The Adapted Resource and Implementation Application (ARIA) Guide collaboration between St. Jude Global and the International Society of Paediatric Oncology (SIOP) began in early 2020 and arose from a shared goal to close the global child cancer survival gap by providing trustworthy, safe, and effective guidance for the management of cancer in children, wherever they may live. The ARIA Guide addresses this need by developing practical and comprehensive childhood cancer management guidelines hosted on a free, intuitive web portal at: ARIAguide.org.",
+   "section": "Preface",
+   "id": "b002",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "In partnership with the leadership of the Paediatric Radiation Oncology Society (PROS), Childhood Cancer International (CCI), and the International Society of Paediatric Surgical Oncology (IPSO), the ARIA Guide team also works with representatives from many international collaborative groups to develop detailed resource-adapted management guidelines for all major childhood cancers.",
+   "section": "Preface",
+   "id": "b003",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "Each guideline aims to support healthcare teams in safely providing palliative care, supportive care, and survivorship care. With the shared interest of St. Jude, SIOP, CCI, IPSO, and PROS in closing the global childhood cancer survival gap and to meet the goals of the WHO (World Health Organization) Global Initiative for Childhood Cancer, the ARIA Guide collaboration represents a major global commitment to support the decision making and cancer care of healthcare providers worldwide.",
+   "section": "Preface",
+   "id": "b004",
+   "page": 2
+  },
+  {
+   "kind": "h2",
+   "text": "About the ARIA Guide: Adapted Resource and Implementation Application",
+   "section": "Preface",
+   "id": "b005",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "The ARIA Guide is both a global evidence-based guideline collaboration and a web-based clinical tool. Using an innovative methodology, each CPR integrates the available evidence-base with structured expert consensus to address knowledge gaps. When used appropriately, the ARIA Guide provides the best available supportive care for any child with cancer.",
+   "section": "Preface",
+   "id": "b006",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "The intent of this guideline is to decrease mortality, increase survival, and enhance the quality of life for children, adolescents, and young adults diagnosed with cancer, wherever they may live.",
+   "section": "Preface",
+   "id": "b007",
+   "page": 2
+  },
+  {
+   "kind": "h2",
+   "text": "Equity Statement",
+   "section": "Preface",
+   "id": "b008",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "This work implicitly considers the impact of recommended interventions on equity and human rights as treatment recommendations are developed to ensure that every child has a relevant treatment option based on local available resources available. All recommendations are feasible, equitable, accessible and will be made freely available to any qualified health-care provider who meets the [terms of use and medical disclaimer](https://aria.stjude.org/terms-of-use) as disclosed on the ARIA Guide web portal.",
+   "section": "Preface",
+   "id": "b009",
+   "page": 2
+  },
+  {
+   "kind": "h2",
+   "text": "A Message from the ARIA Guide Co-Directors",
+   "section": "Preface",
+   "id": "b010",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "This supportive care guideline guides the management of sepsis and septic shock in children across all resource settings. It was developed by a globally representative panel of healthcare professionals with relevant subject matter expertise and multidisciplinary perspectives. Where possible, contributors include representatives from collaborative groups that have published relevant clinical practice guidelines.",
+   "section": "Preface",
+   "id": "b011"
+  },
+  {
+   "kind": "p",
+   "text": "The ARIA Guide CPR development follows the processes and procedures established by the ARIA Guide Coordinating Center and the ARIA Guide Steering Committee, who represent the global partners: St. Jude Children’s Research Hospital, the International Society of Paediatric Oncology (SIOP), the Paediatric Radiation Oncology Society (PROS), Childhood Cancer International (CCI), and the International Society of Paediatric Surgical Oncology (IPSO). Details regarding the ARIA Guide methodology are available in the Methodology section of this document and Appendix I.",
+   "section": "Preface",
+   "id": "b012",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "This guideline was collaboratively developed by the ARIA Guide Coordinating Center, ARIA Guide Supportive Care team, and CPR‑specific panel collaborated under the guidance of the ARIA Guide Steering Committee.",
+   "section": "Preface",
+   "id": "b013"
+  },
+  {
+   "kind": "p",
+   "text": "On behalf of the ARIA Guide Steering Committee and ARIA Guide Coordinating Center, we wish to acknowledge and thank all who participated in this global effort to benefit children around the world.",
+   "section": "Preface",
+   "id": "b014",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "**Nickhill Bhakta (USA) Michael Sullivan (Australia)**",
+   "section": "Preface",
+   "id": "b015",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "ARIA Guide Co-Director ARIA Guide Co-Director",
+   "section": "Preface",
+   "id": "b016",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "St. Jude Global Representative International Society of Paediatric Oncology",
+   "section": "Preface",
+   "id": "b017",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "(SIOP) Representative",
+   "section": "Preface",
+   "id": "b018",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "**The ARIA Guide Supportive Care Team**",
+   "section": "Preface",
+   "id": "b019",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "Sheena Mukkada, Liz Sniderman, Ambuj Kumar, Tea Reljic, Lauren Wiest, and Gina Bright",
+   "section": "Preface",
+   "id": "b020",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "**How to Get Involved**",
+   "section": "Preface",
+   "id": "b021",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "To be a part of the ARIA Guide mission and assist with content development and review, please contact your regional SIOP structures or your organization’s management structure. Visit us at: [ARIAguide.org](https://aria.stjude.org/)",
+   "section": "Preface",
+   "id": "b022",
+   "page": 3
+  },
+  {
+   "kind": "h1",
+   "text": "Tall Man Lettering",
+   "section": "Tall Man Lettering",
+   "id": "b023",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "Our clinical practice recommendations have incorporated the use of mixed-case lettering to distinguish look-alike drug names for safety purposes.^[1]^",
+   "section": "Tall Man Lettering",
+   "id": "b024",
+   "page": 11
+  },
+  {
+   "kind": "h1",
+   "text": "List of Abbreviations",
+   "section": "List of Abbreviations",
+   "id": "b025",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "ARIA Adapted Resource and Implementation Application",
+   "section": "List of Abbreviations",
+   "id": "b026",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "CPAP Continuous positive airway pressure",
+   "section": "List of Abbreviations",
+   "id": "b027",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "CPR Clinical Practice Recommendations",
+   "section": "List of Abbreviations",
+   "id": "b028",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "CRT Capillary refill time",
+   "section": "List of Abbreviations",
+   "id": "b029",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "CSF Cerebrospinal fluid",
+   "section": "List of Abbreviations",
+   "id": "b030",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "DIC Disseminated intravascular coagulation",
+   "section": "List of Abbreviations",
+   "id": "b031",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "dL Deciliter",
+   "section": "List of Abbreviations",
+   "id": "b032",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "DVT Deep vein thrombosis",
+   "section": "List of Abbreviations",
+   "id": "b033",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "ECMO [Extracorporeal membrane oxygenation](https://www.ncbi.nlm.nih.gov/books/NBK576426/)",
+   "section": "List of Abbreviations",
+   "id": "b034",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "EGDT Early goal-directed therapy",
+   "section": "List of Abbreviations",
+   "id": "b035",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "FDA Food & Drug Administration (USA)",
+   "section": "List of Abbreviations",
+   "id": "b036",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "FFP Fresh frozen plasma",
+   "section": "List of Abbreviations",
+   "id": "b037",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "FiO2 Fraction of inspired oxygen",
+   "section": "List of Abbreviations",
+   "id": "b038",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "FSS Functional Status Scale",
+   "section": "List of Abbreviations",
+   "id": "b039",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "g Gram(s)",
+   "section": "List of Abbreviations",
+   "id": "b040",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "GCS Glasgow Coma Scale",
+   "section": "List of Abbreviations",
+   "id": "b041",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "HFNC High flow nasal cannula",
+   "section": "List of Abbreviations",
+   "id": "b042",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "HFOV High-frequency oscillatory ventilation",
+   "section": "List of Abbreviations",
+   "id": "b043",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "ICU Intensive care unit",
+   "section": "List of Abbreviations",
+   "id": "b044",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "iNO Inhaled nitric oxide",
+   "section": "List of Abbreviations",
+   "id": "b045",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "IVIG Intravenous immune globulin",
+   "section": "List of Abbreviations",
+   "id": "b046",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "kg Kilogram(s)",
+   "section": "List of Abbreviations",
+   "id": "b047",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "MAP Mean arterial pressure",
+   "section": "List of Abbreviations",
+   "id": "b048",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "mL Milliliter(s)",
+   "section": "List of Abbreviations",
+   "id": "b049",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "mm^3^ Cubic millimeter(s)",
+   "section": "List of Abbreviations",
+   "id": "b050",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "mmol Millimole(s)",
+   "section": "List of Abbreviations",
+   "id": "b051",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "MV Minute ventilation",
+   "section": "List of Abbreviations",
+   "id": "b052",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "ng Nanogram(s)",
+   "section": "List of Abbreviations",
+   "id": "b053",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "PALICC-2 Second Pediatric Acute Lung Injury Consensus Conference",
+   "section": "List of Abbreviations",
+   "id": "b054",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "PaO2 Partial arterial pressure of oxygen",
+   "section": "List of Abbreviations",
+   "id": "b055",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "PARDS Pediatric acute respiratory distress syndrome",
+   "section": "List of Abbreviations",
+   "id": "b056",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "PCT Procalcitonin",
+   "section": "List of Abbreviations",
+   "id": "b057",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "PEEP Positive end-expiratory pressure",
+   "section": "List of Abbreviations",
+   "id": "b058",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "PLEX Plasma exchange",
+   "section": "List of Abbreviations",
+   "id": "b059",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "pRBCs Packed red blood cells",
+   "section": "List of Abbreviations",
+   "id": "b060",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "RASS Richmond Agitation and Sedation Score",
+   "section": "List of Abbreviations",
+   "id": "b061",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "RBCs Red blood cells",
+   "section": "List of Abbreviations",
+   "id": "b062",
+   "page": 12
+  },
+  {
+   "kind": "p",
+   "text": "RRT Renal replacement therapy",
+   "section": "List of Abbreviations",
+   "id": "b063",
+   "page": 12
+  },
+  {
+   "kind": "p",
+   "text": "SpO2 Peripheral oxygen saturation",
+   "section": "List of Abbreviations",
+   "id": "b064",
+   "page": 12
+  },
+  {
+   "kind": "p",
+   "text": "ScvO2 Central venous oxygen saturation",
+   "section": "List of Abbreviations",
+   "id": "b065",
+   "page": 12
+  },
+  {
+   "kind": "p",
+   "text": "TAMOF Thrombocytopenia-associated multiple organ failure",
+   "section": "List of Abbreviations",
+   "id": "b066",
+   "page": 12
+  },
+  {
+   "kind": "h1",
+   "text": "Methodology",
+   "section": "Methodology",
+   "id": "b067",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "The recommendations developed and provided through each ARIA Guide CPR are a result of the unique ARIA Guide methodology: a rigorous evidence-based and consensus-based multi-faceted process. This process involves a core multidisciplinary, CPR-specific panel and a larger Global Reviewer Group. These experts represent all World Health Organization regions and World Bank country income classifications.",
+   "section": "Methodology",
+   "id": "b068",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "The ARIA Guide methodology centers on iterative reviews of content developed—followed by global context review—to verify safety and appropriately adapted recommendations.",
+   "section": "Methodology",
+   "id": "b069",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "The methodology for creating ARIA Guide supportive care guidelines involves:",
+   "section": "Methodology",
+   "id": "b070",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "**Systematic search and critical appraisal of existing guidelines:** Includes conducting a systematic search for clinical practice guidelines using consistent search terms, study selection by a trained global reviewer group, and critical appraisal using AGREE II.",
+   "ordered": true,
+   "section": "Methodology",
+   "id": "b071",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "**Content review:** Subject matter experts on the topic of interest review topic for accuracy, comprehensiveness, clarity, and applicability.",
+   "ordered": true,
+   "section": "Methodology",
+   "id": "b072",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "**Consensus for Adoption/Adaptation:** A panel of clinicians from variably resourced and geographically diverse settings review recommendations for feasibility and determine adaptations necessary to facilitate implementation. Review for over adaptation and safety is incorporated into content and context review. This symbol next to a recommendation indicates that it has been adapted:",
+   "ordered": true,
+   "section": "Methodology",
+   "id": "b073",
+   "page": 13,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "**Dissemination:** As a final step, recommendations are provided through the free ARIA Guide web portal and shared across community platforms.",
+   "ordered": true,
+   "section": "Methodology",
+   "id": "b074",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "See Appendix I for hierarchy of clinical practice guidelines and methodology details.",
+   "section": "Methodology",
+   "id": "b075",
+   "page": 13
+  },
+  {
+   "kind": "h1",
+   "text": "How to use this Document",
+   "section": "How to use this Document",
+   "id": "b076",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "In this document, there are three (3) levels of recommendations:",
+   "section": "How to use this Document",
+   "id": "b077",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Evidence-based guideline-derived recommendations: Recommendations adopted/adapted from a clinical practice guideline with a systematic review and a structured and explicit link between evidence and recommendations.",
+   "ordered": true,
+   "section": "How to use this Document",
+   "id": "b078",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Evidence-informed recommendations: Recommendations based on evidence from primary studies and derived using consensus by a panel of content experts.",
+   "ordered": true,
+   "section": "How to use this Document",
+   "id": "b079",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Good practice statements: Recommendations based on consensus of content experts in absence of definitive evidence from the literature.",
+   "ordered": true,
+   "section": "How to use this Document",
+   "id": "b080",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "Evidence-based and evidence-informed recommendations (Levels 1 and 2) are accompanied by references; please refer to the References list and Appendix I (Hierarchy of Clinical Practice Guidelines) for more information. Recommendations without an accompanying reference should be considered good practice statements.",
+   "section": "How to use this Document",
+   "id": "b081",
+   "page": 13
+  },
+  {
+   "kind": "h1",
+   "text": "Background and Definition(s)",
+   "section": "Background and Definition(s)",
+   "id": "b082",
+   "page": 14
+  },
+  {
+   "kind": "h2",
+   "text": "Background",
+   "section": "Background and Definition(s)",
+   "id": "b083",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "A universally accepted definition of sepsis and septic shock has long been sought and remains inherently limited by the marked heterogeneity of host responses to infection. For the purpose of this guideline, sepsis and septic shock are characterized below to support standardized clinical application.",
+   "section": "Background and Definition(s)",
+   "id": "b084",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "While these definitions provide a structured approach, their application in children with cancer may be challenging.",
+   "section": "Background and Definition(s)",
+   "id": "b085",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Common markers of organ dysfunction (eg, rising serum creatinine, thrombocytopenia) may reflect treatment-related toxicities or the underlying malignancy rather than acute sepsis-related deterioration.",
+   "section": "Background and Definition(s)",
+   "id": "b086",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Some indicators, including hypotension, may represent late manifestations of critical illness. Clinical judgement remains essential, particularly in high-risk groups such as neutropenic patients, in whom early signs of infection may precede overt organ dysfunction.",
+   "section": "Background and Definition(s)",
+   "id": "b087",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Children with cancer are particularly vulnerable to developing sepsis due to several factors. The cancer treatments they receive often suppress the innate and adaptive immune responses, ^[2,3]^ significantly impairing their ability to fight infections, which increases their risk of sepsis. Additionally, the use of vascular access devices and disruptions to the skin barrier – such as those caused by therapy-related mucositis, diarrhea, or surgical wounds – further elevate their risk, as does potential exposure to hospital-acquired infections. ^[3]^",
+   "section": "Background and Definition(s)",
+   "id": "b088",
+   "page": 14
+  },
+  {
+   "kind": "h2",
+   "text": "Definitions",
+   "section": "Background and Definition(s)",
+   "id": "b089",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "**Sepsis** is a clinical syndrome characterized by life-threatening organ dysfunction caused by a dysregulated host response to infection. ^[3,4]^",
+   "section": "Background and Definition(s)",
+   "id": "b090",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Septic shock in children occurs when an infection leads to cardiovascular dysfunction or impaired perfusion of vital organs and the need for vasoactive medications to maintain perfusion, including hypotension (see note below) refractory to fluid resuscitation, or impaired perfusion of vital organs, which is often accompanied by elevated blood lactate levels.^[4,5]^ Septic shock is associated with a significantly greater risk of mortality compared to sepsis alone.^[6,7]^",
+   "section": "Background and Definition(s)",
+   "id": "b091",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Early recognition of sepsis and timely initiation of appropriate therapy have the potential to reduce progression of sepsis to septic shock, mitigate organ dysfunction, and improve survival outcomes in children.^[8]^",
+   "section": "Background and Definition(s)",
+   "id": "b092",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Note: Normal blood pressure ranges and threshold values vary significantly across pediatric age groups. Therefore, hypotension may be defined using any accepted institutional or reference standard.^[9]^ For example, Pediatric Advanced Life Support (PALS) guidelines define hypotension as a systolic blood pressure (SBP) below the 5^th^ percentile for age.^[10]^ Similarly, because no evidence-based criteria currently exist to define organ failure in children with cancer, the PODIUM consensus criteria may be used as an alternative framework.^[11]^",
+   "section": "Background and Definition(s)",
+   "id": "b093",
+   "page": 14
+  },
+  {
+   "kind": "h1",
+   "text": "Diagnosis",
+   "section": "Diagnosis",
+   "id": "b094",
+   "page": 15
+  },
+  {
+   "kind": "h2",
+   "text": "Early Recognition and Initial Assessment",
+   "section": "Diagnosis",
+   "id": "b095",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "Use a systematic screening process to support the early recognition and treatment of sepsis, septic shock, and sepsis-associated organ dysfunction in children with cancer presenting with acute illness (eg, recent chemotherapy with fever and/or neutropenia). Early identification is critical to improve morbidity and/or mortality, and all personnel caring for these children (eg, nurses) should be trained in early detection.^[8]^",
+   "section": "Diagnosis",
+   "id": "b096",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Conduct routine assessment of vital signs and perform a thorough physical examination of venous access sites, the perianal area, and the skin to look for possible source of infection.^[4,5]^",
+   "section": "Diagnosis",
+   "id": "b097",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Current evidence is insufficient to recommend a specific screening tool or method to reliably recognize sepsis, septic shock, or sepsis-associated organ dysfunction in children.^[7]^ Although several tools have been proposed,^[12,13,14]^ none have demonstrated consistent performance across diverse clinical settings or patient populations.",
+   "section": "Diagnosis",
+   "id": "b098",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Screening strategies should be tailored to the specific patient population (eg, pediatric oncology patients), adapted to available resources, and integrated into workflows, early warning and rapid response systems, and institutional protocols.^[5]^",
+   "section": "Diagnosis",
+   "id": "b099",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Effective application of sepsis screening tools requires continuous patient monitoring, systematic tracking of quality improvement metrics, ongoing provider education, and integration of structured feedback mechanisms.^[8]^",
+   "section": "Diagnosis",
+   "id": "b100",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "Consider using the **Pediatric Assessment Triangle** (see Figure 1) for the initial assessment of children with suspected sepsis and septic shock. ^[15,16]^",
+   "section": "Diagnosis",
+   "id": "b101",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "This approach evaluates three core components – appearance, work of breathing, and circulation of the skin – to quickly identify signs of a life-threatening condition.",
+   "section": "Diagnosis",
+   "id": "b102",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Abnormal findings require prompt evaluation and management.",
+   "section": "Diagnosis",
+   "id": "b103",
+   "page": 15
+  },
+  {
+   "kind": "caption",
+   "text": "Figure 1. Pediatric Assessment Triangle",
+   "section": "Diagnosis",
+   "id": "b104",
+   "page": 16
+  },
+  {
+   "kind": "foot",
+   "text": "Used with permission from: Horeczko T, Enriquez B, McGrath NE, Gausche-Hill M, Lewis RJ. The Pediatric Assessment Triangle: accuracy of its application by nurses in the triage of children. J Emerg Nurs. 2013;39(2):182-189. doi:10.1016/j.jen.2011.12.020",
+   "section": "Diagnosis",
+   "id": "b105",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "Suspect and promptly recognize sepsis in children with cancer presenting with acute illness (eg, fever and neutropenia), suspected or confirmed infection, and life-threatening organ dysfunction, as they are at high risk for rapid progression to septic shock^[3]^ Clinical features may include ^[17,18]^:",
+   "section": "Diagnosis",
+   "id": "b106",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Fever: a common definition by the ARIA Guide defines fevers as temperatures of ≥38.3°C measured once orally (or equivalent by other route) or a temperature of ≥38°C orally (or equivalent by other route) measured twice at timepoints an hour or more apart without giving antipyretics.",
+   "section": "Diagnosis",
+   "id": "b107",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Oral, axillary, or tympanic measurements may be used.^[19,20]^",
+   "section": "Diagnosis",
+   "id": "b108",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Oral temperatures are higher than axillary temperatures, and tympanic temperatures are lower than oral or axillary temperatures.",
+   "section": "Diagnosis",
+   "id": "b109",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Note: Severe infection may occur in children even without a documented fever, or with hypothermia.",
+   "section": "Diagnosis",
+   "id": "b110",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Hypothermia (temperature <36°C)",
+   "section": "Diagnosis",
+   "id": "b111",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "History of recent chemotherapy and neutropenia (absolute neutrophil count <500 cells/µL, or <1000 cells/µL with a predicted decline)^[19,20]^",
+   "section": "Diagnosis",
+   "id": "b112",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Signs of systemic infection or life-threatening organ dysfunction such as:",
+   "section": "Diagnosis",
+   "id": "b113",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Tachycardia and/or tachypnea relative to normal age-based reference ranges (use accepted vital signs reference standards for interpretation).",
+   "section": "Diagnosis",
+   "id": "b114",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Respiratory distress (eg, grunting, nasal flaring, retractions, shortness of breath)",
+   "section": "Diagnosis",
+   "id": "b115",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Altered mental status (eg, lethargy, irritability, confusion)",
+   "section": "Diagnosis",
+   "id": "b116",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Poor perfusion (eg, cool extremities, delayed capillary refill >2 seconds, mottling)",
+   "section": "Diagnosis",
+   "id": "b117",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Decreased urine output (<0.5-1 mL/kg/hour)",
+   "section": "Diagnosis",
+   "id": "b118",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Hypotension (often a late and ominous sign in children)",
+   "section": "Diagnosis",
+   "id": "b119",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "For more information on fever and neutropenia, refer to the ARIA Guide Clinical Practice Recommendations for Fever and Neutropenia.",
+   "section": "Diagnosis",
+   "id": "b120",
+   "page": 17
+  },
+  {
+   "kind": "p",
+   "text": "Suspect and promptly recognize septic shock in patients presenting with the following clinical features ^[5,7]^:",
+   "section": "Diagnosis",
+   "id": "b121",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Hypotension, particularly if it persists despite appropriate fluid resuscitation or requires vasopressor support to maintain age-appropriate blood pressure targets (as defined by accepted reference).",
+   "section": "Diagnosis",
+   "id": "b122",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Signs of poor perfusion (shock), include the following^[21]^:",
+   "section": "Diagnosis",
+   "id": "b123",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Tachycardia",
+   "section": "Diagnosis",
+   "id": "b124",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Flash or delayed capillary refill",
+   "section": "Diagnosis",
+   "id": "b125",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Cool or warm extremities",
+   "section": "Diagnosis",
+   "id": "b126",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Pale or mottled skin",
+   "section": "Diagnosis",
+   "id": "b127",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Bounding or weak peripheral pulses",
+   "section": "Diagnosis",
+   "id": "b128",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Tachypnea",
+   "section": "Diagnosis",
+   "id": "b129",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Decreased urine output",
+   "section": "Diagnosis",
+   "id": "b130",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Altered mental status, not attributable to other causes",
+   "section": "Diagnosis",
+   "id": "b131",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Elevated serum lactate level despite adequate volume resuscitation (if lactate measurement is available).^[22]^",
+   "section": "Diagnosis",
+   "id": "b132",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "The optimal lactate threshold for defining hyperlactatemia in children remains unclear; therefore, lactate levels should be interpreted in the context of the patient’s overall clinical status and perfusion.^[5,22]^",
+   "section": "Diagnosis",
+   "id": "b133",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "In adults, a lactate level >2 mmol/L is included as part of the definition of septic shock.^[5]^",
+   "section": "Diagnosis",
+   "id": "b134",
+   "page": 17
+  },
+  {
+   "kind": "h2",
+   "text": "Diagnosis of Infection",
+   "section": "Diagnosis",
+   "id": "b135",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Assess the risk of bacterial, viral, fungal or parasitic infections, considering local epidemiology and patient-specific factors (eg, age, comorbidities) which may require specific interventions, appropriate precautions, or isolation measures.^[6]^",
+   "section": "Diagnosis",
+   "id": "b136",
+   "page": 17
+  },
+  {
+   "kind": "h3",
+   "text": "Blood Cultures",
+   "section": "Diagnosis",
+   "id": "b137",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Indication:",
+   "section": "Diagnosis",
+   "id": "b138",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Obtain blood cultures in all children with suspected sepsis or septic shock to identify blood stream infection and guide antimicrobial optimization.^[5]^",
+   "section": "Diagnosis",
+   "id": "b139",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Timing relative to antimicrobial therapy:",
+   "section": "Diagnosis",
+   "id": "b140",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Obtain blood cultures prior to initiation of antimicrobial therapy whenever possible without delaying antimicrobial administration beyond recommended timeframes.^[5]^ See the Infection Management section below for timeframe recommendations.",
+   "section": "Diagnosis",
+   "id": "b141",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "When cultures are obtained after antimicrobial administration, results should be interpreted in the context of the time elapsed since the first antibiotic dose.^[6]^",
+   "section": "Diagnosis",
+   "id": "b142",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Number and source:",
+   "section": "Diagnosis",
+   "id": "b143",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Obtain blood cultures to improve diagnostic yield and support clinical decision-making, particularly in children with pre-existing intravascular devices.^[5]^",
+   "section": "Diagnosis",
+   "id": "b144",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider obtaining two sets of blood cultures, when possible, to improve diagnostic yield:",
+   "section": "Diagnosis",
+   "id": "b145",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Collection of peripheral blood cultures in addition to central line blood cultures, cultures from all lumens of an existing central venous catheter (CVC) ^[23]^, or collection of 2 sets of cultures from a single lumen CVC may improve yield, help determine CVC-relatedness of blood-stream infections (BSI), and help interpret single positive cultures with common skin contaminants.",
+   "section": "Diagnosis",
+   "id": "b146",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Volume:",
+   "section": "Diagnosis",
+   "id": "b147",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Ensure adequate blood culture volumes are collected, as this is the single most important determinant of culture sensitivity.^[24]^",
+   "section": "Diagnosis",
+   "id": "b148",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Required volumes for blood cultures will differ based on the age of the patient and blood culture collection systems used; refer to institutional or laboratory-specific policies where available.^[24]^",
+   "section": "Diagnosis",
+   "id": "b149",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Technique:",
+   "section": "Diagnosis",
+   "id": "b150",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Collect blood cultures using strict sterile technique, including appropriate skin antisepsis, proper disinfection of culture bottles, and avoidance of collection from running infusions.",
+   "section": "Diagnosis",
+   "id": "b151",
+   "page": 18
+  },
+  {
+   "kind": "h3",
+   "text": "Cultures from Other Sites",
+   "section": "Diagnosis",
+   "id": "b152",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Obtain additional cultures from suspected sites of infection (eg, urine, wounds, cerebrospinal fluid [CSF]), when feasible, based on clinical judgment.",
+   "section": "Diagnosis",
+   "id": "b153",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "When possible, collect additional cultures prior to initiation of antimicrobial therapy.^[5,6]^ Do not delay timely antimicrobial administration for procedures required to obtain these cultures. See the Infection Management section below for antimicrobial and timeframe recommendations.",
+   "section": "Diagnosis",
+   "id": "b154",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Reassess patient stability to determine whether invasive procedures to obtain cultures should be deferred until clinically appropriate.",
+   "section": "Diagnosis",
+   "id": "b155",
+   "page": 18
+  },
+  {
+   "kind": "h3",
+   "text": "Imaging for Source Identification",
+   "section": "Diagnosis",
+   "id": "b156",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider imaging studies to help identify potential sources of infection when there is inadequate clinical improvement following initial management or when source of infection remains unclear.^[7]^ For example:",
+   "section": "Diagnosis",
+   "id": "b157",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider chest radiography (x-ray) in children with respiratory symptoms or signs^[23]^, hypoxemia, abnormal lung examination and at high risk for pneumonia (eg, neutropenia, prolonged hospitalization, mechanical ventilation).",
+   "section": "Diagnosis",
+   "id": "b158",
+   "page": 18
+  },
+  {
+   "kind": "h1",
+   "text": "Initial Management",
+   "section": "Initial Management",
+   "id": "b159",
+   "page": 19
+  },
+  {
+   "kind": "h2",
+   "text": "Initial Resuscitation and Management",
+   "section": "Initial Management",
+   "id": "b160",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "Follow a sepsis management bundle for children with septic shock or other sepsis-associated organ dysfunction within the first hour of management, including^[5,6]^:",
+   "section": "Initial Management",
+   "id": "b161",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Obtain IV/intraosseous access",
+   "section": "Initial Management",
+   "id": "b162",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "In children presenting with septic shock without existing vascular access, and in whom IV access cannot be promptly obtained, intraosseous access should be established within the first 5 minutes to facilitate timely resuscitation and management.^[6]^",
+   "section": "Initial Management",
+   "id": "b163",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "See Additional Resources for more information on obtaining intraosseous vascular access",
+   "section": "Initial Management",
+   "id": "b164",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Collect blood cultures",
+   "section": "Initial Management",
+   "id": "b165",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Administer appropriate antibiotics",
+   "section": "Initial Management",
+   "id": "b166",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Measure lactate levels",
+   "section": "Initial Management",
+   "id": "b167",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Start fluid resuscitation",
+   "section": "Initial Management",
+   "id": "b168",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Administer vasoactive agents for persistent shock.",
+   "section": "Initial Management",
+   "id": "b169",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider administering oxygen.",
+   "section": "Initial Management",
+   "id": "b170",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consult a qualified provider or clinician promptly for treatment recommendations.",
+   "section": "Initial Management",
+   "id": "b171",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "Initiate treatment for sepsis and septic shock immediately. Do not delay therapy while waiting for laboratory results, as timely interventions are critical to improve outcomes.^[6]^",
+   "section": "Initial Management",
+   "id": "b172",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Sepsis biomarkers (eg, lactate, procalcitonin) should be considered as supplementary to clinical assessment at the bedside, rather than definitive diagnostic tools.^[7]^ Biomarkers are adjunctive tools and should be interpreted in the context of the patient’s clinical presentation.",
+   "section": "Initial Management",
+   "id": "b173",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Measure blood lactate levels, if possible, to help assess for tissue hypoperfusion and help identify septic shock and sepsis-associated organ dysfunction, provided results can be obtained rapidly. Results should be interpreted in the context of the patient’s overall clinical status as the threshold remains unclear. ^[5]^",
+   "section": "Initial Management",
+   "id": "b174",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "Consult appropriate clinical experts (eg, infectious disease, critical care) as needed to guide ongoing management following the diagnosis of sepsis or septic shock.",
+   "section": "Initial Management",
+   "id": "b175",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "When critical care services are unavailable, referral to a specialized center capable of managing sepsis or septic shock should be considered after initial stabilization and initiation of antimicrobial therapy.",
+   "section": "Initial Management",
+   "id": "b176",
+   "page": 19,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Coordinate the mode of transport and transfer team with the receiving center to ensure safe, timely transfer and continuity of care.^[6]^",
+   "section": "Initial Management",
+   "id": "b177",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Maintain resuscitative measures (such as fluid resuscitation and/or vasoactive infusions) without interruption during interfacility transport until the patient is formally received by the destination unit.",
+   "section": "Initial Management",
+   "id": "b178",
+   "page": 19
+  },
+  {
+   "kind": "h3",
+   "text": "Fluid Resuscitation",
+   "section": "Initial Management",
+   "id": "b179",
+   "page": 20
+  },
+  {
+   "kind": "h4",
+   "text": "For Healthcare Systems with ICU Availability",
+   "section": "Initial Management",
+   "id": "b180",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Administer up to 40-60 mL/kg in bolus fluid (10-20 mL/kg per bolus) over the first hour of initial resuscitation.^[5,22]^",
+   "section": "Initial Management",
+   "id": "b181",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Reassess hemodynamic status after every fluid bolus and titrate to clinical markers of cardiac output (eg, heart rate, blood pressure, capillary refill time, level of consciousness, and urine output) and discontinue if shock resolves.^[5,22]^",
+   "section": "Initial Management",
+   "id": "b182",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider administering a higher cumulative fluid volume (>60 mL/kg) in cases of clear hypovolemia, significant ongoing fluid losses (eg, vomiting, diarrhea), or third spacing accompanied by hypotension, if there is inadequate response to initial fluid resuscitation. ^[6]^",
+   "section": "Initial Management",
+   "id": "b183",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Clinical judgment should guide this decision, with close monitoring for signs of fluid overload and reassessment at each step of fluid administration.",
+   "section": "Initial Management",
+   "id": "b184",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Discontinue if signs of fluid overload develop (eg, pulmonary edema, crackles on auscultation, new/worsening hepatomegaly).^[5,6]^",
+   "section": "Initial Management",
+   "id": "b185",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider early administration of vasopressors in patients with sepsis or septic shock who are hemodynamically unstable or when further fluid administration is not appropriate. (See recommendations section “In All Settings” below).",
+   "section": "Initial Management",
+   "id": "b186",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider using a lower volume of fluid resuscitation (5-10 mL/kg boluses) in patients with serious lung injury, myocardial dysfunction, absence of hypotension or serious hypovolemia,^[6]^ or in hematopoietic cell transplant (HCT) patients who are at high risk for pulmonary complications or hepatic sinusoidal obstruction syndrome (SOS).^[25]^",
+   "section": "Initial Management",
+   "id": "b187",
+   "page": 20
+  },
+  {
+   "kind": "h4",
+   "text": "For Healthcare Systems with No ICU Availability",
+   "section": "Initial Management",
+   "id": "b188",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Administer up to 40 mL/kg in bolus fluid (10-20 mL/kg per bolus) over the first hour of resuscitation if hypotension is present.^[5,6]^",
+   "section": "Initial Management",
+   "id": "b189",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Reassess hemodynamic status after every fluid bolus and titrate to clinical markers of cardiac output (eg, heart rate, blood pressure, capillary refill time, level of consciousness, and urine output).",
+   "section": "Initial Management",
+   "id": "b190",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Discontinue if signs of fluid overload develop (eg, pulmonary edema, crackles on auscultation, new/worsening hepatomegaly) or if shock resolves.^[5]^",
+   "section": "Initial Management",
+   "id": "b191",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider early administration of vasopressors in patients with sepsis or septic shock who are hemodynamically unstable or when further fluid administration is not appropriate. (See recommendations section “In All Settings” below).",
+   "section": "Initial Management",
+   "id": "b192",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not administer fluid boluses without hypotension or signs of significant hypovolemia. Instead, start maintenance fluids.^[5,6]^",
+   "section": "Initial Management",
+   "id": "b193",
+   "page": 20
+  },
+  {
+   "kind": "h4",
+   "text": "In All Settings",
+   "section": "Initial Management",
+   "id": "b194",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider administering vasopressors simultaneously or early during initial fluid resuscitation in patients with sepsis or septic shock who are hemodynamically unstable or when further fluid administration is not appropriate.^[7]^ (See the Vasoactive Agents section below for additional recommendations.)",
+   "section": "Initial Management",
+   "id": "b195",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Begin assessment of intravascular volume status, fluid responsiveness, and fluid tolerance at the initial (zero-minute) evaluation and reassess frequently.",
+   "section": "Initial Management",
+   "id": "b196",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use frequent reassessment of clinical markers of hemodynamic status (eg, heart rate, blood pressure, capillary refill time, pulse quality, level of consciousness, urine output), serial blood lactate measurement and advanced monitoring (eg, invasive arterial blood pressure monitoring, point of care ultrasound, ScvO2), when available, to guide ongoing fluid administration.^[5]^",
+   "section": "Initial Management",
+   "id": "b197",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Point-of-care ultrasound (POCUS) may be used, when available, to support hemodynamic assessment by evaluating cardiac function, venous filling, and signs of pulmonary congestion. POCUS may be particularly valuable in settings with limited access to advanced organ support, where the risk of fluid overload is increased, if appropriate local expertise and resources are available.^[22]^",
+   "section": "Initial Management",
+   "id": "b198",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Review chronic medications that may affect cardiovascular stability during sepsis and septic shock. Temporarily or permanently discontinue these medications when needed, according to patient’s hemodynamic status and clinical condition.",
+   "section": "Initial Management",
+   "id": "b199",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider the following when choosing IV fluid solution:",
+   "section": "Initial Management",
+   "id": "b200",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use either balanced or buffered crystalloids (eg, Ringer’s lactate or similar) or sodium chloride 0.9%, as available for the initial resuscitation of children with septic shock or other sepsis-associated organ dysfunction.^[5]^",
+   "section": "Initial Management",
+   "id": "b201",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Do not delay resuscitation efforts to obtain specific crystalloid solutions.",
+   "section": "Initial Management",
+   "id": "b202",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "For some children with electrolyte abnormalities (eg, hyponatremia) or concerns for increased intracranial pressure (eg, CNS infection), the use of sodium chloride 0.9% may be preferred.^[22]^",
+   "section": "Initial Management",
+   "id": "b203",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Do not use artificial colloids (eg, hydroxyethyl starch) in patients with sepsis or septic shock.^[5,7]^",
+   "section": "Initial Management",
+   "id": "b204",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Refrain from using albumin as a standard treatment for initial fluid resuscitation in patients with sepsis.^[7]^",
+   "section": "Initial Management",
+   "id": "b205",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Albumin may be considered for patients who do not respond to standard treatment and require substantial amounts of crystalloids, particularly if hypoalbuminemia is present or suspected.^[7]^",
+   "section": "Initial Management",
+   "id": "b206",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider active fluid removal in the presence of significant positive fluid balance after initial resuscitation and once the patient is stabilized (eg, off vasopressors, improving perfusion). ^[26,27,28,29]^.",
+   "section": "Initial Management",
+   "id": "b207",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider quantifying cumulative fluid balance using percentage fluid overload based on admission body weight to guide fluid removal using diuretics or renal replacement therapy (RRT).",
+   "section": "Initial Management",
+   "id": "b208",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Fluid overload ≥10% should prompt heightened reassessment and early consideration of fluid removal strategies.",
+   "section": "Initial Management",
+   "id": "b209",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider a trial of diuretic therapy prior to initiating RRT in patients with preserved or partially preserved renal function, with close monitoring of clinical status, urine output, and markers of end-organ perfusion.",
+   "section": "Initial Management",
+   "id": "b210",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Decisions regarding RRT initiation should integrate fluid overload burden, hemodynamic stability, and availability of supportive resources.",
+   "section": "Initial Management",
+   "id": "b211",
+   "page": 21
+  },
+  {
+   "kind": "h3",
+   "text": "Vasoactive Agents",
+   "section": "Initial Management",
+   "id": "b212",
+   "page": 22
+  },
+  {
+   "kind": "h4",
+   "text": "Indications",
+   "section": "Initial Management",
+   "id": "b213",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Initiate vasoactive therapy as soon as possible in children with septic shock who show persistent signs of hypoperfusion despite adequate fluid resuscitation.",
+   "section": "Initial Management",
+   "id": "b214",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider starting vasoactive agents either before or after 40 mL/kg of fluid resuscitation if the patient continues to have abnormal perfusion or has signs of fluid overload (eg, hepatomegaly, new crackles on exam) or if there are other limitations to fluid administration (eg, HCT patients at risk of SOS).^[5,6]^",
+   "section": "Initial Management",
+   "id": "b215",
+   "page": 22
+  },
+  {
+   "kind": "h4",
+   "text": "Hemodynamic Assessment and Monitoring",
+   "section": "Initial Management",
+   "id": "b216",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Select and titrate vasoactive therapy as guided by the patient’s underlying physiology and hemodynamic status.^[5]^",
+   "section": "Initial Management",
+   "id": "b217",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Obtain echocardiography and other advanced hemodynamic monitoring, if available (eg, invasive arterial blood pressure measurement and ScvO2), in children with fluid-refractory septic shock, suspected myocardial dysfunction, worsening organ dysfunction, or those with escalating or multiple vasoactive requirements.^[5]^",
+   "section": "Initial Management",
+   "id": "b218",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "When central venous access is available, consider targeting a central venous oxygen saturation (ScvO2) >70%. There is no clear consensus regarding optimal mean arterial blood pressure targets in pediatric septic shock.^[22]^",
+   "section": "Initial Management",
+   "id": "b219",
+   "page": 22
+  },
+  {
+   "kind": "h4",
+   "text": "First-line Vasopressor Therapy",
+   "section": "Initial Management",
+   "id": "b220",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use epinephrine or norepinephrine as the first-line vasoactive infusion in children with septic shock where available, rather than dopamine. Drug selection should be guided by clinician preference, patient physiology, and local system factors, provided it does not delay care.^[5,22]^",
+   "section": "Initial Management",
+   "id": "b221",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Norepinephrine is generally preferred when vasoplegia or low systemic vascular resistance predominates^[7,22]^",
+   "section": "Initial Management",
+   "id": "b222",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Epinephrine, particularly at higher doses, exerts increasing vasopressor effects similar to norepinephrine.^[22]^",
+   "section": "Initial Management",
+   "id": "b223",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Dopamine may be considered, either peripherally or centrally, only when epinephrine or norepinephrine are not readily available.^[5]^",
+   "section": "Initial Management",
+   "id": "b224",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Dopamine is associated with a higher risk of arrhythmias^[5]^ and has been linked to immune suppression and endocrine effects, including suppression of prolactin and growth hormone secretion.^[30]^ These risks should be carefully considered when selecting vasoactive therapy in immunocompromised children.",
+   "section": "Initial Management",
+   "id": "b225",
+   "page": 22
+  },
+  {
+   "kind": "h4",
+   "text": "Inotropic Support",
+   "section": "Initial Management",
+   "id": "b226",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Low-dose epinephrine may be used in children with septic shock and myocardial dysfunction due to its inotropic effect.",
+   "section": "Initial Management",
+   "id": "b227",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "In many settings, a commonly used approach is to:",
+   "section": "Initial Management",
+   "id": "b228",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Initiate low-dose epinephrine (eg, 0.02-0.05 µg/kg/min) when myocardial dysfunction or low cardiac output is suspected and add norepinephrine if additional vasopressor support is required.^[5]^",
+   "section": "Initial Management",
+   "id": "b229",
+   "page": 22
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Dobutamine may be used as an alternative or adjunctive agent in cases of severe myocardial dysfunction and cardiogenic shock, but it should not be used routinely in sepsis because of the risk of hypotension due to vasodilatory effects.^[31]^",
+   "section": "Initial Management",
+   "id": "b230",
+   "page": 23
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider using inodilators, such as milrinone, in children with septic shock and evidence of persistent hypoperfusion and cardiac dysfunction that are refractory to other vasoactive agents.^[5]^ Monitor carefully for vasodilatory hypotension.",
+   "section": "Initial Management",
+   "id": "b231",
+   "page": 23
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider levosimendan in specialized centers for selected patients with refractory sepsis-induced myocardial dysfunction despite conventional inotropic therapy, when expertise exists and medication is available.^[32]^",
+   "section": "Initial Management",
+   "id": "b232",
+   "page": 23
+  },
+  {
+   "kind": "h4",
+   "text": "Escalation of Therapy",
+   "section": "Initial Management",
+   "id": "b233",
+   "page": 23
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider adding vasopressin as an adjunctive agent or further titrating catecholamines in children with septic shock who require high-dose catecholamine support, based on the patient’s hemodynamic profile and clinician preference.^[5]^",
+   "section": "Initial Management",
+   "id": "b234",
+   "page": 23
+  },
+  {
+   "kind": "h4",
+   "text": "Vascular Access and Safety Considerations",
+   "section": "Initial Management",
+   "id": "b235",
+   "page": 23
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Administer vasoactive drugs available using the lowest effective concentration if administering via peripheral access (when central venous access is not immediately available), ^[5]^ or via the intraosseous route.",
+   "section": "Initial Management",
+   "id": "b236",
+   "page": 23
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Follow local institutional guidelines for drug concentration, site selection, and site monitoring frequency to ensure patient safety and minimize the risk of complications (eg, extravasation or tissue injury).",
+   "section": "Initial Management",
+   "id": "b237",
+   "page": 23
+  },
+  {
+   "kind": "h2",
+   "text": "Infection Management",
+   "section": "Initial Management",
+   "id": "b238",
+   "page": 23
+  },
+  {
+   "kind": "h3",
+   "text": "Initiation of Antimicrobials",
+   "section": "Initial Management",
+   "id": "b239",
+   "page": 23
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Administer antibiotics as soon as possible in children with cancer^[23]^ with suspected sepsis or septic shock.",
+   "section": "Initial Management",
+   "id": "b240",
+   "page": 23
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Start empiric broad-spectrum antibiotics as soon as possible, ideally within one hour of recognition of sepsis or septic shock.^[5,6]^ Prompt recognition of shock is critical for timely initiation of antimicrobials.",
+   "section": "Initial Management",
+   "id": "b241",
+   "page": 23
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "In patients with suspected sepsis without shock:",
+   "section": "Initial Management",
+   "id": "b242",
+   "page": 23
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Start antibiotic treatment as soon as possible.^[5,6]^",
+   "section": "Initial Management",
+   "id": "b243",
+   "page": 23
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Although general pediatric guidelines may recommend up to 3 hours for antibiotic administration, antibiotics should be started as soon as possible in children with cancer.^[23]^",
+   "section": "Initial Management",
+   "id": "b244",
+   "page": 23
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Antibiotics should be administered as soon as possible in settings where timely clinical evaluation is challenging or delays in care are anticipated.^[22]^",
+   "section": "Initial Management",
+   "id": "b245",
+   "page": 23
+  },
+  {
+   "kind": "h3",
+   "text": "Selection of Antimicrobials",
+   "section": "Initial Management",
+   "id": "b246",
+   "page": 24
+  },
+  {
+   "kind": "h4",
+   "text": "Empiric Antibiotic Treatment",
+   "section": "Initial Management",
+   "id": "b247",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "In patients with sepsis, initiate empiric broad-spectrum antibiotic treatment with one or more antimicrobials that provide adequate coverage for the most likely causative pathogens, guided by established local protocols and resistance patterns.^[5,6]^",
+   "section": "Initial Management",
+   "id": "b248",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Important causative pathogens in children with cancer include Enterobacterales, Pseudomonas aeruginosa, viridans group streptococci, Bacillus spp., and Staphylococcus spp.^[33]^",
+   "section": "Initial Management",
+   "id": "b249",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider local epidemiological data (eg, prevalence of antibiotic-resistant pathogens and non-bacterial etiologies for sepsis such as Malaria, influenza, or dengue), age, host factors (eg, comorbidities, risk factors), indwelling devices, suspected sites of infection, and history of prior antibiotic treatment.^[6,7]^",
+   "section": "Initial Management",
+   "id": "b250",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Individualize empiric treatment based on past infection with antibiotic-resistant pathogens, especially those within the last 3 months.^[2,34]^",
+   "section": "Initial Management",
+   "id": "b251",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Select the agent based on local resistance patterns and resource availability. Typically, an antipseudomonal beta-lactam, **or** a fourth-generation cephalosporin, **or** a carbapenem is used in the treatment of sepsis in patients with chemotherapy- or HCT-associated neutropenia.^[2]^ Also consider additional agents to broaden Gram-positive coverage (eg, vancomycin for MRSA, penicillin-resistant pneumococcus, Enterococcus spp.) or Gram-negative coverage (eg, aminoglycoside or fluoroquinolone for resistant Enterobacterales).^[5]^",
+   "section": "Initial Management",
+   "id": "b252",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "For patients who remain clinically unstable despite initial therapy, or when resistant infections are suspected, consider broadening coverage (eg, adding a second Gram-negative agent and/or a glycopeptide if not already initiated).^[23]^",
+   "section": "Initial Management",
+   "id": "b253",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider adding anaerobic coverage if gastrointestinal source is suspected (eg, abdominal pain, distension, diarrhea) when using a third- or fourth-generation cephalosporin (eg, ceftriaxone, cefepime or ceftazidime).^[5]^",
+   "section": "Initial Management",
+   "id": "b254",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consult an infectious disease specialist, when available, for guidance in all patients with sepsis.",
+   "section": "Initial Management",
+   "id": "b255",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Adjust antimicrobial treatment to the narrowest spectrum and lowest toxicity possible, according to the confirmed type of infection, microorganism, and sensitivity.^[2,5,6]^",
+   "section": "Initial Management",
+   "id": "b256",
+   "page": 24
+  },
+  {
+   "kind": "h4",
+   "text": "Other Antimicrobial Treatments",
+   "section": "Initial Management",
+   "id": "b257",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider sending respiratory viral testing when readily available and affordable, prioritizing pathogens with a high pretest probability and those for which antiviral therapy is most likely to be beneficial.",
+   "section": "Initial Management",
+   "id": "b258",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "In immunocompromised children a lower threshold for viral testing may be appropriate given atypical presentations, prolonged viral shedding, and the potential impact on antimicrobial and isolation strategies.",
+   "section": "Initial Management",
+   "id": "b259",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "In children presenting with sepsis associated with an influenza-like illness during the local influenza season start empiric antiviral therapy (if available) while awaiting respiratory viral testing^[5]^, particularly when antiviral therapy is expected to confer clinical benefit.",
+   "section": "Initial Management",
+   "id": "b260",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider adding lipid or liposomal amphotericin B or an echinocandin for patients at high risk of Candida infection.^[6]^",
+   "section": "Initial Management",
+   "id": "b261",
+   "page": 24
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider adding other relevant empiric coverage based on the local context and endemic diseases (eg, malaria, babesiosis, COVID-19).^[6]^",
+   "section": "Initial Management",
+   "id": "b262",
+   "page": 25
+  },
+  {
+   "kind": "h4",
+   "text": "Adjusting Antimicrobial Dosing",
+   "section": "Initial Management",
+   "id": "b263",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Review and adjust antimicrobial dosing routinely based on the patient’s clinical status, as sepsis can alter drug metabolism. Failure to account for dynamic changes in organ function may results in subtherapeutic exposure or drug-related toxicity.^[5]^",
+   "section": "Initial Management",
+   "id": "b264",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Adjust antimicrobial dosing based on the patient’s individual status incorporating pharmacokinetic/pharmacodynamic principles to ensure effective drug exposure.^[5]^ Key factors to consider include:",
+   "section": "Initial Management",
+   "id": "b265",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Intravascular status (eg, fluid volume or capillary leak)",
+   "section": "Initial Management",
+   "id": "b266",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Renal function",
+   "section": "Initial Management",
+   "id": "b267",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Hepatic function",
+   "section": "Initial Management",
+   "id": "b268",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Severity of illness",
+   "section": "Initial Management",
+   "id": "b269",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Presence of organ dysfunction",
+   "section": "Initial Management",
+   "id": "b270",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Renal and hepatic function should be assessed early and reassessed frequently, as sepsis-associated organ dysfunction may significantly alter drug metabolism.",
+   "section": "Initial Management",
+   "id": "b271",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Antimicrobial dose reduction, interval adjustments, or alternative agents should be implemented promptly in the setting of renal or hepatic impairment to avoid toxicity, while ensuring therapeutic concentrations are maintained.^[5]^",
+   "section": "Initial Management",
+   "id": "b272",
+   "page": 25
+  },
+  {
+   "kind": "h3",
+   "text": "Source Control",
+   "section": "Initial Management",
+   "id": "b273",
+   "page": 25
+  },
+  {
+   "kind": "p",
+   "text": "Implement interventions for timely control of the infection source^[5,7]^:",
+   "section": "Initial Management",
+   "id": "b274",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Remove intravascular access devices that are confirmed to be the source for sepsis or septic shock after alternative vascular access has been established, if instability or signs of sepsis persist despite adequate therapy.",
+   "section": "Initial Management",
+   "id": "b275",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Early removal is always recommended for confirmed infection with S. aureus or Candida spp.^[35]^",
+   "section": "Initial Management",
+   "id": "b276",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Remove the catheter in patients with tunnel and pocket infections.^[35]^",
+   "section": "Initial Management",
+   "id": "b277",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Remove the catheter within 48-72 hours for catheter-related bloodstream infections involving Gram-negative bacteria.^[35]^",
+   "section": "Initial Management",
+   "id": "b278",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider the risks and benefits of the procedure and vascular access when catheter removal is necessary.^[5,35]^",
+   "section": "Initial Management",
+   "id": "b279",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider removing the catheter in patients with suspected catheter-related bloodstream infections (CRBSI).^[6]^",
+   "section": "Initial Management",
+   "id": "b280",
+   "page": 25
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Attempt to preserve the catheter if the patient is clinically stable and the identified pathogen is coagulase-negative staphylococci or Corynebacterium jeikeium.^[35]^",
+   "section": "Initial Management",
+   "id": "b281",
+   "page": 25
+  },
+  {
+   "kind": "p",
+   "text": "For more information on catheter-related infections, refer to the ARIA Guide Clinical Practice Recommendations for Catheter-related Infections.",
+   "section": "Initial Management",
+   "id": "b282",
+   "page": 25
+  },
+  {
+   "kind": "h3",
+   "text": "De-Escalating Antimicrobial Therapy",
+   "section": "Initial Management",
+   "id": "b283",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Reassess antimicrobial therapy within 48 hours of initiation and daily thereafter in children with sepsis, septic shock, or sepsis-associated organ dysfunction to determine the need for continuation, narrowing, or discontinuation of therapy.^[5]^",
+   "section": "Initial Management",
+   "id": "b284",
+   "page": 26
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Decision to de-escalate or discontinue antimicrobials should be individualized and made in collaboration with infectious disease specialists or the institutional antimicrobial stewardship program, if available.^[5]^",
+   "section": "Initial Management",
+   "id": "b285",
+   "page": 26
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consult an infectious disease specialist, when available, to guide selection of the narrowest effective antimicrobial regimen based on the suspected source, microbiologic data, and local resistance patterns.^[5,6]^",
+   "section": "Initial Management",
+   "id": "b286",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Use clinical judgment supported by available data when deciding whether to continue, narrow, or discontinue antimicrobial therapy, considering:",
+   "section": "Initial Management",
+   "id": "b287",
+   "page": 26
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Host risk factors (eg, neutropenia, prior antimicrobial exposure, comorbidities)^[5]^",
+   "section": "Initial Management",
+   "id": "b288",
+   "page": 26
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Clinical trajectory, including hemodynamic stability, defervescence, and evidence of response to treatment and resolution of organ dysfunction.^[5]^",
+   "section": "Initial Management",
+   "id": "b289",
+   "page": 26
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Microbiologic data, including blood and site-specific cultures, and susceptibility results.^[5]^",
+   "section": "Initial Management",
+   "id": "b290",
+   "page": 26
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Site and type of infection and likelihood of bacterial versus viral etiology^[5]^",
+   "section": "Initial Management",
+   "id": "b291",
+   "page": 26
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Local epidemiology and resistance patterns^[2]^",
+   "section": "Initial Management",
+   "id": "b292",
+   "page": 26
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Institution-specific definitions of patients at low-risk for invasive infection and adverse outcome.^[2]^",
+   "section": "Initial Management",
+   "id": "b293",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Determine duration of antimicrobial therapy based on the characteristics of the diagnosed or suspected infection, including the site of infection, identified or presumed pathogen, clinical response to therapy, and the feasibility of source control.^[5]^",
+   "section": "Initial Management",
+   "id": "b294",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Consider narrowing antimicrobial coverage, shortening duration (eg, 5-7 days), or discontinuing empiric antibacterial therapy in children with **culture-negative sepsis,** especially if an alternative diagnosis is established and in discussion with infectious disease or microbiology experts (when available), provided all of the following conditions are present^[5,7]^:",
+   "section": "Initial Management",
+   "id": "b295",
+   "page": 26
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "No bacterial pathogen was identified after appropriate cultures.",
+   "section": "Initial Management",
+   "id": "b296",
+   "page": 26
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Clinical improvement with resolution of shock and/or organ dysfunction.",
+   "section": "Initial Management",
+   "id": "b297",
+   "page": 26
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "No ongoing concerns for uncontrolled source of infection.",
+   "section": "Initial Management",
+   "id": "b298",
+   "page": 26
+  },
+  {
+   "kind": "h2",
+   "text": "Interdisciplinary Evaluation and Collaborative Decision-Making",
+   "section": "Initial Management",
+   "id": "b299",
+   "page": 27
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Early interdisciplinary consultation is recommended for children with sepsis or septic shock, particularly those with complex comorbidities such as immunosuppression or multi-organ dysfunction.",
+   "section": "Initial Management",
+   "id": "b300",
+   "page": 27
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Key disciplines to involve, based on clinical context, may include critical care, infectious diseases, surgery, nephrology, hematology/oncology.",
+   "section": "Initial Management",
+   "id": "b301",
+   "page": 27
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Interdisciplinary decision-making should be prioritized when:",
+   "section": "Initial Management",
+   "id": "b302",
+   "page": 27
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "There is poor response to initial resuscitation",
+   "section": "Initial Management",
+   "id": "b303",
+   "page": 27
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "The source of infection is unclear or not controlled",
+   "section": "Initial Management",
+   "id": "b304",
+   "page": 27
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "There is evolving organ dysfunction",
+   "section": "Initial Management",
+   "id": "b305",
+   "page": 27
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "High risk therapies are being considered (eg, RRT, PLEX, ECMO)",
+   "section": "Initial Management",
+   "id": "b306",
+   "page": 27
+  },
+  {
+   "kind": "h1",
+   "text": "Ongoing Management",
+   "section": "Ongoing Management",
+   "id": "b307",
+   "page": 28
+  },
+  {
+   "kind": "h2",
+   "text": "Oxygenation and Ventilation",
+   "section": "Ongoing Management",
+   "id": "b308",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider a trial of non-invasive mechanical ventilation in children with sepsis-related pediatric ARDS (PARDS) who do not have a clear indication for intubation and are responding to initial resuscitation, provided that close monitoring and frequent re-evaluation (at least hourly) can be ensured.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b309",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Prolonged use of non-invasive positive pressure ventilation (NIPPV) or delayed intubation is associated with increased mortality in the pediatric hematology, oncology, and bone marrow transplant population. Studies have identified a respiratory rate >40 breaths per minute at 4 hours of NIPPV use and the need for vasoactive support as independent risk factors for NIPPV failure.^[36]^",
+   "section": "Ongoing Management",
+   "id": "b310",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not delay transport to a higher level of care for children who need or are anticipated to need mechanical ventilation if it is not feasible or available at the current center.",
+   "section": "Ongoing Management",
+   "id": "b311",
+   "page": 28,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider intubation in children with fluid refractory and catecholamine resistant septic shock ^[5,6]^ who develop respiratory failure, apnea, or coma.^[6]^",
+   "section": "Ongoing Management",
+   "id": "b312",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "The decision to intubate children with septic shock should be individualized and carefully balanced against the risks of intubation, as induction and positive-pressure ventilation may precipitate hemodynamic deterioration.",
+   "section": "Ongoing Management",
+   "id": "b313",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "When intubation is required, meticulous preparation, hemodynamic optimization, and availability of vasoactive support are essential to minimize the risk of peri-intubation cardiovascular collapse.",
+   "section": "Ongoing Management",
+   "id": "b314",
+   "page": 28,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "For children with sepsis-induced PARDS requiring invasive mechanical ventilation:",
+   "section": "Ongoing Management",
+   "id": "b315",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Do not use etomidate during intubation in children with septic shock or other sepsis-associated organ dysfunction due to its potential to cause adrenal insufficiency.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b316",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Consider alternative induction agents, such as fentanyl or ketamine.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b317",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use lung-protective strategies that align with the PALICC-2 guidelines.^[37]^",
+   "section": "Ongoing Management",
+   "id": "b318",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider a trial of prone positioning in children with sepsis and severe PARDS.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b319",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Do not use inhaled nitric oxide (iNO) routinely in all children with sepsis-related PARDS.",
+   "section": "Ongoing Management",
+   "id": "b320",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Consider iNO, where available as a rescue therapy in children with refractory hypoxemia after optimizing other oxygenation strategies.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b321",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider the use of neuromuscular blockade in selected children with sepsis and severe PARDS to facilitate lung-protective ventilation and optimize oxygenation.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b322",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Neuromuscular blockade should not be used routinely and should be reserved for patients with refractory hypoxemia, severe ventilator desynchrony, or inability to achieve lung-protective ventilation despite optimized sedation and other supportive measures.",
+   "section": "Ongoing Management",
+   "id": "b323",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use caution with high-frequency oscillatory ventilation (HFOV) and extracorporeal membrane oxygenation (ECMO).",
+   "section": "Ongoing Management",
+   "id": "b324",
+   "page": 28
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "The decision to initiate these advanced modalities must consider local expertise, resource availability, and individualized patient factors.",
+   "section": "Ongoing Management",
+   "id": "b325",
+   "page": 28,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "These therapies should be considered only in centers with appropriate expertise and resources and reserved as alternatives for patients with severe PARDS and refractory hypoxemia despite optimized conventional lung-protective ventilation and adjunctive therapies.",
+   "section": "Ongoing Management",
+   "id": "b326",
+   "page": 28,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Although survival after ECMO decannulation and hospital discharge is generally lower in pediatric oncologic and HCT patients compared to other populations, ECMO can still offer life-saving support for patients with potentially reversible conditions. This underscores the importance of careful patient selection, optimal timing of intervention, and ongoing research to identify predictors of improved outcomes.^[38]^",
+   "section": "Ongoing Management",
+   "id": "b327",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Utilize a multidisciplinary team (MDT) approach when considering ECMO candidacy to comprehensively evaluate risks, benefits, and alignment with local capabilities and limitations.^[39]^",
+   "section": "Ongoing Management",
+   "id": "b328",
+   "page": 29
+  },
+  {
+   "kind": "h2",
+   "text": "Corticosteroids",
+   "section": "Ongoing Management",
+   "id": "b329",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider early administration of stress-dose hydrocortisone in children with cancer who have recent or ongoing steroid exposure as part of their treatment, given the high risk of secondary adrenal insufficiency.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b330",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "When indicated, hydrocortisone should be administered prior to the onset of fluid-refractory septic shock or the initiation of inotropes or vasoactive support,^[40]^ rather than delayed until shock becomes refractory.",
+   "section": "Ongoing Management",
+   "id": "b331",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "A commonly used stress-dose regimen is hydrocortisone 50-100 mg/m²/day divided every 6 hours (not to exceed institutional maximums or typical stress-dose ranges).^[41]^",
+   "section": "Ongoing Management",
+   "id": "b332",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Monitor sodium and glucose levels and assess for neuromuscular weakness in children with septic shock receiving hydrocortisone.^[6]^",
+   "section": "Ongoing Management",
+   "id": "b333",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Discontinue hydrocortisone treatment once inotropes or vasoactive medications are no longer necessary or have been reduced to low doses.^[6]^",
+   "section": "Ongoing Management",
+   "id": "b334",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "If hydrocortisone has been administered for a short duration (≤14 days, or as per institutional protocol), it may be discontinued without tapering once vasoactive support is no longer required.",
+   "section": "Ongoing Management",
+   "id": "b335",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "If hydrocortisone has been used for a prolonged course (>14 days, or as per institutional protocol), gradual tapering should be considered to reduce the risk of adrenal suppression, with close monitoring for recurrent hypotension or signs of adrenal insufficiency.^[42]^",
+   "section": "Ongoing Management",
+   "id": "b336",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "For further information on weaning steroids, see Additional Resources section.^[42]^",
+   "section": "Ongoing Management",
+   "id": "b337",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Prolonged corticoid exposure may increase risk of secondary infections, hyperglycemia, muscle weakness, and impaired wound healing^[40]^; therefore, the lowest effective dose and shortest possible duration should be used.",
+   "section": "Ongoing Management",
+   "id": "b338",
+   "page": 29
+  },
+  {
+   "kind": "h2",
+   "text": "Body Temperature",
+   "section": "Ongoing Management",
+   "id": "b339",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider antipyretic therapy for fever in children with septic shock or other sepsis-associated organ dysfunction presenting with fever.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b340",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Antipyretic therapy may be used to optimize patient comfort, reduce metabolic demand in certain clinical scenarios (eg, refractory shock, pulmonary hypertension), and to manage extreme body temperatures.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b341",
+   "page": 29
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider attempting to slowly correct the body temperature of hypothermic patients (core body temperature <36°C).^[5,7]^",
+   "section": "Ongoing Management",
+   "id": "b342",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Balance the benefits of warming (eg, improved cardiac function, stabilization of coagulation abnormalities) with the risks (eg, hemodynamic instability, relative decreases in circulating blood volume) for each individual patient.^[7]^",
+   "section": "Ongoing Management",
+   "id": "b343",
+   "page": 30
+  },
+  {
+   "kind": "h2",
+   "text": "Blood Product Support",
+   "section": "Ongoing Management",
+   "id": "b344",
+   "page": 30
+  },
+  {
+   "kind": "h3",
+   "text": "Packed Red Blood Cells (pRBCs)",
+   "section": "Ongoing Management",
+   "id": "b345",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Avoid transfusing packed red blood cells (pRBCs) in children with septic shock or other sepsis-associated organ dysfunction that has resolved or is hemodynamically stabilized if the hemoglobin concentration is ≥7.0 g/dL.^[5,7]^",
+   "section": "Ongoing Management",
+   "id": "b346",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "In children with ongoing hemodynamic instability due to septic shock, use clinical judgment to guide pRBC transfusion therapy, as no specific hemoglobin threshold has been established for this population.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b347",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "When transfusion is indicated, prefer red blood cells stored for fewer than 21 days, where feasible.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b348",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Monitor ionized calcium levels, when available, in children receiving blood products.",
+   "section": "Ongoing Management",
+   "id": "b349",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Provide calcium replacement as needed, as hypocalcemia may impair myocardial contractility and contribute to hemodynamic instability.",
+   "section": "Ongoing Management",
+   "id": "b350",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "If ionized calcium measurement is unavailable, serum calcium may be used as a surrogate.",
+   "section": "Ongoing Management",
+   "id": "b351",
+   "page": 30,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "If calcium levels cannot be measured and the patient is at high risk for hypocalcemia (eg, massive transfusion, pancreatitis) or has clinical signs of hypocalcemia, empiric calcium replacement may be considered.",
+   "section": "Ongoing Management",
+   "id": "b352",
+   "page": 30,
+   "adapted": true
+  },
+  {
+   "kind": "h3",
+   "text": "Platelet Transfusion",
+   "section": "Ongoing Management",
+   "id": "b353",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Avoid transfusing platelets solely based on platelet count in non-bleeding children with sepsis, septic shock or sepsis-associated organ dysfunction and thrombocytopenia.",
+   "section": "Ongoing Management",
+   "id": "b354",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use clinical judgment to guide platelet transfusion, taking into account patient risk factors for bleeding, active bleeding or need for invasive procedures.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b355",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Children with oncological diagnoses may have an inherently higher risk of bleeding.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b356",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "There is no absolute platelet count threshold at which transfusion is absolutely indicated, however, the risk of spontaneous bleeding increases at very low platelet counts (eg, <10000-20000 cells/mm^3^).^[5]^",
+   "section": "Ongoing Management",
+   "id": "b357",
+   "page": 30
+  },
+  {
+   "kind": "h3",
+   "text": "Fresh Frozen Plasma (FFP)",
+   "section": "Ongoing Management",
+   "id": "b358",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Avoid using prophylactic fresh frozen plasma (FFP) transfusion in children with septic shock or sepsis-related disseminated intravascular coagulation (DIC) in the absence of active bleeding or significant bleeding risk factors.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b359",
+   "page": 30
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use clinical judgment to guide FFP transfusion, considering the individual patient’s bleeding risk, planned procedures, and overall clinical context.",
+   "section": "Ongoing Management",
+   "id": "b360",
+   "page": 30
+  },
+  {
+   "kind": "p",
+   "text": "For patients with signs and symptoms of DIC, refer to the ARIA Guide Clinical Practice Recommendations for DIC.",
+   "section": "Ongoing Management",
+   "id": "b361",
+   "page": 31
+  },
+  {
+   "kind": "h3",
+   "text": "Plasma Exchange and Renal Replacement",
+   "section": "Ongoing Management",
+   "id": "b362",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not routinely use plasma exchange (PLEX) in children with septic shock or other sepsis-associated organ dysfunction in the absence of thrombocytopenia-associated multiple organ failure (TAMOF).^[5,7]^",
+   "section": "Ongoing Management",
+   "id": "b363",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use renal replacement therapy (RRT) to prevent or treat fluid overload in children with septic shock or other sepsis-associated organ dysfunction who are unresponsive to fluid restriction and diuretic therapy.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b364",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "RRT should generally be deferred during active, uncontrolled septic shock, as initiation may worsen hemodynamic instability, unless one or more of the following conditions are present^[43]^:",
+   "section": "Ongoing Management",
+   "id": "b365",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Refractory fluid overload compromising organ function (eg, severe pulmonary edema)",
+   "section": "Ongoing Management",
+   "id": "b366",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Life-threatening electrolyte abnormalities (eg, hyperkalemia, hyponatremia, hyperphosphatemia) and/or severe refractory metabolic acidosis not responding to medical management.",
+   "section": "Ongoing Management",
+   "id": "b367",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Rapidly progressive acute kidney injury with life-threatening uremic complications (eg, pericarditis, encephalopathy).",
+   "section": "Ongoing Management",
+   "id": "b368",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "When RRT is initiated in patients with hemodynamic instability, continuous modalities (eg, CRRT) are preferred over intermittent therapies to minimize abrupt fluid shifts.",
+   "section": "Ongoing Management",
+   "id": "b369",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Review and adjust medication dosing in patients receiving PLEX or RRT to ensure appropriate drug levels, efficacy, and avoidance of toxicity, as PLEX and RRT may cause altered drug clearance and volume distribution.",
+   "section": "Ongoing Management",
+   "id": "b370",
+   "page": 31
+  },
+  {
+   "kind": "h3",
+   "text": "IV Immune Globulin (IVIG)",
+   "section": "Ongoing Management",
+   "id": "b371",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Avoid routine use of IVIG in children with septic shock or other sepsis-associated organ dysfunction solely for the purpose of augmenting passive immunity.^[5,7]^",
+   "section": "Ongoing Management",
+   "id": "b372",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider IVIG administration, if available, in select patients, including those with primary humoral immunodeficiency, or immunocompromised patients (eg, post-hematopoietic cell transplant) with documented hypogammaglobulinemia.^[5,7]^",
+   "section": "Ongoing Management",
+   "id": "b373",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Suggested dosing is 0.4-0.6 g/kg IV as a single dose^[44]^",
+   "section": "Ongoing Management",
+   "id": "b374",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Repeat dosing is not routinely recommended and should be guided by immunology or infectious diseases consultation.",
+   "section": "Ongoing Management",
+   "id": "b375",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider administering IVIG, if available, in cases of toxic shock syndrome (TSS), especially when streptococcal etiology is suspected or confirmed.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b376",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "The appropriate dosage should be based on local clinical guidelines, patient factors, and institutional practices.",
+   "section": "Ongoing Management",
+   "id": "b377",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "A commonly used dosage for TSS is a single dose of 2 g/kg adjusted body weight",
+   "section": "Ongoing Management",
+   "id": "b378",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Alternate dosing strategy: 1 g/kg on day 1 and 0.5 g/kg on days 2 and 3^[45]^",
+   "section": "Ongoing Management",
+   "id": "b379",
+   "page": 31
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "The decision to use IVIG should be made in consultation with Infectious Disease or Critical Care specialists, if available.",
+   "section": "Ongoing Management",
+   "id": "b380",
+   "page": 31
+  },
+  {
+   "kind": "h2",
+   "text": "Endocrine and Metabolic",
+   "section": "Ongoing Management",
+   "id": "b381",
+   "page": 32
+  },
+  {
+   "kind": "h3",
+   "text": "Glucose Control",
+   "section": "Ongoing Management",
+   "id": "b382",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider targeting blood glucose levels below 180 mg/dL (10 mmol/L) in children who develop persistent hyperglycemia.^[5]^ Balance potential benefits against the harms of hypoglycemia.^[46]^",
+   "section": "Ongoing Management",
+   "id": "b383",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Avoid the use of insulin therapy to maintain a blood glucose level at or below 140 mg/dL (7.8 mmol/L) in children with sepsis and hyperglycemia.^[5,7]^",
+   "section": "Ongoing Management",
+   "id": "b384",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "No specific recommendation is available regarding a target lower limit blood glucose level; however, hypoglycemia must be actively avoided.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b385",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Blood glucose <55 mg/dL, particularly when associated with clinical symptoms (eg, altered mental status, seizures, hemodynamic instability), requires immediate intervention, including adjustment or discontinuation of insulin therapy and prompt glucose administration.^[47]^",
+   "section": "Ongoing Management",
+   "id": "b386",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Blood glucose <70 mg/dL should be considered a warning threshold, prompting reassessment of insulin dosing, nutritional intake, and monitoring frequency.^[47]^",
+   "section": "Ongoing Management",
+   "id": "b387",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "When insulin therapy is used, initiate cautiously at the lowest effective dose and titrate according to institutional protocols, minimizing the risk of hypoglycemia.^[46]^",
+   "section": "Ongoing Management",
+   "id": "b388",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Although there is no consensus regarding the optimal frequency of blood glucose monitoring, children receiving continuous insulin infusion therapy should undergo frequent glucose assessment.^[46]^",
+   "section": "Ongoing Management",
+   "id": "b389",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Monitor blood glucose every 1-2 hours at a minimum during initiation of insulin therapy or following dose adjustments.",
+   "section": "Ongoing Management",
+   "id": "b390",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Monitoring may be spaced to every 2-4 hours once glucose levels are stable, and there are no changes in insulin infusion, nutrition, or concomitant medications.",
+   "section": "Ongoing Management",
+   "id": "b391",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "More frequent monitoring may be necessary in this patient population (children with malignancy) and in children with liver dysfunction, malnutrition, or limited glycogen reserves.",
+   "section": "Ongoing Management",
+   "id": "b392",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "In settings where reliable and frequent glucose monitoring cannot be performed, consider avoiding insulin therapy, and instead attempt to treat the underlying illness, optimize nutrition, and reduce iatrogenic hyperglycemia (eg, excessive dextrose administration).",
+   "section": "Ongoing Management",
+   "id": "b393",
+   "page": 32,
+   "adapted": true
+  },
+  {
+   "kind": "h3",
+   "text": "Thyroid Function",
+   "section": "Ongoing Management",
+   "id": "b394",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Avoid the routine measurement of thyroid hormone levels in children with sepsis or septic shock.^[6]^",
+   "section": "Ongoing Management",
+   "id": "b395",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Abnormal results commonly reflect non-thyroidal illness rather than true thyroid dysfunction.",
+   "section": "Ongoing Management",
+   "id": "b396",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Avoid the routine use of levothyroxine in children with septic shock and other sepsis-associated organ dysfunction who demonstrate findings consistent with sick euthyroid syndrome (non-thyroidal illness).^[5]^",
+   "section": "Ongoing Management",
+   "id": "b397",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Sick euthyroid syndrome is characterized by a low total and/or free T3, normal or low T4, normal or low TSH, absence of pre-existing primary or central thyroid disease, and as an adaptive metabolic response during critical illness.^[48]^",
+   "section": "Ongoing Management",
+   "id": "b398",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Continue thyroid hormone replacement therapy for children with known pre-existing hypothyroidism (primary or central) during sepsis management.^[49]^",
+   "section": "Ongoing Management",
+   "id": "b399",
+   "page": 32
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Dose adjustments may be needed based on enteral tolerance or clinical status.",
+   "section": "Ongoing Management",
+   "id": "b400",
+   "page": 33
+  },
+  {
+   "kind": "h3",
+   "text": "Nutrition",
+   "section": "Ongoing Management",
+   "id": "b401",
+   "page": 33
+  },
+  {
+   "kind": "p",
+   "text": "Nutrition is an integral component of supportive care in children with cancer and sepsis. Given the evolving and limited evidence, nutritional strategies should prioritize safety, feasibility, and avoidance of harm.",
+   "section": "Ongoing Management",
+   "id": "b402",
+   "page": 33
+  },
+  {
+   "kind": "h4",
+   "text": "Nutritional Assessment",
+   "section": "Ongoing Management",
+   "id": "b403",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Conduct a nutritional assessment on admission and periodically thereafter in all children with sepsis, with the participation of a multidisciplinary team including nutrition specialists, if available.^[6]^",
+   "section": "Ongoing Management",
+   "id": "b404",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "In resource-limited settings, simple bedside screening (eg, anthropometrics, history of recent weight loss or poor intake) should be used to identify children at risk or with malnutrition and prioritize nutritional support.",
+   "section": "Ongoing Management",
+   "id": "b405",
+   "page": 33,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Refer to the ARIA Guide Nutrition Clinical Practice Recommendations for information on nutritional assessment and management of malnutrition in children with cancer.",
+   "section": "Ongoing Management",
+   "id": "b406",
+   "page": 33
+  },
+  {
+   "kind": "h4",
+   "text": "Enteral Nutrition",
+   "section": "Ongoing Management",
+   "id": "b407",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use enteral nutrition as the preferred method of feeding in children with sepsis or septic shock when the gastrointestinal tract is functional.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b408",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Start early enteral nutrition within 48 hours of admission in children with sepsis or septic shock who are adequately resuscitated and have no contraindications to enteral feeding.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b409",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Do not delay or withhold enteral nutrition based solely on the administration of inotropes or vasoactive medications, provided the patient is hemodynamically stable or improving.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b410",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Enteral feeding should be used with caution or deferred in children with^[50]^:",
+   "section": "Ongoing Management",
+   "id": "b411",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 4,
+   "text": "Escalating or high-dose vasoactive support, particularly multiple agents, or rapidly increasing doses.",
+   "section": "Ongoing Management",
+   "id": "b412",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 4,
+   "text": "Clinical signs of impaired gut perfusion (eg, rising lactate, persistent metabolic acidosis, abdominal distension or pain, absent bowel sounds, gastrointestinal bleeding).",
+   "section": "Ongoing Management",
+   "id": "b413",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 4,
+   "text": "Severe underlying gastrointestinal pathology including graft-versus-host disease (GVHD), severe colitis or enteritis, bowel obstruction, ischemia, or perforation.",
+   "section": "Ongoing Management",
+   "id": "b414",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Start enteral feeds at low “trophic” rates and increase feeding in a stepwise fashion towards nutritional goals as tolerated.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b415",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Closely monitor for feeding intolerance (eg, emesis, abdominal distension, diarrhea), particularly during the first 24-48 hours of feeding or during changes in vasoactive support.",
+   "section": "Ongoing Management",
+   "id": "b416",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Hold or reduce enteral nutrition if there is evidence of feeding intolerance or worsening hemodynamic instability and reassess once clinical status improves.^[50]^",
+   "section": "Ongoing Management",
+   "id": "b417",
+   "page": 33
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Prefer gastric tube feeding over post-pyloric feeding tubes for children with septic shock or other sepsis-associated organ dysfunction who have no contraindications to enteral feeding.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b418",
+   "page": 33
+  },
+  {
+   "kind": "h4",
+   "text": "Parenteral Nutrition",
+   "section": "Ongoing Management",
+   "id": "b419",
+   "page": 34
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use parenteral nutrition in children with sepsis who cannot tolerate enteral nutrition or when enteral feeding is contraindicated.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b420",
+   "page": 34
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider starting parenteral nutrition earlier for infants and children with malnutrition.",
+   "section": "Ongoing Management",
+   "id": "b421",
+   "page": 34
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider holding parenteral nutrition in the first few days of PICU admission in older children with no evidence of malnutrition and septic shock or other sepsis-associated organ dysfunction.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b422",
+   "page": 34
+  },
+  {
+   "kind": "h4",
+   "text": "Nutritional Supplements",
+   "section": "Ongoing Management",
+   "id": "b423",
+   "page": 34
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not routinely supplement with glutamine, arginine, selenium, zinc, vitamin D, ascorbic acid, or thiamine in children with septic shock or another sepsis-associated organ dysfunction.",
+   "section": "Ongoing Management",
+   "id": "b424",
+   "page": 34
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider supplementation only if there is documented or highly suspected deficit of these micronutrients.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b425",
+   "page": 34
+  },
+  {
+   "kind": "h4",
+   "text": "Feeding Intolerance",
+   "section": "Ongoing Management",
+   "id": "b426",
+   "page": 34
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Avoid the routine use of gastric residual volume as an indicator for reducing or stopping nutrition in children with septic shock or other sepsis-associated organ dysfunction.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b427",
+   "page": 34
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Avoid the routine use of prokinetic agents to treat feeding intolerance in children with sepsis and septic shock.^[5,6]^",
+   "section": "Ongoing Management",
+   "id": "b428",
+   "page": 34
+  },
+  {
+   "kind": "h3",
+   "text": "GI Prophylaxis",
+   "section": "Ongoing Management",
+   "id": "b429",
+   "page": 34
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Avoid the routine use of stress ulcer prophylaxis in critically ill children with septic shock or other sepsis-associated organ dysfunction, except in patients with important risk factors for gastrointestinal bleeding (eg, coagulopathy, persistent shock, mechanical ventilation >48 hours, multiple organ dysfunction).^[5]^",
+   "section": "Ongoing Management",
+   "id": "b430",
+   "page": 34
+  },
+  {
+   "kind": "h2",
+   "text": "Deep Vein Thrombosis (DVT) Prophylaxis",
+   "section": "Ongoing Management",
+   "id": "b431",
+   "page": 34
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not routinely use deep vein thrombosis (DVT) prophylaxis (mechanical or pharmacologic) in critically ill children with septic shock or other sepsis-associated organ dysfunction.^[5]^",
+   "section": "Ongoing Management",
+   "id": "b432",
+   "page": 34
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider using prophylaxis in selected populations at higher risk for thromboembolism (eg, those with central venous catheter, prolonged immobility).^[5]^",
+   "section": "Ongoing Management",
+   "id": "b433",
+   "page": 34
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Avoid prophylaxis in patients with a high risk of bleeding, including those with active bleeding, severe coagulopathy, or thrombocytopenia. In such cases, the potential benefits must be carefully weighed against the risk and costs.",
+   "section": "Ongoing Management",
+   "id": "b434",
+   "page": 34
+  },
+  {
+   "kind": "p",
+   "text": "Please refer to the ARIA Guide Thromboembolic Events Clinical Practice Recommendations for information on prevention, diagnosis, and management of thromboembolic events.",
+   "section": "Ongoing Management",
+   "id": "b435",
+   "page": 34
+  },
+  {
+   "kind": "h1",
+   "text": "Monitoring and Assessment",
+   "section": "Monitoring and Assessment",
+   "id": "b436",
+   "page": 35
+  },
+  {
+   "kind": "h2",
+   "text": "Clinical Assessment",
+   "section": "Monitoring and Assessment",
+   "id": "b437",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Monitor the following clinical parameters in all children with suspected or confirmed sepsis, with escalation of monitoring intensity based on illness severity (septic shock):",
+   "section": "Monitoring and Assessment",
+   "id": "b438",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Temperature, heart rate, respiratory rate, pulse oximetry, blood pressure (non-invasive initially; invasive if indicated), urine output, and mental status.^[5,6,7]^",
+   "section": "Monitoring and Assessment",
+   "id": "b439",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Continuous electrocardiographic monitoring is recommended for children with septic shock or those receiving vasoactive infusions and generally requires management in a monitored setting.^[5,6,7]^",
+   "section": "Monitoring and Assessment",
+   "id": "b440",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use advanced hemodynamic monitoring to complement (not replace) serial clinical assessment, when available and performed by trained personnel.",
+   "section": "Monitoring and Assessment",
+   "id": "b441",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "These may include invasive arterial pressure monitoring, central venous oxygen saturation (ScvO2), and cardiac output monitoring, when feasible.^[6]^",
+   "section": "Monitoring and Assessment",
+   "id": "b442",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Point of care ultrasound (POCUS) may be used as an adjunct to clinical monitoring to support assessment of:",
+   "section": "Monitoring and Assessment",
+   "id": "b443",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Cardiac function (eg, qualitative ventricular systolic function)",
+   "section": "Monitoring and Assessment",
+   "id": "b444",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Intravascular volume status and venous filling (eg, inferior vena cava size and collapsibility)",
+   "section": "Monitoring and Assessment",
+   "id": "b445",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Evidence of fluid intolerance (eg, B-lines suggestive of pulmonary congestion, pleural effusions)",
+   "section": "Monitoring and Assessment",
+   "id": "b446",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "POCUS should not replace serial clinical examination and should be interpreted in the context of the overall clinical picture.",
+   "section": "Monitoring and Assessment",
+   "id": "b447",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Assess fluid responsiveness using clinical findings, such as:",
+   "section": "Monitoring and Assessment",
+   "id": "b448",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Trends in heart rate, blood pressure, capillary refill time, temperature difference between peripheral and central skin, pulse quality, urine output, and test results (eg, changes in venous lactate, echocardiography findings, if available).",
+   "section": "Monitoring and Assessment",
+   "id": "b449",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Avoid relying on bedside clinical signs alone to classify septic shock in children as “warm” or “cold,”^[5]^ as this may be misleading. Use integrated clinical assessment and, where available, hemodynamic data to guide therapy.",
+   "section": "Monitoring and Assessment",
+   "id": "b450",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Incorporate clinician judgment and caregiver (parent/guardian) concerns, along with known comorbidities (eg, immunosuppression) to guide clinical decision-making, escalation of care, and treatment decisions.^[6]^",
+   "section": "Monitoring and Assessment",
+   "id": "b451",
+   "page": 35
+  },
+  {
+   "kind": "h2",
+   "text": "Laboratory Studies",
+   "section": "Monitoring and Assessment",
+   "id": "b452",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider obtaining serial lactate measurements, if available, rather than relying on a single value to help guide ongoing resuscitation and monitor trends in perfusion and clinical response.^[22]^",
+   "section": "Monitoring and Assessment",
+   "id": "b453",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider using procalcitonin and/or C-reactive protein (CRP), if available, as an adjunct to clinical assessment to support initial evaluation or ongoing management of sepsis or septic shock.^[6]^",
+   "section": "Monitoring and Assessment",
+   "id": "b454",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Procalcitonin may be helpful in differentiating bacterial infection from non-infectious inflammation. Interpretation should account for the patient’s underlying condition, illness severity, and timing relative to symptom onset.^[51]^",
+   "section": "Monitoring and Assessment",
+   "id": "b455",
+   "page": 35
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use CRP with caution, particularly in children with cancer and recent or ongoing chemotherapy, as CRP levels may be chronically elevated or non-specifically increased, limiting its utility for distinguishing infection and guiding management decisions.^[52]^",
+   "section": "Monitoring and Assessment",
+   "id": "b456",
+   "page": 36
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not use ferritin as a priority biomarker in initial assessment of sepsis and septic shock, due to its nonspecific nature and limited availability in many settings.^[6]^",
+   "section": "Monitoring and Assessment",
+   "id": "b457",
+   "page": 36
+  },
+  {
+   "kind": "h2",
+   "text": "Organ Dysfunction Scoring",
+   "section": "Monitoring and Assessment",
+   "id": "b458",
+   "page": 36
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Multiple organ dysfunction scores^[4,6,53,54,55]^ have been developed to assess the severity of organ failure and help predict patient outcomes. However, these scores often fail to capture early sepsis, as they tend to increase in more advanced or severe organ dysfunction.",
+   "section": "Monitoring and Assessment",
+   "id": "b459",
+   "page": 36
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "In pediatric oncology populations, these scores are poor predictors of mortality and lack universal validation. Therefore, we cannot make a recommendation for the use of any particular scoring tool for routine clinical decision-making in this population.^[56,57]^",
+   "section": "Monitoring and Assessment",
+   "id": "b460",
+   "page": 36
+  },
+  {
+   "kind": "h2",
+   "text": "Institutional Systems and Processes",
+   "section": "Monitoring and Assessment",
+   "id": "b461",
+   "page": 36,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Optimal sepsis care requires not only correct clinical decisions, but reliable systems, interdisciplinary collaboration, and continuous process evaluation.^[8]^",
+   "section": "Monitoring and Assessment",
+   "id": "b462",
+   "page": 36
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Each institution should develop and maintain a sepsis action plan tailored to its available resources, staffing model, and patient population.",
+   "section": "Monitoring and Assessment",
+   "id": "b463",
+   "page": 36
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "In resource-limited settings, plans should emphasize:",
+   "section": "Monitoring and Assessment",
+   "id": "b464",
+   "page": 36
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Early recognition",
+   "section": "Monitoring and Assessment",
+   "id": "b465",
+   "page": 36
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Timely antimicrobials",
+   "section": "Monitoring and Assessment",
+   "id": "b466",
+   "page": 36
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Rational fluid and vasoactive use",
+   "section": "Monitoring and Assessment",
+   "id": "b467",
+   "page": 36
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Early referral pathways for advanced care",
+   "section": "Monitoring and Assessment",
+   "id": "b468",
+   "page": 36
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Protocols should be regularly updated, incorporating new evidence, local epidemiology, and lessons from internal reviews.",
+   "section": "Monitoring and Assessment",
+   "id": "b469",
+   "page": 36
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Education and simulation-based training for frontline healthcare personnel are encouraged to improve recognition, team communication, and adherence to sepsis pathways (see Additional Resources).^[58]^",
+   "section": "Monitoring and Assessment",
+   "id": "b470",
+   "page": 36
+  },
+  {
+   "kind": "h1",
+   "text": "Resources",
+   "section": "Resources",
+   "id": "b471",
+   "page": 36
+  },
+  {
+   "kind": "h2",
+   "text": "Patient Education (Links to Together)",
+   "section": "Resources",
+   "id": "b472",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "The [**Together by St. Jude™ online**](https://together.stjude.org/en-us) resource, produced by St. Jude Children’s Research Hospital, provides families with trustworthy information about childhood cancer. Links provided are relevant to the specific recommendations for sepsis and septic shock.",
+   "section": "Resources",
+   "id": "b473",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "[**Levofloxacin**](https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/levofloxacin.html)",
+   "section": "Resources",
+   "id": "b474",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "[**Dopamine**](https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/dopamine.html)",
+   "section": "Resources",
+   "id": "b475",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "[**IVIG**](https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/intravenous-immune-globulin-ivig.html)",
+   "section": "Resources",
+   "id": "b476",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "[**Hydrocortisone**](https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/hydrocortisone.html)",
+   "section": "Resources",
+   "id": "b477",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "[**Glutamine**](https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/l-glutamine.html)",
+   "section": "Resources",
+   "id": "b478",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "[**Parenteral Nutrition (Selenium, Zinc)**](https://together.stjude.org/en-us/care-support/clinical-nutrition/parenteral-nutrition.html)",
+   "section": "Resources",
+   "id": "b479",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "[**Third Generation Cephalosporin - Ceftazidime**](https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/ceftazidime.html)",
+   "section": "Resources",
+   "id": "b480",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "[**Amphotericin**](https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/amphotericin-b.html)",
+   "section": "Resources",
+   "id": "b481",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "[**Fourth Generation Cephalosporin - Cefepime**](https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/cefepime.html)",
+   "section": "Resources",
+   "id": "b482",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "[**Aminoglycoside**](https://together.stjude.org/en-us/patient-education-resources/medicines-pharmacy/mt-rnr1-and-aminoglycosides.html)",
+   "section": "Resources",
+   "id": "b483",
+   "page": 37
+  },
+  {
+   "kind": "h2",
+   "text": "Additional Resources",
+   "section": "Resources",
+   "id": "b484",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "Surviving Sepsis Campaign, [Initial Resuscitation Algorithm for Children](https://www.sccm.org/Admin/getmedia/cde6bdbd-cd1f-4ca9-a394-0673bdaba71b/Initial-Resuscitation-Algorithm-for-Children.pdf)",
+   "section": "Resources",
+   "id": "b485",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "StatPearls, [Intraosseous Vascular Access](https://www.ncbi.nlm.nih.gov/sites/books/NBK554373/)",
+   "section": "Resources",
+   "id": "b486",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "Centers for Disease Control, [Hospital Sepsis Program Core Elements](https://www.cdc.gov/sepsis/hcp/core-elements/index.html)",
+   "section": "Resources",
+   "id": "b487",
+   "page": 37
+  },
+  {
+   "kind": "p",
+   "text": "Children’s Hospital of Philadelphia, [Clinical Pathway for the Child at Risk for Adrenal Suppression: Stress Steroid Dosing and Weaning Recommendations](https://www.chop.edu/clinical-pathway/steroid-stress-dosing-and-weaning-clinical-pathway)",
+   "section": "Resources",
+   "id": "b488",
+   "page": 37
+  },
+  {
+   "kind": "h1",
+   "text": "Appendix I. Methodology",
+   "section": "Appendix I. Methodology",
+   "id": "b489",
+   "page": 44
+  },
+  {
+   "kind": "p",
+   "text": "The formal methodology manuscript is currently in progress. Finalized content will be added here upon the completion, review, and publishing of this methodology manuscript.",
+   "section": "Appendix I. Methodology",
+   "id": "b490",
+   "page": 44
+  },
+  {
+   "kind": "p",
+   "text": "Recommendations in this guideline were extracted from existing clinical practice guidelines (CPG) following the hierarchy below (see Figure). The level of CPG for each recommendation is noted in the reference list.",
+   "section": "Appendix I. Methodology",
+   "id": "b491",
+   "page": 44
+  },
+  {
+   "kind": "h3",
+   "text": "Hierarchy of Clinical Practice Guidelines",
+   "section": "Appendix I. Methodology",
+   "id": "b492",
+   "page": 44
+  },
+  {
+   "kind": "h1",
+   "text": "A Word About the Global Partners",
+   "section": "A Word About the Global Partners",
+   "id": "b493",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "Since its founding in 1962, **St. Jude Children’s Research Hospital** has been committed to finding cures and saving children with cancer and other life-threatening diseases through research and treatment. Discoveries made by St. Jude are freely shared with the global scientific community. Today, more than 80 percent of children with cancer live in low- and middle-income countries. In parallel with **St. Jude Global** (an initiative focused on supporting global pediatric oncology and hematology outreach), the Department of **Global Pediatric Medicine** unites doctors and scientists with expertise in international medicine, epidemiology, health economics, and health policy. These professionals work together to help speed progress against childhood cancer, blood disorders, and other life-threatening diseases. Our goal is to give children with cancer access to quality care no matter where they live.",
+   "section": "A Word About the Global Partners",
+   "id": "b494",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "The **Société Internationale d’Oncologie Pédiatrique/International Society of Paediatric Oncology (SIOP)** was formed on November 6, 1969, as a small group of specialists at the Institute Gustave-Roussy (IGR) in Villejuif, Paris, whose mission it was to advance the study and care of children with cancer in underdeveloped nations and societies. SIOP has transformed itself into a truly global, multifaceted organization and is the only global multidisciplinary society entirely devoted to pediatric and adolescent cancer. The society has members worldwide, including doctors, nurses, other healthcare professionals, scientists, and researchers. Our members are dedicated to increasing knowledge about all aspects of childhood cancer.",
+   "section": "A Word About the Global Partners",
+   "id": "b495",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "The success of a 2003 SIOP congress gave rise to the **Paediatric Radiation Oncology Society (PROS)**. As pediatric radiation oncologists met regularly at the annual SIOP meetings, a formal proposal was made to form an independent pediatric radiation oncology society. Accordingly, at the 2005 SIOP meeting in Vancouver, Canada, a motion was carried on 19 September 2005 to proceed with the formation of the new organization. PROS was officially created in Lyon on 1 March 2006, when the official statutes were submitted to the Préfecture du Rhône.",
+   "section": "A Word About the Global Partners",
+   "id": "b496",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "**Childhood Cancer International (CCI)** was founded in 1994 as an umbrella organization of childhood cancer grassroots and national parent organizations. Today, CCI is the largest patient support organization for childhood cancer. It is a global, parent-driven non-profit that represents more than 170 parent organizations, childhood cancer survivor associations, childhood cancer support groups, and cancer societies in more 90 countries across 5 continents.",
+   "section": "A Word About the Global Partners",
+   "id": "b497",
+   "page": 45
+  },
+  {
+   "kind": "p",
+   "text": "The **International Society of Paediatric Surgical Oncology (IPSO)** is an international society of surgeons, who specialize in the surgical care of children with cancer. IPSO is a truly global organization, with an expanding membership in all parts of the world. At the last count, 50 countries were represented. Membership is open to all surgeons who have a demonstrable commitment to pediatric surgical oncology. The society is always keen to attract new members.",
+   "section": "A Word About the Global Partners",
+   "id": "b498",
+   "page": 45
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "US Food and Drug Administration, Institute for Safe Medication Practices. FDA and ISMP Lists of Look-Alike Drug Names with Recommended Tall Man Letters. 2023. [https://home.ecri.org/blogs/ismp-resources/look-alike-drug-names-with-recommended-tall-man-mixed-case-letters](https://home.ecri.org/blogs/ismp-resources/look-alike-drug-names-with-recommended-tall-man-mixed-case-letters)",
+   "level": "N/A"
+  },
+  {
+   "n": 2,
+   "text": "Lehrnbecher T, Averbuch D, Castagnola E, et al. 8th European Conference on Infections in Leukaemia: 2020 guidelines for the use of antibiotics in paediatric patients with cancer or post-haematopoietic cell transplantation. Lancet Oncol. Jun 2021;22(6):e270-e280. doi:10.1016/S1470-2045(20)30725-7",
+   "level": "Level 1"
+  },
+  {
+   "n": 3,
+   "text": "Seo SK, Liu C, Dadwal SS. Infectious Disease Complications in Patients with Cancer. Crit Care Clin. Jan 2021;37(1):69-84. doi:10.1016/j.ccc.2020.09.001",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 4,
+   "text": "Schlapbach LJ, Watson RS, Sorce LR, et al. International Consensus Criteria for Pediatric Sepsis and Septic Shock. JAMA. Feb 27 2024;331(8):665-674. doi:10.1001/jama.2024.0179",
+   "level": "Level 1"
+  },
+  {
+   "n": 5,
+   "text": "Weiss SL, Peters MJ, Alhazzani W, et al. Surviving Sepsis Campaign International Guidelines for the Management of Septic Shock and Sepsis-Associated Organ Dysfunction in Children. Pediatr Crit Care Med. Feb 2020;21(2):e52-e106. doi:10.1097/PCC.0000000000002198",
+   "level": "Level 1"
+  },
+  {
+   "n": 6,
+   "text": "Fernández-Sarmiento J, De Souza DC, Martinez A, et al. Latin American Consensus on the Management of Sepsis in Children: Sociedad Latinoamericana de Cuidados Intensivos Pediátricos [Latin American Pediatric Intensive Care Society] (SLACIP) Task Force: Executive Summary. J Intensive Care Med. Jun 2022;37(6):753-763. doi:10.1177/08850666211054444",
+   "level": "Level 1"
+  },
+  {
+   "n": 7,
+   "text": "Egi M, Ogura H, Yatabe T, et al. The Japanese Clinical Practice Guidelines for Management of Sepsis and Septic Shock 2020 (J-SSCG 2020). Acute Med Surg. Jan-Dec 2021;8(1):e659. doi:10.1002/ams2.659",
+   "level": "Level 1"
+  },
+  {
+   "n": 8,
+   "text": "Kortz TB, Hidalgo JL, Akech SO, et al. 10 steps to improve sepsis care in low-resource settings. Crit Care Med. Apr 1 2026;54(4):939-949. doi:10.1097/CCM.0000000000007090",
+   "level": "Level 2"
+  },
+  {
+   "n": 9,
+   "text": "Arias AV, Lintner-Rivera M, Shafi NI, et al. A research definition and framework for acute paediatric critical illness across resource-variable settings: a modified Delphi consensus. Lancet Glob Health. Feb 2024;12(2):e331-e340. doi:10.1016/S2214-109X(23)00537-5",
+   "level": "Level 1"
+  },
+  {
+   "n": 10,
+   "text": "American Heart Association. Pediatric Advanced Life Support Provider Manual. American Hearth Association; 2016.",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 11,
+   "text": "Bembea MM, Agus M, Akcan-Arikan A, et al. Pediatric Organ Dysfunction Information Update Mandate (PODIUM) Contemporary Organ Dysfunction Criteria: Executive Summary. Pediatrics. Jan 1 2022;149(1 Suppl 1):S1-S12. doi:10.1542/peds.2021-052888B",
+   "level": "Level 1"
+  },
+  {
+   "n": 12,
+   "text": "Sepanski RJ, Godambe SA, Mangum CD, Bovat CS, Zaritsky AL, Shah SH. Designing a pediatric severe sepsis screening tool. Front Pediatr. 2014;2:56. doi:10.3389/fped.2014.00056",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 13,
+   "text": "Bradshaw C, Goodman I, Rosenberg R, Bandera C, Fierman A, Rudy B. Implementation of an Inpatient Pediatric Sepsis Identification Pathway. Pediatrics. Mar 2016;137(3):e20144082. doi:10.1542/peds.2014-4082",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 14,
+   "text": "Balamuth F, Alpern ER, Abbadessa MK, et al. Improving recognition of pediatric severe sepsis in the emergency department: contributions of a vital sign-based electronic alert and bedside clinician identification. Ann Emerg Med. Dec 2017;70(6):759-768 e2. doi:10.1016/j.annemergmed.2017.03.019",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 15,
+   "text": "Dieckmann RA, Brownstein D, Gausche-Hill M. The pediatric assessment triangle: a novel approach for the rapid evaluation of children. Pediatr Emerg Care. Apr 2010;26(4):312-5. doi:10.1097/PEC.0b013e3181d6db37",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 16,
+   "text": "Horeczko T, Enriquez B, McGrath NE, Gausche-Hill M, Lewis RJ. The Pediatric Assessment Triangle: accuracy of its application by nurses in the triage of children. J Emerg Nurs. Mar 2013;39(2):182-9. doi:10.1016/j.jen.2011.12.020",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 17,
+   "text": "Goldstein B, Giroir B, Randolph A, International Consensus Conference on Pediatric S. International pediatric sepsis consensus conference: definitions for sepsis and organ dysfunction in pediatrics. Pediatr Crit Care Med. Jan 2005;6(1):2-8. doi:10.1097/01.PCC.0000149131.72248.E6",
+   "level": "Level 4"
+  },
+  {
+   "n": 18,
+   "text": "World Health Organization. Sepsis. Updated 3 May. Accessed July 29, 2025. [https://www.who.int/news-room/fact-sheets/detail/sepsis](https://www.who.int/news-room/fact-sheets/detail/sepsis)",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 19,
+   "text": "de la Court JR, Bruns AHW, Roukens AHE, et al. The Dutch Working Party on Antibiotic Policy (SWAB) Recommendations for the Diagnosis and Management of Febrile Neutropenia in Patients with Cancer. Infect Dis Ther. Dec 2022;11(6):2063-2098. doi:10.1007/s40121-022-00700-1",
+   "level": "Level 1"
+  },
+  {
+   "n": 20,
+   "text": "Melgar M, Reljic T, Barahona G, et al. Guidance Statement for the Management of Febrile Neutropenia in Pediatric Patients Receiving Cancer-Directed Therapy in Central America and the Caribbean. JCO Glob Oncol. Mar 2020;6:508-517. doi:10.1200/JGO.19.00329",
+   "level": "Level 1"
+  },
+  {
+   "n": 21,
+   "text": "American Heart Association. Pediatric Advanced Life Support Provider Manual. eBook. American Heart Association; 2025. Accessed February 20, 2026. [https://shopcpr.heart.org/pals-provider-manual-ebook](https://shopcpr.heart.org/pals-provider-manual-ebook)",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 22,
+   "text": "Weiss SL, Peters MJ, Oczkowski SJW, et al. Surviving Sepsis Campaign International Guidelines for the Management of Sepsis and Septic Shock in Children 2026. Pediatr Crit Care Med. Apr 1 2026;27(4):379-434. doi:10.1097/PCC.0000000000003927",
+   "level": "Level 1"
+  },
+  {
+   "n": 23,
+   "text": "Lehrnbecher T, Robinson PD, Ammann RA, et al. Guideline for the Management of Fever and Neutropenia in Pediatric Patients With Cancer and Hematopoietic Cell Transplantation Recipients: 2023 Update. J Clin Oncol. Mar 20 2023;41(9):1774-1785. doi:10.1200/JCO.22.02224",
+   "level": "Level 1"
+  },
+  {
+   "n": 24,
+   "text": "Whelan SO, Mulrooney C, Moriarty F, Cormican M. Pediatric blood cultures-turning up the volume: a before and after intervention study. Eur J Pediatr. Jul 2024;183(7):3063-3071. doi:10.1007/s00431-024-05544-0",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 25,
+   "text": "Elbahlawan L, Qudeimat A, Morrison R, Schaller A. Fluid overload in children following hematopoietic cell transplant: a comprehensive review. J Clin Med. Oct 23 2024;13(21)doi:10.3390/jcm13216348",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 26,
+   "text": "Lintz VC, Vieira RA, Carioca FL, et al. Fluid accumulation in critically ill children: a systematic review and meta-analysis. EClinicalMedicine. Aug 2024;74:102714. doi:10.1016/j.eclinm.2024.102714",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 27,
+   "text": "Murugan R, Kazory A, Sgarabotto L, Ronco C. Fluid Overload and Precision Net Ultrafiltration in Critically Ill Patients. Cardiorenal Med. 2023;13(1):9-18. doi:10.1159/000527390",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 28,
+   "text": "Elbahlawan L, Morrison R, Li Y, et al. Outcome of acute respiratory failure secondary to engraftment in children after hematopoietic stem cell transplant. Front Oncol. 2020;10:584269. doi:10.3389/fonc.2020.584269",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 29,
+   "text": "Sallee CJ, Smith LS, Rowan CM, et al. Early Cumulative Fluid Balance and Outcomes in Pediatric Allogeneic Hematopoietic Cell Transplant Recipients With Acute Respiratory Failure: A Multicenter Study. Front Oncol. 2021;11:705602. doi:10.3389/fonc.2021.705602",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 30,
+   "text": "Van den Berghe G, de Zegher F, Lauwers P. Dopamine suppresses pituitary function in infants and children. Crit Care Med. Nov 1994;22(11):1747-53",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 31,
+   "text": "Weiss SL, Fitzgerald JC. Pediatric Sepsis Diagnosis, Management, and Sub-phenotypes. Pediatrics. Jan 1 2024;153(1)doi:10.1542/peds.2023-062967",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 32,
+   "text": "Du X, Xiong F, Hou Y, Yu X, Pan P. Levosimendan for sepsis-induced myocardial dysfunction: friend or foe? Front Cardiovasc Med. 2024;11:1520596. doi:10.3389/fcvm.2024.1520596",
+   "level": "Level 5 (Not a CPG"
+  },
+  {
+   "n": 33,
+   "text": "Aljabari S, Balch A, Larsen GY, Fluchel M, Workman JK. Severe sepsis-associated morbidity and mortality among critically ill children with cancer. J Pediatr Intensive Care. Sep 2019;8(3):122-129. doi:10.1055/s-0038-1676658",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 34,
+   "text": "Wolf J, Connell TG, Allison KJ, et al. Treatment and secondary prophylaxis with ethanol lock therapy for central line-associated bloodstream infection in paediatric cancer: a randomised, double-blind, controlled trial. Lancet Infect Dis. Aug 2018;18(8):854-863. doi:10.1016/S1473-3099(18)30224-X",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 35,
+   "text": "Böll B, Schalk E, Buchheidt D, et al. Central venous catheter-related infections in hematology and oncology: 2020 updated guidelines on diagnosis, management, and prevention by the Infectious Diseases Working Party (AGIHO) of the German Society of Hematology and Medical Oncology (DGHO). Ann Hematol. Jan 2021;100(1):239-259. doi:10.1007/s00277-020-04286-x",
+   "level": "Level 1"
+  },
+  {
+   "n": 36,
+   "text": "Rowan CM, Fitzgerald JC, Agulnik A, et al. Risk Factors for Noninvasive Ventilation Failure in Children Post-Hematopoietic Cell Transplant. Front Oncol. 2021;11:653607. doi:10.3389/fonc.2021.653607",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 37,
+   "text": "Emeriaud G, Lopez-Fernandez YM, Iyer NP, et al. Executive Summary of the Second International Guidelines for the Diagnosis and Management of Pediatric Acute Respiratory Distress Syndrome (PALICC-2). Pediatr Crit Care Med. Feb 1 2023;24(2):143-168. doi:10.1097/PCC.0000000000003147",
+   "level": "Level 1"
+  },
+  {
+   "n": 38,
+   "text": "Mowrer MC, Lima L, Nair R, et al. Pediatric Hematology and Oncology Patients on Extracorporeal Membrane Oxygenation: Outcomes in a Multicenter, Retrospective Cohort, 2009-2021. Pediatr Crit Care Med. Nov 1 2024;25(11):1026-1034. doi:10.1097/PCC.0000000000003584",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 39,
+   "text": "Ghafoor S, Fan K, Di Nardo M, et al. Extracorporeal membrane oxygenation candidacy in pediatric patients treated with hematopoietic stem cell transplant and chimeric antigen receptor T-cell therapy: an international survey. Front Oncol. 2021;11:798236. doi:10.3389/fonc.2021.798236",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 40,
+   "text": "Rulli I, Carcione AM, D'Amico F, Quartarone G, Chimenz R, Gitto E. Corticosteroids in Pediatric Septic Shock: A Narrative Review. J Pers Med. Dec 17 2024;14(12)doi:10.3390/jpm14121155",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 41,
+   "text": "Kilberg MJ, Vogiatzi MG. Summary of Stress Dose Management of a Child with Adrenal Insufficiency: Indications and Doses. In: Feingold KR, Adler RA, Ahmed SF, et al, eds. EndoText. e-Book. MDText.com, Inc., 2000. Accessed August 30, 2026.https://www.ncbi.nlm.nih.gov/books/NBK608067/table/pediat_adren_child.T.summary_of_stress_d/",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 42,
+   "text": "Burnham S, Vogiatzi M, Zook J, et al. Steroid Stress Dosing and Weaning Clinical Pathway – All Settings. Children's Hospital of Philadelphia. Updated October 2024. Accessed June 4, 2026. [https://www.chop.edu/clinical-pathway/steroid-stress-dosing-and-weaning-clinical-pathway](https://www.chop.edu/clinical-pathway/steroid-stress-dosing-and-weaning-clinical-pathway)",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 43,
+   "text": "Tandukar S, Palevsky PM. Continuous renal replacement therapy: who, when, why, and how. Chest. Mar 2019;155(3):626-638. doi:10.1016/j.chest.2018.09.004",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 44,
+   "text": "Arumugham VB, Rayi A. Intravenous Immunoglobulin (IVIG). In: StatPearls. e-Book. StatPearls Publishing. July 3, 2023. Accessed August 30, 2026. [https://www.ncbi.nlm.nih.gov/pubmed/32119333](https://www.ncbi.nlm.nih.gov/pubmed/32119333)",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 45,
+   "text": "Chuang YY, Huang YC, Lin TY. Toxic shock syndrome in children: epidemiology, pathogenesis, and management. Paediatr Drugs. 2005;7(1):11-25. doi:10.2165/00148581-200507010-00002",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 46,
+   "text": "Honarmand K, Sirimaturos M, Hirshberg EL, et al. Society of Critical Care Medicine Guidelines on Glycemic Control for Critically Ill Children and Adults 2024. Crit Care Med. Apr 1 2024;52(4):e161-e181. doi:10.1097/CCM.0000000000006174",
+   "level": "Level 1"
+  },
+  {
+   "n": 47,
+   "text": "Mathew P, Thoppil D. Hypoglycemia. In: StatPearls. e-Book. StatPearls Publishing. December 26, 2022. Accessed August 30, 2026. [https://www.ncbi.nlm.nih.gov/pubmed/30521262](https://www.ncbi.nlm.nih.gov/pubmed/30521262)",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 48,
+   "text": "Ganesan K, Anastasopoulou C, Wadud K. Euthyroid Sick Syndrome. In: StatPearls. e-Book. StatPearls Publishing. December 8, 2022. Accessed August 30, 2026. [https://www.ncbi.nlm.nih.gov/pubmed/29489255](https://www.ncbi.nlm.nih.gov/pubmed/29489255)",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 49,
+   "text": "Fliers E, Bianco AC, Langouche L, Boelen A. Thyroid function in critically ill patients. Lancet Diabetes Endocrinol. Oct 2015;3(10):816-25. doi:10.1016/S2213-8587(15)00225-9",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 50,
+   "text": "Covello LH, Ruiz Castro BG, Paulillo MC, Yacoub GB, de Sousa MM, Toledo D. Enteral Nutrition in Critically Ill Patients Using Vasoactive Drugs. In: Jalili M, ed. Nutrition During Intensive Care. IntechOpen; 2024.",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 51,
+   "text": "Schuetz P, Albrich W, Mueller B. Procalcitonin for diagnosis of infection and guide to antibiotic decisions: past, present and future. BMC Med. Sep 22 2011;9:107. doi:10.1186/1741-7015-9-107",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 52,
+   "text": "Ayaydin Murtezaoglu ES, Yilmaz E, Ozlu T. Evaluating Elevated CRP Levels as an Infection Marker: Implications for Chemotherapy Cycles in Lung Cancer Patients. Cureus. Feb 2025;17(2):e79243. doi:10.7759/cureus.79243",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 53,
+   "text": "Pollack MM, Holubkov R, Glass P, et al. Functional Status Scale: new pediatric outcome measure. Pediatrics. Jul 2009;124(1):e18-28. doi:10.1542/peds.2008-1987",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 54,
+   "text": "Matics TJ, Sanchez-Pinto LN. Adaptation and Validation of a Pediatric Sequential Organ Failure Assessment Score and Evaluation of the Sepsis-3 Definitions in Critically Ill Children. JAMA Pediatr. Oct 2 2017;171(10):e172352. doi:10.1001/jamapediatrics.2017.2352",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 55,
+   "text": "Leteurtre S, Duhamel A, Salleron J, et al. PELOD-2: an update of the PEdiatric logistic organ dysfunction score. Crit Care Med. Jul 2013;41(7):1761-73. doi:10.1097/CCM.0b013e31828a2bbd",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 56,
+   "text": "Wolf J, Rubnitz Z, Agulnik A, Ferrolino J, Sun Y, Tang L. Phoenix Sepsis Score and Risk of Attributable Mortality in Children With Cancer. JAMA Netw Open. Jun 3 2024;7(6):e2415917. doi:10.1001/jamanetworkopen.2024.15917",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 57,
+   "text": "Wösten-van Asperen RM, la Roi-Teeuw HM, Tissing WJE, et al. The Phoenix Sepsis Score in pediatric oncology patients with sepsis at PICU admission: test of performance in a European multicenter cohort, 2018-2020. Pediatr Crit Care Med. Feb 1 2025;26(2):e177-e185. doi:10.1097/PCC.0000000000003683",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 58,
+   "text": "Centers for Disease Control and Prevention. Hospital Sepsis Program Core Elements. US Dept of Health and Human Services; 2023:1-39. [https://www.cdc.gov/sepsis/core-elements.html](https://www.cdc.gov/sepsis/core-elements.html)",
+   "level": "Level 5 (Not a CPG)"
+  }
+ ],
+ "figureBoxes": []
+}

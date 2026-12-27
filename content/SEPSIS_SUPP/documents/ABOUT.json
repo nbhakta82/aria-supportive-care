@@ -1,0 +1,640 @@
+{
+ "_id": "ABOUT",
+ "sections": [
+  {
+   "title": "Preface",
+   "sectiondetails": [
+    {
+     "sNo": 1,
+     "blockId": "b002",
+     "page": 2,
+     "displayType": "PARAGRAPH",
+     "description": "**Comprehensive Management Guidelines for Childhood Cancer; Developing a Global Platform for Resource Adapted Child Cancer Treatment and Care.** The Adapted Resource and Implementation Application (ARIA) Guide collaboration between St. Jude Global and the International Society of Paediatric Oncology (SIOP) began in early 2020 and arose from a shared goal to close the global child cancer survival gap by providing trustworthy, safe, and effective guidance for the management of cancer in children, wherever they may live. The ARIA Guide addresses this need by developing practical and comprehensive childhood cancer management guidelines hosted on a free, intuitive web portal at: ARIAguide.org."
+    },
+    {
+     "sNo": 2,
+     "blockId": "b003",
+     "page": 2,
+     "displayType": "PARAGRAPH",
+     "description": "In partnership with the leadership of the Paediatric Radiation Oncology Society (PROS), Childhood Cancer International (CCI), and the International Society of Paediatric Surgical Oncology (IPSO), the ARIA Guide team also works with representatives from many international collaborative groups to develop detailed resource-adapted management guidelines for all major childhood cancers."
+    },
+    {
+     "sNo": 3,
+     "blockId": "b004",
+     "page": 2,
+     "displayType": "PARAGRAPH",
+     "description": "Each guideline aims to support healthcare teams in safely providing palliative care, supportive care, and survivorship care. With the shared interest of St. Jude, SIOP, CCI, IPSO, and PROS in closing the global childhood cancer survival gap and to meet the goals of the WHO (World Health Organization) Global Initiative for Childhood Cancer, the ARIA Guide collaboration represents a major global commitment to support the decision making and cancer care of healthcare providers worldwide."
+    },
+    {
+     "sNo": 4,
+     "blockId": "b005",
+     "page": 2,
+     "displayType": "PARAGRAPH",
+     "description": "**About the ARIA Guide: Adapted Resource and Implementation Application**",
+     "heading": 2
+    },
+    {
+     "sNo": 5,
+     "blockId": "b006",
+     "page": 2,
+     "displayType": "PARAGRAPH",
+     "description": "The ARIA Guide is both a global evidence-based guideline collaboration and a web-based clinical tool. Using an innovative methodology, each CPR integrates the available evidence-base with structured expert consensus to address knowledge gaps. When used appropriately, the ARIA Guide provides the best available supportive care for any child with cancer."
+    },
+    {
+     "sNo": 6,
+     "blockId": "b007",
+     "page": 2,
+     "displayType": "PARAGRAPH",
+     "description": "The intent of this guideline is to decrease mortality, increase survival, and enhance the quality of life for children, adolescents, and young adults diagnosed with cancer, wherever they may live."
+    },
+    {
+     "sNo": 7,
+     "blockId": "b008",
+     "page": 2,
+     "displayType": "PARAGRAPH",
+     "description": "**Equity Statement**",
+     "heading": 2
+    },
+    {
+     "sNo": 8,
+     "blockId": "b009",
+     "page": 2,
+     "displayType": "PARAGRAPH",
+     "description": "This work implicitly considers the impact of recommended interventions on equity and human rights as treatment recommendations are developed to ensure that every child has a relevant treatment option based on local available resources available. All recommendations are feasible, equitable, accessible and will be made freely available to any qualified health-care provider who meets the [terms of use and medical disclaimer](https://aria.stjude.org/terms-of-use) as disclosed on the ARIA Guide web portal."
+    },
+    {
+     "sNo": 9,
+     "blockId": "b010",
+     "page": 2,
+     "displayType": "PARAGRAPH",
+     "description": "**A Message from the ARIA Guide Co-Directors**",
+     "heading": 2
+    },
+    {
+     "sNo": 10,
+     "blockId": "b011",
+     "page": null,
+     "displayType": "PARAGRAPH",
+     "description": "This supportive care guideline guides the management of sepsis and septic shock in children across all resource settings. It was developed by a globally representative panel of healthcare professionals with relevant subject matter expertise and multidisciplinary perspectives. Where possible, contributors include representatives from collaborative groups that have published relevant clinical practice guidelines."
+    },
+    {
+     "sNo": 11,
+     "blockId": "b012",
+     "page": 3,
+     "displayType": "PARAGRAPH",
+     "description": "The ARIA Guide CPR development follows the processes and procedures established by the ARIA Guide Coordinating Center and the ARIA Guide Steering Committee, who represent the global partners: St. Jude Children’s Research Hospital, the International Society of Paediatric Oncology (SIOP), the Paediatric Radiation Oncology Society (PROS), Childhood Cancer International (CCI), and the International Society of Paediatric Surgical Oncology (IPSO). Details regarding the ARIA Guide methodology are available in the Methodology section of this document and Appendix I."
+    },
+    {
+     "sNo": 12,
+     "blockId": "b013",
+     "page": null,
+     "displayType": "PARAGRAPH",
+     "description": "This guideline was collaboratively developed by the ARIA Guide Coordinating Center, ARIA Guide Supportive Care team, and CPR‑specific panel collaborated under the guidance of the ARIA Guide Steering Committee."
+    },
+    {
+     "sNo": 13,
+     "blockId": "b014",
+     "page": 3,
+     "displayType": "PARAGRAPH",
+     "description": "On behalf of the ARIA Guide Steering Committee and ARIA Guide Coordinating Center, we wish to acknowledge and thank all who participated in this global effort to benefit children around the world."
+    },
+    {
+     "sNo": 14,
+     "blockId": "b015",
+     "page": 3,
+     "displayType": "PARAGRAPH",
+     "description": "**Nickhill Bhakta (USA) Michael Sullivan (Australia)**"
+    },
+    {
+     "sNo": 15,
+     "blockId": "b016",
+     "page": 3,
+     "displayType": "PARAGRAPH",
+     "description": "ARIA Guide Co-Director ARIA Guide Co-Director"
+    },
+    {
+     "sNo": 16,
+     "blockId": "b017",
+     "page": 3,
+     "displayType": "PARAGRAPH",
+     "description": "St. Jude Global Representative International Society of Paediatric Oncology"
+    },
+    {
+     "sNo": 17,
+     "blockId": "b018",
+     "page": 3,
+     "displayType": "PARAGRAPH",
+     "description": "(SIOP) Representative"
+    },
+    {
+     "sNo": 18,
+     "blockId": "b019",
+     "page": 3,
+     "displayType": "PARAGRAPH",
+     "description": "**The ARIA Guide Supportive Care Team**"
+    },
+    {
+     "sNo": 19,
+     "blockId": "b020",
+     "page": 3,
+     "displayType": "PARAGRAPH",
+     "description": "Sheena Mukkada, Liz Sniderman, Ambuj Kumar, Tea Reljic, Lauren Wiest, and Gina Bright"
+    },
+    {
+     "sNo": 20,
+     "blockId": "b021",
+     "page": 3,
+     "displayType": "PARAGRAPH",
+     "description": "**How to Get Involved**"
+    },
+    {
+     "sNo": 21,
+     "blockId": "b022",
+     "page": 3,
+     "displayType": "PARAGRAPH",
+     "description": "To be a part of the ARIA Guide mission and assist with content development and review, please contact your regional SIOP structures or your organization’s management structure. Visit us at: [ARIAguide.org](https://aria.stjude.org/)"
+    }
+   ]
+  },
+  {
+   "title": "Tall Man Lettering",
+   "sectiondetails": [
+    {
+     "sNo": 1,
+     "blockId": "b024",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "Our clinical practice recommendations have incorporated the use of mixed-case lettering to distinguish look-alike drug names for safety purposes."
+    }
+   ]
+  },
+  {
+   "title": "List of Abbreviations",
+   "sectiondetails": [
+    {
+     "sNo": 1,
+     "blockId": "b026",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "ARIA Adapted Resource and Implementation Application"
+    },
+    {
+     "sNo": 2,
+     "blockId": "b027",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "CPAP Continuous positive airway pressure"
+    },
+    {
+     "sNo": 3,
+     "blockId": "b028",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "CPR Clinical Practice Recommendations"
+    },
+    {
+     "sNo": 4,
+     "blockId": "b029",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "CRT Capillary refill time"
+    },
+    {
+     "sNo": 5,
+     "blockId": "b030",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "CSF Cerebrospinal fluid"
+    },
+    {
+     "sNo": 6,
+     "blockId": "b031",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "DIC Disseminated intravascular coagulation"
+    },
+    {
+     "sNo": 7,
+     "blockId": "b032",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "dL Deciliter"
+    },
+    {
+     "sNo": 8,
+     "blockId": "b033",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "DVT Deep vein thrombosis"
+    },
+    {
+     "sNo": 9,
+     "blockId": "b034",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "ECMO [Extracorporeal membrane oxygenation](https://www.ncbi.nlm.nih.gov/books/NBK576426/)"
+    },
+    {
+     "sNo": 10,
+     "blockId": "b035",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "EGDT Early goal-directed therapy"
+    },
+    {
+     "sNo": 11,
+     "blockId": "b036",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "FDA Food & Drug Administration (USA)"
+    },
+    {
+     "sNo": 12,
+     "blockId": "b037",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "FFP Fresh frozen plasma"
+    },
+    {
+     "sNo": 13,
+     "blockId": "b038",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "FiO2 Fraction of inspired oxygen"
+    },
+    {
+     "sNo": 14,
+     "blockId": "b039",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "FSS Functional Status Scale"
+    },
+    {
+     "sNo": 15,
+     "blockId": "b040",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "g Gram(s)"
+    },
+    {
+     "sNo": 16,
+     "blockId": "b041",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "GCS Glasgow Coma Scale"
+    },
+    {
+     "sNo": 17,
+     "blockId": "b042",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "HFNC High flow nasal cannula"
+    },
+    {
+     "sNo": 18,
+     "blockId": "b043",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "HFOV High-frequency oscillatory ventilation"
+    },
+    {
+     "sNo": 19,
+     "blockId": "b044",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "ICU Intensive care unit"
+    },
+    {
+     "sNo": 20,
+     "blockId": "b045",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "iNO Inhaled nitric oxide"
+    },
+    {
+     "sNo": 21,
+     "blockId": "b046",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "IVIG Intravenous immune globulin"
+    },
+    {
+     "sNo": 22,
+     "blockId": "b047",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "kg Kilogram(s)"
+    },
+    {
+     "sNo": 23,
+     "blockId": "b048",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "MAP Mean arterial pressure"
+    },
+    {
+     "sNo": 24,
+     "blockId": "b049",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "mL Milliliter(s)"
+    },
+    {
+     "sNo": 25,
+     "blockId": "b050",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "mm^3^ Cubic millimeter(s)"
+    },
+    {
+     "sNo": 26,
+     "blockId": "b051",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "mmol Millimole(s)"
+    },
+    {
+     "sNo": 27,
+     "blockId": "b052",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "MV Minute ventilation"
+    },
+    {
+     "sNo": 28,
+     "blockId": "b053",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "ng Nanogram(s)"
+    },
+    {
+     "sNo": 29,
+     "blockId": "b054",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "PALICC-2 Second Pediatric Acute Lung Injury Consensus Conference"
+    },
+    {
+     "sNo": 30,
+     "blockId": "b055",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "PaO2 Partial arterial pressure of oxygen"
+    },
+    {
+     "sNo": 31,
+     "blockId": "b056",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "PARDS Pediatric acute respiratory distress syndrome"
+    },
+    {
+     "sNo": 32,
+     "blockId": "b057",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "PCT Procalcitonin"
+    },
+    {
+     "sNo": 33,
+     "blockId": "b058",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "PEEP Positive end-expiratory pressure"
+    },
+    {
+     "sNo": 34,
+     "blockId": "b059",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "PLEX Plasma exchange"
+    },
+    {
+     "sNo": 35,
+     "blockId": "b060",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "pRBCs Packed red blood cells"
+    },
+    {
+     "sNo": 36,
+     "blockId": "b061",
+     "page": 11,
+     "displayType": "PARAGRAPH",
+     "description": "RASS Richmond Agitation and Sedation Score"
+    },
+    {
+     "sNo": 37,
+     "blockId": "b062",
+     "page": 12,
+     "displayType": "PARAGRAPH",
+     "description": "RBCs Red blood cells"
+    },
+    {
+     "sNo": 38,
+     "blockId": "b063",
+     "page": 12,
+     "displayType": "PARAGRAPH",
+     "description": "RRT Renal replacement therapy"
+    },
+    {
+     "sNo": 39,
+     "blockId": "b064",
+     "page": 12,
+     "displayType": "PARAGRAPH",
+     "description": "SpO2 Peripheral oxygen saturation"
+    },
+    {
+     "sNo": 40,
+     "blockId": "b065",
+     "page": 12,
+     "displayType": "PARAGRAPH",
+     "description": "ScvO2 Central venous oxygen saturation"
+    },
+    {
+     "sNo": 41,
+     "blockId": "b066",
+     "page": 12,
+     "displayType": "PARAGRAPH",
+     "description": "TAMOF Thrombocytopenia-associated multiple organ failure"
+    }
+   ]
+  },
+  {
+   "title": "Methodology",
+   "sectiondetails": [
+    {
+     "sNo": 1,
+     "blockId": "b068",
+     "page": 13,
+     "displayType": "PARAGRAPH",
+     "description": "The recommendations developed and provided through each ARIA Guide CPR are a result of the unique ARIA Guide methodology: a rigorous evidence-based and consensus-based multi-faceted process. This process involves a core multidisciplinary, CPR-specific panel and a larger Global Reviewer Group. These experts represent all World Health Organization regions and World Bank country income classifications."
+    },
+    {
+     "sNo": 2,
+     "blockId": "b069",
+     "page": 13,
+     "displayType": "PARAGRAPH",
+     "description": "The ARIA Guide methodology centers on iterative reviews of content developed—followed by global context review—to verify safety and appropriately adapted recommendations."
+    },
+    {
+     "sNo": 3,
+     "blockId": "b070",
+     "page": 13,
+     "displayType": "PARAGRAPH",
+     "description": "The methodology for creating ARIA Guide supportive care guidelines involves:"
+    },
+    {
+     "sNo": 4,
+     "blockId": "b071",
+     "page": 13,
+     "displayType": "ORDEREDLIST",
+     "description": "**Systematic search and critical appraisal of existing guidelines:** Includes conducting a systematic search for clinical practice guidelines using consistent search terms, study selection by a trained global reviewer group, and critical appraisal using AGREE II.",
+     "bulletHierarchy": "1"
+    },
+    {
+     "sNo": 5,
+     "blockId": "b072",
+     "page": 13,
+     "displayType": "ORDEREDLIST",
+     "description": "**Content review:** Subject matter experts on the topic of interest review topic for accuracy, comprehensiveness, clarity, and applicability.",
+     "bulletHierarchy": "1"
+    },
+    {
+     "sNo": 6,
+     "blockId": "b073",
+     "page": 13,
+     "adapted": "Y",
+     "displayType": "ORDEREDLIST",
+     "description": "**Consensus for Adoption/Adaptation:** A panel of clinicians from variably resourced and geographically diverse settings review recommendations for feasibility and determine adaptations necessary to facilitate implementation. Review for over adaptation and safety is incorporated into content and context review. This symbol next to a recommendation indicates that it has been adapted:",
+     "bulletHierarchy": "1"
+    },
+    {
+     "sNo": 7,
+     "blockId": "b074",
+     "page": 13,
+     "displayType": "ORDEREDLIST",
+     "description": "**Dissemination:** As a final step, recommendations are provided through the free ARIA Guide web portal and shared across community platforms.",
+     "bulletHierarchy": "1"
+    },
+    {
+     "sNo": 8,
+     "blockId": "b075",
+     "page": 13,
+     "displayType": "PARAGRAPH",
+     "description": "See Appendix I for hierarchy of clinical practice guidelines and methodology details."
+    }
+   ]
+  },
+  {
+   "title": "How to use this Document",
+   "sectiondetails": [
+    {
+     "sNo": 1,
+     "blockId": "b077",
+     "page": 13,
+     "displayType": "PARAGRAPH",
+     "description": "In this document, there are three (3) levels of recommendations:"
+    },
+    {
+     "sNo": 2,
+     "blockId": "b078",
+     "page": 13,
+     "displayType": "ORDEREDLIST",
+     "description": "Evidence-based guideline-derived recommendations: Recommendations adopted/adapted from a clinical practice guideline with a systematic review and a structured and explicit link between evidence and recommendations.",
+     "bulletHierarchy": "1"
+    },
+    {
+     "sNo": 3,
+     "blockId": "b079",
+     "page": 13,
+     "displayType": "ORDEREDLIST",
+     "description": "Evidence-informed recommendations: Recommendations based on evidence from primary studies and derived using consensus by a panel of content experts.",
+     "bulletHierarchy": "1"
+    },
+    {
+     "sNo": 4,
+     "blockId": "b080",
+     "page": 13,
+     "displayType": "ORDEREDLIST",
+     "description": "Good practice statements: Recommendations based on consensus of content experts in absence of definitive evidence from the literature.",
+     "bulletHierarchy": "1"
+    },
+    {
+     "sNo": 5,
+     "blockId": "b081",
+     "page": 13,
+     "displayType": "PARAGRAPH",
+     "description": "Evidence-based and evidence-informed recommendations (Levels 1 and 2) are accompanied by references; please refer to the References list and Appendix I (Hierarchy of Clinical Practice Guidelines) for more information. Recommendations without an accompanying reference should be considered good practice statements."
+    }
+   ]
+  },
+  {
+   "title": "Appendix I. Methodology",
+   "sectiondetails": [
+    {
+     "sNo": 1,
+     "blockId": "b490",
+     "page": 44,
+     "displayType": "PARAGRAPH",
+     "description": "The formal methodology manuscript is currently in progress. Finalized content will be added here upon the completion, review, and publishing of this methodology manuscript."
+    },
+    {
+     "sNo": 2,
+     "blockId": "b491",
+     "page": 44,
+     "displayType": "PARAGRAPH",
+     "description": "Recommendations in this guideline were extracted from existing clinical practice guidelines (CPG) following the hierarchy below (see Figure). The level of CPG for each recommendation is noted in the reference list."
+    },
+    {
+     "sNo": 3,
+     "blockId": "b492",
+     "page": 44,
+     "displayType": "PARAGRAPH",
+     "description": "**Hierarchy of Clinical Practice Guidelines**",
+     "heading": 3
+    }
+   ]
+  },
+  {
+   "title": "A Word About the Global Partners",
+   "sectiondetails": [
+    {
+     "sNo": 1,
+     "blockId": "b494",
+     "page": 45,
+     "displayType": "PARAGRAPH",
+     "description": "Since its founding in 1962, **St. Jude Children’s Research Hospital** has been committed to finding cures and saving children with cancer and other life-threatening diseases through research and treatment. Discoveries made by St. Jude are freely shared with the global scientific community. Today, more than 80 percent of children with cancer live in low- and middle-income countries. In parallel with **St. Jude Global** (an initiative focused on supporting global pediatric oncology and hematology outreach), the Department of **Global Pediatric Medicine** unites doctors and scientists with expertise in international medicine, epidemiology, health economics, and health policy. These professionals work together to help speed progress against childhood cancer, blood disorders, and other life-threatening diseases. Our goal is to give children with cancer access to quality care no matter where they live."
+    },
+    {
+     "sNo": 2,
+     "blockId": "b495",
+     "page": 45,
+     "displayType": "PARAGRAPH",
+     "description": "The **Société Internationale d’Oncologie Pédiatrique/International Society of Paediatric Oncology (SIOP)** was formed on November 6, 1969, as a small group of specialists at the Institute Gustave-Roussy (IGR) in Villejuif, Paris, whose mission it was to advance the study and care of children with cancer in underdeveloped nations and societies. SIOP has transformed itself into a truly global, multifaceted organization and is the only global multidisciplinary society entirely devoted to pediatric and adolescent cancer. The society has members worldwide, including doctors, nurses, other healthcare professionals, scientists, and researchers. Our members are dedicated to increasing knowledge about all aspects of childhood cancer."
+    },
+    {
+     "sNo": 3,
+     "blockId": "b496",
+     "page": 45,
+     "displayType": "PARAGRAPH",
+     "description": "The success of a 2003 SIOP congress gave rise to the **Paediatric Radiation Oncology Society (PROS)**. As pediatric radiation oncologists met regularly at the annual SIOP meetings, a formal proposal was made to form an independent pediatric radiation oncology society. Accordingly, at the 2005 SIOP meeting in Vancouver, Canada, a motion was carried on 19 September 2005 to proceed with the formation of the new organization. PROS was officially created in Lyon on 1 March 2006, when the official statutes were submitted to the Préfecture du Rhône."
+    },
+    {
+     "sNo": 4,
+     "blockId": "b497",
+     "page": 45,
+     "displayType": "PARAGRAPH",
+     "description": "**Childhood Cancer International (CCI)** was founded in 1994 as an umbrella organization of childhood cancer grassroots and national parent organizations. Today, CCI is the largest patient support organization for childhood cancer. It is a global, parent-driven non-profit that represents more than 170 parent organizations, childhood cancer survivor associations, childhood cancer support groups, and cancer societies in more 90 countries across 5 continents."
+    },
+    {
+     "sNo": 5,
+     "blockId": "b498",
+     "page": 45,
+     "displayType": "PARAGRAPH",
+     "description": "The **International Society of Paediatric Surgical Oncology (IPSO)** is an international society of surgeons, who specialize in the surgical care of children with cancer. IPSO is a truly global organization, with an expanding membership in all parts of the world. At the last count, 50 countries were represented. Membership is open to all surgeons who have a demonstrable commitment to pediatric surgical oncology. The society is always keen to attract new members."
+    }
+   ]
+  }
+ ]
+}

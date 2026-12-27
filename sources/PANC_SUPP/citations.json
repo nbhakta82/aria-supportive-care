@@ -1,0 +1,9 @@
+{
+ "comment": "EndNote record numbers that cannot be matched by author and year. Checked against the numbers printed in the CPR PDF, version 1.6: page 12 (criteria: 2,4), page 15 (low-fat diet: 6), page 20 (pseudocysts: 8; Grade 2: 9,10).",
+ "records": {
+  "855": 4,
+  "856": 6,
+  "860": 8,
+  "859": 10
+ }
+}
