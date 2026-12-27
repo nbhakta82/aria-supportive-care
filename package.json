@@ -1,9 +1,9 @@
 {
   "name": "aria-supportive-care",
-  "version": "0.1.4",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
-  "description": "Supportive care pages for the ARIA Guide, first pathway: methotrexate-related nephrotoxicity (prototype)",
+  "description": "Supportive care pages for the ARIA Guide: methotrexate-related nephrotoxicity, pancreatitis, sepsis (prototype)",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

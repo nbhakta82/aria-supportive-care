@@ -27,7 +27,7 @@ TABS = {
     'SUPP8': ('SUPPORTIVE_CARE_RISK_STRATIFICATION', 'supportive_care_risk_stratification_val', 'riskStratification'),
     'SUPP15': ('SUPPORTIVE_CARE', 'supportive_care_val', 'landingPageDetail'),
 }
-CLINICAL_KINDS = ('p', 'li', 'table', 'foot', 'caption', 'h2', 'h3')
+CLINICAL_KINDS = ('p', 'li', 'table', 'foot', 'caption', 'h2', 'h3', 'h4')
 
 
 def fail(message):
@@ -62,7 +62,7 @@ def heading_paths(blocks):
     stack, paths = {}, []
     for block in blocks:
         kind = block['kind']
-        if kind in ('h1', 'h2', 'h3'):
+        if kind in ('h1', 'h2', 'h3', 'h4'):
             level = int(kind[1])
             stack = {k: v for k, v in stack.items() if k < level}
             stack[level] = block['text']
@@ -104,7 +104,7 @@ def rows(blocks, chosen, label):
     for i in chosen:
         block = blocks[i]
         kind = block['kind']
-        if kind == 'h1' or (kind in ('h2', 'h3') and (i == chosen[0] or block['text'].casefold() == label.casefold())):
+        if kind == 'h1' or (kind in ('h2', 'h3', 'h4') and (i == chosen[0] or block['text'].casefold() == label.casefold())):
             continue
         if kind == 'foot':
             words = re.sub(r'\*\*', '', block['text'])
@@ -112,13 +112,20 @@ def rows(blocks, chosen, label):
                 listing = True
                 continue
         listing = False
+        if caption and kind != 'table':
+            # A line in the style of a table title that stands over text, such as "OR" between two criteria, or the title
+            # of a figure that is a picture
+            figure = f' (see page {caption.get("page")} of the CPR)' if caption['text'].startswith('Figure ') else ''
+            out.append({'sNo': len(out) + 1, 'blockId': caption['id'], 'page': caption.get('page'), 'displayType': 'PARAGRAPH',
+                        'description': f'**{caption["text"]}**{figure}'})
+            caption = None
         row = {'sNo': len(out) + 1, 'blockId': block['id'], 'page': block.get('page')}
         if block.get('adapted'):
             row['adapted'] = 'Y'
         if kind == 'caption':
             caption = block
             continue
-        if kind in ('h2', 'h3'):
+        if kind in ('h2', 'h3', 'h4'):
             row.update(displayType='PARAGRAPH', description=f'**{block["text"]}**', heading=int(kind[1]))
         elif kind == 'li':
             row.update(displayType='ORDEREDLIST' if block.get('ordered') else 'BULLET',

@@ -1,7 +1,7 @@
 <script setup>
 // The landing page of Supportive Care in the Care Book, after the survivorship one, with three boxes.
 import { RouterLink } from 'vue-router'
-import { TOPICS } from '../content.js'
+import ReadyTopics from '../components/ReadyTopics.vue'
 import { useSupportive } from '../context.js'
 
 const context = useSupportive()
@@ -10,7 +10,6 @@ const tiles = [
   { name: 'sc-by-cancer', icon: 'fa-ribbon', title: 'View supportive care by cancer', text: 'See the supportive care advice in each ARIA disease guideline, and the topic it belongs to.' },
   { name: 'sc-tools', icon: 'fa-tools', title: 'Tools and resources', text: 'Calculators, published recommendations and links for families.' }
 ]
-const recent = TOPICS.filter((t) => t.info)
 </script>
 
 <template>
@@ -33,15 +32,9 @@ const recent = TOPICS.filter((t) => t.info)
       </ul>
     </section>
 
-    <section v-if="recent.length" class="ag-sc-card" aria-labelledby="sc-recent">
+    <section class="ag-sc-card" aria-labelledby="sc-recent">
       <h2 id="sc-recent">{{ context.preview ? 'Being reviewed in this prototype' : 'Recently updated' }}</h2>
-      <ul class="ag-sc-recent">
-        <li v-for="t in recent" :key="t.key">
-          <RouterLink :to="{ name: 'sc-topic', params: { topic: t.slug } }">{{ t.name }}</RouterLink>
-          <span class="badge ag-sc-updated">Updated: {{ t.info.updated }}</span>
-          <span class="ag-sc-small">CPR version {{ t.info.version }}, {{ t.stage === 'pathway' ? 'pathway and text' : 'text' }}</span>
-        </li>
-      </ul>
+      <ReadyTopics />
     </section>
   </div>
 </template>

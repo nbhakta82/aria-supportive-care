@@ -5,6 +5,7 @@ import { RouterLink } from 'vue-router'
 import { TOPICS, catalogue } from '../content.js'
 import { useSupportive } from '../context.js'
 import BreadCrumbs from '../components/BreadCrumbs.vue'
+import ReadyTopics from '../components/ReadyTopics.vue'
 
 const context = useSupportive()
 const search = ref('')
@@ -25,6 +26,11 @@ const aria = (item) => (item.onAria ? context.links.aria(item) : null)
   <div class="ag-sc container">
     <BreadCrumbs :trail="[{ label: 'Browse guidance' }]" />
     <h1>Supportive care guidance</h1>
+    <section class="ag-sc-card" aria-labelledby="sc-ready">
+      <h2 id="sc-ready">Ready to open here, as drafts</h2>
+      <ReadyTopics />
+    </section>
+    <h2>All topics</h2>
     <div class="ag-sc-search">
       <label for="sc-search" class="form-label">Find a topic</label>
       <input id="sc-search" v-model="search" type="search" class="form-control" autocomplete="off">
@@ -35,15 +41,15 @@ const aria = (item) => (item.onAria ? context.links.aria(item) : null)
     <div class="row g-4">
       <div v-for="(column, c) in columns" :key="c" class="col-12 col-lg-6">
         <template v-for="group in column" :key="group.title">
-          <h2 class="ag-menu__title">{{ group.title }}</h2>
+          <h3 class="ag-menu__title">{{ group.title }}</h3>
           <template v-for="list in group.lists" :key="list.title || group.title">
-            <h3 v-if="list.title">{{ list.title }}</h3>
+            <h4 v-if="list.title">{{ list.title }}</h4>
             <ul class="ag-sc-list">
               <li v-for="item in list.items" :key="item.name">
                 <RouterLink v-if="here.has(item.slug)" :to="{ name: 'sc-topic', params: { topic: item.slug } }">{{ item.name }}</RouterLink>
                 <a v-else-if="aria(item)" :href="aria(item)" target="_blank" rel="noopener">{{ item.name }} <i class="fas fa-external-link-alt" aria-hidden="true"></i><span class="visually-hidden"> (on ARIA Guide, sign-in needed)</span></a>
                 <span v-else class="ag-sc-off">{{ item.name }}<span class="visually-hidden"> (no page yet)</span></span>
-                <span v-if="here.has(item.slug)" class="badge ag-sc-new">In this prototype</span>
+                <span v-if="here.has(item.slug)" class="badge ag-sc-new">Ready</span>
               </li>
             </ul>
           </template>

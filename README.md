@@ -1,6 +1,6 @@
 # ARIA supportive care pages
 
-Working supportive care pages for the [ARIA Guide](https://aria.stjude.org), built from ARIA's Clinical Practice Recommendations (CPRs) so that clinicians can review them and ARIA's developers can take them over. First clickable pathway: **methotrexate-related nephrotoxicity**, from CPR version 1.6 (October 2026).
+Working supportive care pages for the [ARIA Guide](https://aria.stjude.org), built from ARIA's Clinical Practice Recommendations (CPRs) so that clinicians can review them and ARIA's developers can take them over. Three topics have a clickable pathway: see [the table](#topics-that-are-ready).
 
 **A prototype for testing. Not for clinical use, and not yet reviewed by clinicians.** Points where the CPR leaves something open are marked "Under review".
 
@@ -10,13 +10,21 @@ Working supportive care pages for the [ARIA Guide](https://aria.stjude.org), bui
 
 This project is private, so it has no public website like the [disease pages](https://nbhakta82.github.io/aria-diseases/) and [survivorship](https://nbhakta82.github.io/aria-survivorship/). "Try it" downloads one file: open it from your Downloads folder. Sign in to GitHub first; without an invitation the link says "Not Found".
 
+## Topics that are ready
+
+| Topic | Stage | Guideline (CPR) | Open it (after `npm run dev`) | Questions for experts |
+|---|---|---|---|---|
+| Methotrexate-related nephrotoxicity | Pathway and text, draft, not reviewed | 1.6, October 2026 | [Open](http://localhost:5173/#/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity) | 1 to 11 |
+
+In the one-file preview the same addresses work: add everything from `#/` on to the file's address. A test checks this table against the topics.
+
 ## What is in it
 
 | Page | What a reader can do |
 |---|---|
 | Supportive care landing page | Three boxes, as on the survivorship landing page without its care plan box: browse, by cancer, tools |
-| Topic list | ARIA's 62 topics in ARIA's groups and order, with search. Topics built here open here; topics live on ARIA open ARIA; the rest are grey |
-| Methotrexate-related nephrotoxicity | Clickable pathway (the graphical format); tabs Background, Prevention & Prophylaxis, Diagnosis, Management, Monitoring & Assessment; Resources with references; the CPR's own Figure 1 beside the text; the published CPR as PDF |
+| Topic list | The topics that are ready stand first. Below them ARIA's 62 topics in ARIA's groups and order, with search. Topics built here open here; topics live on ARIA open ARIA; the rest are grey |
+| A topic | Clickable pathway (the graphical format); tabs of text; Resources with references; the published CPR as PDF; "Other topics" leads to every other ready topic. Methotrexate also shows the CPR's own Figure 1 beside the text |
 | Supportive care by cancer | What each of the five public disease guidelines (ALL, Hodgkin lymphoma, low-grade glioma, osteosarcoma, unilateral retinoblastoma) says, sorted by where it belongs: [the map](docs/AMG-MAP.md) |
 | Tools and resources | ARIA's care tools, methotrexate tools, family pages, the CPR |
 | Questions for experts, Who is working | For the review and the team |
@@ -51,7 +59,7 @@ Both formats use the same documents, so a topic moves from text to graphical wit
 | [Add a topic](docs/ADD-A-TOPIC.md) | **What the topic team sends:** the CPR as PDF and Word, and whether global review is done |
 | [Pathway design](docs/PATHWAY-DESIGN.md) | The rules of the graphical format and the choices made for methotrexate |
 | [Questions for experts](docs/QUESTIONS.md) | How open points are asked and answered |
-| [Compare with ARIA](docs/COMPARE-WITH-ARIA.md) | Page by page against the running ARIA Guide, required for every new topic |
+| [Compare with ARIA](docs/COMPARE-WITH-ARIA.md) | Page by page against the running ARIA Guide, required for every new topic: [methotrexate](docs/aria-comparison/METH_SUPP.md) |
 | [Redesign options](docs/UI-PROPOSALS.md) | Options for the director to decide, with clickable mock-ups |
 | [Fixed rules](RULES.md), [version control](docs/VERSION-CONTROL.md) | What does not change without Nickhill; releases; going back |
 | [AGENTS.md](AGENTS.md) | Rules for AI agents |

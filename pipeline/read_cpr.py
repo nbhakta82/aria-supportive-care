@@ -17,7 +17,9 @@ import docx
 from docx.oxml.ns import qn
 
 ROOT = Path(__file__).resolve().parent.parent
-HEADINGS = {'CPR Heading1': 1, 'CPR Subheading1': 2, 'CPR Subheading 2': 3}
+HEADINGS = {'CPR Heading1': 1, 'CPR Subheading1': 2, 'CPR Subheading 2': 3, 'CPR subheading 12 pt bold': 3,
+            'CPR heading level 4': 4}
+BULLETS = ('CPR bulleted list', 'CPR body copy bulleted list')
 # People lists and the table of contents are not clinical content and are not copied.
 SKIP_SECTIONS = ('Table of Contents', 'About the ARIA Guide Supportive Care Contributors')
 # The "adapted" symbol in ARIA's CPR template is this picture (two circling arrows).
@@ -236,6 +238,8 @@ class Reader:
                 level = heading_level(style)
                 text = self.text(el)
                 bare = text.replace('**', '')
+                if level and level > 1 and re.search(r'\]\(https?:', text):
+                    level = None  # a line of links set in a heading's style, as under "Additional Resources"
                 if section is None and level != 1:
                     version = re.fullmatch(r'Version\s+([\d.]+)', bare)
                     updated = re.fullmatch(r'This topic last updated:\s*(.+)', bare)
@@ -254,9 +258,11 @@ class Reader:
                     continue
                 if level:
                     block = {'kind': f'h{level}', 'text': bare}
-                elif style.startswith(('CPR bulleted list', 'CPR numbered list', 'List Paragraph')):
+                elif style == 'List Paragraph' and re.match(r'Figure \d+\.', bare):
+                    block = {'kind': 'caption', 'text': bare}
+                elif style.startswith(BULLETS + ('CPR numbered list', 'List Paragraph')):
                     block = {'kind': 'li', 'level': self.list_level(el, style), 'text': text}
-                    if style.startswith('CPR numbered'):
+                    if style.startswith('CPR numbered') or (style.startswith(BULLETS) and self.numbered(el)):
                         block['ordered'] = True
                 elif style.startswith('CPR Table header'):
                     block = {'kind': 'caption', 'text': bare}
@@ -279,8 +285,25 @@ class Reader:
                  f'is in citations.json beside the CPR, after checking the PDF: {sorted(self.unmatched)}')
         return {'meta': meta, 'blocks': blocks, 'references': self.references, 'figureBoxes': self.figure_boxes(body)}
 
+    def numbered(self, el):
+        """Whether a list paragraph with a numbering of its own counts 1, 2, 3 instead of showing bullets."""
+        own = el.find(f'{qn("w:pPr")}/{qn("w:numPr")}/{qn("w:numId")}')
+        if own is None:
+            return False
+        lists = self.doc.part.numbering_part.element
+        found = {n.get(qn('w:numId')): n.find(qn('w:abstractNumId')).get(qn('w:val')) for n in lists.findall(qn('w:num'))}
+        for kind in lists.findall(qn('w:abstractNum')):
+            if kind.get(qn('w:abstractNumId')) == found.get(own.get(qn('w:val'))):
+                return kind.find(f'{qn("w:lvl")}/{qn("w:numFmt")}').get(qn('w:val')) == 'decimal'
+        return False
+
     @staticmethod
     def list_level(el, style):
+        # An indent set on the paragraph itself wins over its style: 720 twips for level 1, 540 more for each deeper one
+        indent = el.find(f'{qn("w:pPr")}/{qn("w:ind")}')
+        left = indent.get(qn('w:left')) if indent is not None else None
+        if left and style.startswith(BULLETS) and el.find(f'{qn("w:pPr")}/{qn("w:numPr")}') is not None:
+            return max(1, 1 + round((int(left) - 720) / 540))
         m = re.search(r'level (\d)', style)
         if m:
             return int(m.group(1))
@@ -356,6 +379,40 @@ def check_pdf(result, path):
     return missing
 
 
+def printed_marks(path):
+    """Where the "adapted" symbol is printed: (page, the words of the line beside it). It is six small shapes in a circle."""
+    import fitz
+
+    found = []
+    for number, page in enumerate(fitz.open(path), start=1):
+        small = [d['rect'] for d in page.get_drawings() if d['rect'].width < 9 and d['rect'].height < 9]
+        lines = []
+        for block in page.get_text('dict')['blocks']:
+            for line in block.get('lines', []):
+                words = re.sub(r'^(?:[o•\uf0b7\uf0a7▪§]\s+)', '', ''.join(s['text'] for s in line['spans'] if not s['flags'] & 1).strip())
+                if len(words) > 3:
+                    lines.append(((line['bbox'][1] + line['bbox'][3]) / 2, squash(words)))
+        for shape in small:
+            near = [s for s in small if abs(s.x0 - shape.x0) < 14 and abs(s.y0 - shape.y0) < 14]
+            if 4.5 < shape.width < 6 and 4.5 < shape.height < 6 and len(near) == 6 and lines:
+                found.append((number, min(lines, key=lambda line: abs(line[0] - shape.y0 - 4))[1]))
+    return found
+
+
+def place_marks(result, path):
+    """Put the "adapted" symbol where the published PDF prints it. In Word the symbol floats, and is often tied to the
+    paragraph before the one it stands beside."""
+    in_word = sum(1 for b in result['blocks'] if b.pop('adapted', None))
+    marks = printed_marks(path)
+    for page, words in marks:
+        beside = [b for b in result['blocks'] if b['kind'] != 'table' and b.get('page') in (page, page - 1) and words in bare_words(b['text'])]
+        if len(beside) != 1:
+            fail(f'page {page}: the "adapted" symbol stands beside "{words[:60]}", which is in {len(beside)} passages. Look at the page')
+        beside[0]['adapted'] = True
+    if len(marks) < in_word:
+        fail(f'the PDF shows {len(marks)} "adapted" symbols, the Word file {in_word}. Look at the pages')
+
+
 def main(topic):
     folder = ROOT / 'sources' / topic
     source = folder / 'cpr.docx'
@@ -376,6 +433,9 @@ def main(topic):
             print(f'  {block_id}: not found in the PDF: {line[:160]}')
         fail(f'{len(open_ones)} passages of the Word file are not in the PDF. Look each one up on the page. '
              'Say in pdf-differences.json why it is right, or get the two files made the same.')
+    marks = folder / 'adapted-marks.json'
+    if not marks.is_file() or json.loads(marks.read_text(encoding='utf-8'))['from'] == 'pdf':
+        place_marks(result, published)
     (folder / 'cpr.json').write_text(json.dumps(result, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print(f'{topic}: CPR version {result["meta"].get("version")}, {len(result["blocks"])} blocks, '
           f'{len(result["references"])} references, {len(result["figureBoxes"])} figure boxes')

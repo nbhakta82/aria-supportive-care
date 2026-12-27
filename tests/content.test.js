@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { expect, test } from 'vitest'
 import { checkAll, checkPathway } from '../scripts/check-content.mjs'
 import { checkGeometry } from '../scripts/pathway.mjs'
@@ -32,6 +32,35 @@ test('every box of the CPR flowchart is in the pathway', () => {
   }
 })
 
-test('boxes do not overlap and no line runs through a box', () => {
-  expect(checkGeometry(pathway, topic)).toEqual([])
+const drawn = readdirSync('content').filter((key) => existsSync(`content/${key}/pathway.json`))
+
+test.each(drawn)('%s: boxes do not overlap and no line runs through a box', (key) => {
+  expect(checkGeometry(read(`content/${key}/pathway.json`), read(`content/${key}/topic.json`))).toEqual([])
+})
+
+test.each(drawn)('%s: every question has a Yes and a No, and every box can be reached', (key) => {
+  const { nodes, edges } = read(`content/${key}/pathway.json`)
+  for (const q of nodes.filter((n) => n.kind === 'decision')) {
+    expect(edges.filter((e) => e.from === q.id && e.style !== 'leader').map((e) => e.label).sort(), q.id).toEqual(['No', 'Yes'])
+  }
+  // A note that explains a * or † in the drawing stands by itself
+  for (const n of nodes.filter((n) => n.kind !== 'text' && !/^[*†]/.test(n.lines[0]))) expect(edges.some((e) => e.from === n.id || e.to === n.id), n.id).toBe(true)
+})
+
+test('the README names every topic with its stage, guideline version and link', () => {
+  const readme = readFileSync('README.md', 'utf8')
+  for (const key of readdirSync('content').filter((k) => existsSync(`content/${k}/topic.json`))) {
+    const t = read(`content/${key}/topic.json`)
+    const row = readme.split('\n').find((line) => line.startsWith(`| ${t.name} |`)) || ''
+    expect(row, t.name).toContain(t.stage === 'pathway' ? 'Pathway and text' : 'Text')
+    expect(row, t.name).toContain(read(`content/${key}/cpr-info.json`).version)
+    expect(row, t.name).toContain(`/topics/${t.slug}`)
+  }
+})
+
+test('every question for experts belongs to a topic', () => {
+  const keys = readdirSync('content').filter((k) => existsSync(`content/${k}/topic.json`))
+  const items = read('src/host/review-form.json').items
+  for (const item of items) expect(keys, item.id).toContain(item.topic)
+  expect(new Set(items.map((i) => i.number)).size).toBe(items.length)
 })

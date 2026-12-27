@@ -4,8 +4,8 @@ Start here if you review this code or put it into ARIA.
 
 | | |
 |---|---|
-| **What it is** | A front-end module (Vue 3, plain JavaScript) that shows supportive care topics from ARIA-format JSON documents, a pipeline that writes those documents from a CPR, and drawn pathways. First graphical topic: methotrexate-related nephrotoxicity |
-| **State** | Prototype, version 0.1.0. **Not approved for clinical use**; see [release gates](#3-release-gates) |
+| **What it is** | A front-end module (Vue 3, plain JavaScript) that shows supportive care topics from ARIA-format JSON documents, a pipeline that writes those documents from a CPR, and drawn pathways. Graphical topics: methotrexate-related nephrotoxicity, pancreatitis, sepsis |
+| **State** | Prototype, version 0.2.0. **Not approved for clinical use**; see [release gates](#3-release-gates) |
 | **Fits** | ARIA Guide 6.3.0: Vue 3.5, Vue Router 4.5, Bootstrap 5.3, Font Awesome 5 |
 | **Back end** | None. No database, no new service, no secrets |
 | **Data stored** | None by the module |
@@ -40,6 +40,7 @@ Note that ARIA 6.3.0 already shows its topic view at `/care-book/supportive-care
 ## 3. Release gates
 
 - [ ] The clinical questions are answered (`#/review`), above all folinic acid with glucarpidase, fluids before anuria is checked, and dialysis (questions 1 to 4)
+- [ ] The same for pancreatitis and sepsis: their questions, box by box approval, every dose checked by a pharmacist, and confirmation that global review is complete
 - [ ] A clinician has approved the pathway wording box by box, and `reviewed` is set in `content/METH_SUPP/topic.json`
 - [ ] A pharmacist has checked every dose and time on the pages against the CPR
 - [ ] The map by cancer is reviewed, or the "by cancer" pages are left out
@@ -48,8 +49,8 @@ Note that ARIA 6.3.0 already shows its topic view at `/care-book/supportive-care
 
 ## 4. Known limits
 
-- Only methotrexate is built. The other graphical topics stay on ARIA's pages.
-- The pathway is dense; on a phone it is scrolled sideways inside its box, with tabs as the alternative ([redesign option 2](UI-PROPOSALS.md)).
+- Three topics are built: methotrexate, pancreatitis, sepsis. ARIA's own graphical topics stay on ARIA's pages. The library keys `PANC_SUPP` and `SEPSIS_SUPP` are assumed: confirm them before release, they are permanent.
+- On a phone the pathway is a list of its boxes, with the whole drawing one tap away; the drawings are still dense on a computer.
 - Screen readers hear the boxes in drawing order; the Yes and No routes are not spoken as routes. The CPR's Figure 1 picture and the tabs are the alternatives.
 - The CPR itself has points to settle; the pages show its words and mark them "Under review".
 - Not tested inside ARIA, with its login, stores or translations.

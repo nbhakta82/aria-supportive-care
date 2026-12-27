@@ -18,11 +18,12 @@ import read_cpr
 from build import heading_paths
 
 ROOT = Path(__file__).resolve().parent.parent
-FRONT = ('Preface', 'Tall Man Lettering', 'Abbreviations List', 'Methodology', 'How to use this Document',
+FRONT = ('Preface', 'Tall Man Lettering', 'Abbreviations List', 'List of Abbreviations', 'Methodology', 'How to use this Document',
          'Appendix I. Methodology', 'A Word About the Global Partners')
 # CPR chapter -> ARIA tab code and name, in the order ARIA shows them
 TABS = [('Background', 'SUPP15', 'Background'), ('Diagnosis', 'SUPP2', 'Diagnosis'),
         ('Prevention', 'SUPP3', 'Prevention & Prophylaxis'), ('Treatment', 'SUPP4', 'Treatment'),
+        ('Initial Management', 'SUPP4', 'Initial Management'), ('Ongoing Management', 'SUPP7', 'Ongoing Management'),
         ('Management', 'SUPP7', 'Management'), ('Monitoring', 'SUPP5', 'Monitoring & Assessment'),
         ('Resources', 'SUPP6', 'Resources')]
 

@@ -7,18 +7,21 @@ const props = defineProps({
 const emit = defineEmits(['open'])
 
 function target(event) {
-  return event.target.closest?.('[data-opens]')?.getAttribute('data-opens')
+  const box = event.target.closest?.('[data-opens], [data-panel-opens]')
+  if (!box) return null
+  const card = box.dataset.panel ? box.ownerDocument.getElementById(box.dataset.panel) : box
+  return { code: box.dataset.opens || box.dataset.panelOpens, id: card?.id, quotes: card?.dataset.at || '' }
 }
 function click(event) {
-  const code = target(event)
-  if (code) emit('open', code)
+  const box = target(event)
+  if (box) emit('open', box.code, box.id, box.quotes)
 }
 function key(event) {
   if (event.key !== 'Enter' && event.key !== ' ') return
-  const code = target(event)
-  if (!code) return
+  const box = target(event)
+  if (!box) return
   event.preventDefault()
-  emit('open', code)
+  emit('open', box.code, box.id, box.quotes)
 }
 </script>
 
@@ -26,3 +29,7 @@ function key(event) {
   <!-- The drawing is a file of this project, written by the pipeline: no text from a reader ever reaches it -->
   <div class="ag-flowchart-container" role="group" :aria-label="props.label" @click="click" @keydown="key" v-html="props.drawing"></div>
 </template>
+
+<style scoped>
+.ag-flowchart-container :deep([data-panel-opens]) { cursor: pointer; }
+</style>

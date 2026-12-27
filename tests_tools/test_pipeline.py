@@ -11,9 +11,10 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 
 try:
     import build
+    import layout
     import read_cpr
 except ImportError:
-    build = read_cpr = None
+    build = layout = read_cpr = None
 
 TOPIC = "METH_SUPP"
 
@@ -54,6 +55,22 @@ class Pipeline(unittest.TestCase):
         with self.assertRaises(SystemExit) as stopped:
             build.build(TOPIC)
         self.assertIn("global review", str(stopped.exception))
+
+    def test_for_every_topic_the_cpr_as_read_and_the_drawing_are_those_committed(self):
+        for topic in build.topics():
+            with self.subTest(topic), tempfile.TemporaryDirectory() as copy:
+                shutil.copytree(ROOT / "sources" / topic, Path(copy) / "sources" / topic)
+                old, read_cpr.ROOT = read_cpr.ROOT, Path(copy)
+                try:
+                    read_cpr.main(topic)
+                finally:
+                    read_cpr.ROOT = old
+                self.assertEqual((Path(copy) / "sources" / topic / "cpr.json").read_text(encoding="utf-8"),
+                                 (ROOT / "sources" / topic / "cpr.json").read_text(encoding="utf-8"))
+                plan = ROOT / "content" / topic / "pathway-plan.json"
+                if plan.is_file():
+                    self.assertEqual(layout.layout(json.loads(plan.read_text(encoding="utf-8"))),
+                                     json.loads((plan.parent / "pathway.json").read_text(encoding="utf-8")))
 
 
 if __name__ == "__main__":
