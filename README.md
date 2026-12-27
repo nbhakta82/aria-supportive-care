@@ -56,6 +56,16 @@ Both formats use the same documents, so a topic moves from text to graphical wit
 | [Fixed rules](RULES.md), [version control](docs/VERSION-CONTROL.md) | What does not change without Nickhill; releases; going back |
 | [AGENTS.md](AGENTS.md) | Rules for AI agents |
 
+## St. Jude Sans (the font)
+
+| What | Where |
+|---|---|
+| The five files (`sjs-regular`, `-regular-italic`, `-book`, `-medium`, `-bold`, all `.woff2`) | [`public/fonts/`](public/fonts) |
+| How they are loaded: family `St. Jude Sans`, weights 400, 400 italic, 600 (book), 700 (medium), 800 (bold) | the `@font-face` lines in [`src/host/aria-theme.css`](src/host/aria-theme.css) |
+| Terms | [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md): © MCKL, licensed to St. Jude, **no reuse under this repository**; included on the ARIA director's approval |
+
+Do not copy the files to a public repository or website unless St. Jude's brand team has agreed. Inside ARIA the pages use ARIA's own copy. The files are web fonts: they do not install as a Mac font for Word or PowerPoint.
+
 ## What is where
 
 | Folder | What is in it |
