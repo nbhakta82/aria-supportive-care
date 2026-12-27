@@ -11,11 +11,14 @@ Rule R4: the look is ARIA's. Every difference on purpose stands here. A differen
 | 5 | Pathway boxes respond to the mouse only | Also Enter and Space, with a focus ring | reading | Keyboard users |
 | 6 | No mark of adaptation seen in supportive care text | The CPR's adapted symbol beside adapted rows | safety | The reader sees what was adapted |
 | 7 | Flowcharts only as images in text topics | The CPR's Figure 1 beside the Management text | safety | The pathway can be compared with the CPR's own figure |
-| 8 | No review notes | "Under review" notes with a link to the question | safety | Open points of the CPR; remove in production |
-| 9 | Updated badge only | Also CPR version and "draft, not reviewed", and the CPR page under each section | safety | Rules R2 and R3 |
+| 8 | No review notes | "Under review" line that opens to the points, with a link to each question; open beside the text | safety | Open points of the CPR; remove in production |
+| 9 | Updated badge only | Also a "draft, not reviewed" badge; CPR version in the information window; the CPR page under each section | safety | Rules R2 and R3 |
 | 10 | Table footnotes without reference lists; no reference numbers | The same: reference lists under tables are under Resources instead | | As ARIA |
 | 11 | Grey topic names very pale | A darker grey | reading | Contrast |
-| 12 | Narrow screens: pathway scaled down | Pathway scrolls inside its box; tabs shown beside it | reading | Text stays readable |
+| 12 | Narrow screens: pathway scaled down | The same, with a "read as text" link | reading | Small text on a phone |
 | 13 | St. Jude Sans | Open Sans stands in on the test site | test | The licensed font is not in the repository |
 | 14 | Partner logos in the footer, account, notifications | Names only; "not part of the prototype" | test | |
 | 15 | "Select a Disease" opens treatment plans | Opens the supportive care map of that cancer | test | Treatment pages are elsewhere |
+| 16 | Updated badge in a lighter green | A darker green | reading | White text needs the contrast |
+| 17 | No footnote marks or abbreviation line in the four pathways | The marks * and †, and one abbreviation line | safety | The CPR's Figure 1 has a threshold note and a stop rule for fluids |
+| 18 | No disclaimer or CPR link under a text view (not checked) | Both under each text view; under the pathway they are in the information window, as on ARIA | safety | Draft pages |

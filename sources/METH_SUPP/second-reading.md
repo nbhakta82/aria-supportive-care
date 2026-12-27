@@ -7,3 +7,11 @@
 - Second pass: 3 to fix and 4 to improve in the new words (bolus; repeat limit counted from the first dose; more than 48 hours of monitoring and folinic acid; dialysis not instead of glucarpidase). All applied after that pass; **these last changes were checked by the automatic checks only, not by a second reader.**
 - Left open for experts: fluids are increased before anuria is checked (question 2).
 - Not adopted: making the entry question a banner (ARIA's pathways start with a question); extra shortcut links; a text version of the pathway (redesign option 3).
+
+## The shortened version (same day)
+
+The words were roughly halved and the flowchart outcomes became titled cards. GPT 6.2 Sol, which did not make the change, checked all 35 boxes and the arrows against the CPR.
+
+- **First pass: meaning not fully kept.** Qualifiers had been lost in the panels after the infusion, on glucarpidase, on missing MTX levels, on dialysis and on the meaning of "No". Restored in the CPR's words, within the word budget.
+- The order "increase fluids, then ask about anuria" is Figure 1's and is unchanged; the card now says "Under review: check urine output first".
+- Not adopted: links from a section of text to other sections (the text is copied from the CPR by a program).
