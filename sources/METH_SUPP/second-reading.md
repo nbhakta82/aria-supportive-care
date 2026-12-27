@@ -23,3 +23,4 @@ GPT 6.2 Sol: the existing boxes and arrows keep their wording and logic; no over
 
 - "Doses as low as 10 units/kg have been trialed" (the CPR's words) could be read as an equally effective regimen.
 - The Fluid Calculations Care Tool works out maintenance fluids; it might be taken for the hyperhydration rate, which the boxes above state.
+  **Checked afterwards in ARIA itself: not so.** It also gives maintenance × 2, labeled "3000 mL/m²/day = 125 mL/m²/hour". No warning line added. It has no column for 200 mL/m²/hour.
