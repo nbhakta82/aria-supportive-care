@@ -7,3 +7,13 @@
 - **Third pass** (final): two boxes corrected: lactate belongs to resuscitated patients, poor perfusion does not; the experts to discuss a stop of antibiotics with.
 - **Closing check** after the last edits: no error left.
 - The words "start all that apply, together", "Continue systematic screening" and the shock question are not the CPR's; their boxes say so.
+
+## After the test (27 December 2026)
+
+Two AI judges and the referee compared the frozen build with the CPR. Changed, then second-read by GPT-6.2 Sol (two rounds on the changes and a last check of the final edits; no A or B point of its own left open):
+
+- First box: screening in acute illness, the definition, hypothermia, the zero-minute assessment, and the pointer to Fever and Neutropenia.
+- The ventilation transport rule stands on the Oxygenation card, apart from "critical care unavailable".
+- Hydrocortisone monitoring, dopamine risks and condition, host risk factors before stopping antibiotics. Questions 49 to 53 added.
+- Not done: Figure 1 is not shown; its words exist only in a licensed picture (question for experts).
+- Drawn words are about 690, above the target.
