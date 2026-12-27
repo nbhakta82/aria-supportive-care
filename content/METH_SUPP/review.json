@@ -1,0 +1,14 @@
+{
+ "comment": "Points shown as 'Under review' on the pages: the question number of src/host/review-form.json, the sections where the note stands, and whether it stands on the pathway.",
+ "points": [
+  {"number": 1, "note": "The pathway follows Figure 1, whose glucarpidase box does not name folinic acid. The text (page 16) says to continue folinic acid with glucarpidase.", "sections": ["PRINCIPLES", "GLUCARPIDASE"], "pathway": true},
+  {"number": 2, "note": "Figure 1 increases fluids before asking whether the child is anuric. Check urine output first.", "sections": ["PRINCIPLES"], "pathway": true},
+  {"number": 3, "note": "Peritoneal dialysis is named in Figure 1 but not in the text.", "sections": ["PRINCIPLES", "EXTRACORPOREAL"], "pathway": false},
+  {"number": 5, "note": "'More than 2 SD higher than expected' is not defined in the CPR; Tables 2 and 3 use fixed levels.", "sections": ["PRINCIPLES", "DELAYED", "GLUCARPIDASE"], "pathway": false},
+  {"number": 6, "note": "The latest time for glucarpidase is written two ways (48-60 hours; within 60 hours).", "sections": ["GLUCARPIDASE"], "pathway": false},
+  {"number": 7, "note": "Folinic acid continues after glucarpidase (page 17).", "sections": ["FOLINIC"], "pathway": false},
+  {"number": 8, "note": "The threshold for giving folinic acid over 1-2 hours has no unit for body surface area.", "sections": ["FOLINIC"], "pathway": false},
+  {"number": 9, "note": "Tables 2 and 3 put 36-42 hour infusions in different dose bands.", "sections": ["DELAYED", "GLUCARPIDASE"], "pathway": false},
+  {"number": 10, "note": "Some infusions have no monitoring times in Table 4.", "sections": ["MONITORING"], "pathway": false}
+ ]
+}

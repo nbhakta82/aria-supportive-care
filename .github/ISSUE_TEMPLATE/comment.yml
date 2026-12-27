@@ -1,0 +1,37 @@
+name: Comment
+description: Something that is wrong, missing or unclear
+title: "[comment] "
+labels: [comment]
+body:
+  - type: markdown
+    attributes:
+      value: Never include patient information, also not in screenshots.
+  - type: input
+    id: place
+    attributes:
+      label: Where is it
+      description: The page, section or file
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested wording
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: Guideline, article or link that supports the change
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirm
+      options:
+        - label: This contains no patient information
+          required: true

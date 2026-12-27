@@ -1,0 +1,539 @@
+{
+  "meta": {
+    "topic": "Methotrexate-related nephrotoxicity",
+    "status": "DRAFT - not clinically reviewed. Open questions for the experts are in src/host/review-form.json.",
+    "sourceOfTruth": "ARIA MTX Neph CPR 14 DEC 2026 ls.pdf (Version 1.6, October 2026). Page numbers are PDF pages.",
+    "rootId": "MTX-Nephrotoxicity_Dec2026",
+    "title": "Methotrexate-related nephrotoxicity clinical pathway",
+    "description": "For children receiving high-dose methotrexate: prevention before, during and after the infusion; monitoring; then the CPR's Figure 1: plasma MTX measured or not, glucarpidase available or not, anuric or not, dialysis available or not.",
+    "howToRead": {
+      "units": "SVG user units on a width x height canvas, origin top-left. x,y,w,h is the box.",
+      "kinds": {
+        "title": "Topic card (lilac strip, shadow). lines = title. Clickable.",
+        "section": "Section card (lilac strip, shadow). lines = title. body = text panel under the card, bodyH = its height. Clickable.",
+        "decision": "Diamond. x,y,w,h = bounding square (w = h). Not clickable.",
+        "action": "Outcome box of the CPR's Figure 1 (pale purple, purple outline, chevron). Clickable.",
+        "note": "Grey information note. Not clickable.",
+        "adaptation": "Resource-limited alternative (red outline, alert mark). heading = the condition, lines = what to do. Not clickable.",
+        "text": "Plain small text (abbreviations)."
+      },
+      "lines": "Explicit line breaks. '• ' opens a bullet, two leading spaces continue it, an empty string is a paragraph gap.",
+      "opens": "Section code the box opens in the text view (content/METH_SUPP/topic.json), or null. Ids are NODE_<code>_<label>; ARIA receives '<code>_<label>', so codes hold no underscore. Ids are permanent (RULES.md, R6).",
+      "source": "CPR page and words the box comes from. Words in quotes are checked against the CPR.",
+      "edges": "points = polyline from 'from' to 'to'. style: 'flow' (purple arrow, default), 'line' (no arrowhead), 'leader' (dashed, joins a note to its box). label = Yes/No pill at labelAt."
+    }
+  },
+  "width": 1222,
+  "height": 2238,
+  "nodes": [
+    {
+      "id": "NODE_OVERVIEW_Methotrexate-Related Nephrotoxicity",
+      "kind": "title",
+      "x": 15, "y": 70, "w": 238, "h": 66,
+      "lines": ["Methotrexate-Related", "Nephrotoxicity"],
+      "opens": "OVERVIEW",
+      "source": "p.1 title: \"Methotrexate-Related Nephrotoxicity in Children with Cancer\""
+    },
+    {
+      "id": "NODE_NOTE_Definitions",
+      "kind": "note",
+      "x": 15, "y": 178, "w": 290, "h": 114,
+      "lines": [
+        "High-dose methotrexate (HDMTX): doses",
+        ">500 mg/m² infused over 2-36 hours.",
+        "",
+        "HDMTX-induced acute kidney injury (AKI)",
+        "occurs during or shortly after the end of",
+        "the infusion. It is commonly defined by",
+        ">50% increase in serum creatinine (SCr)."
+      ],
+      "opens": null,
+      "source": "p.10: \"doses >500 mg/m2 infused over 2-36 hours\"; \"HDMTX-induced acute kidney injury (AKI) occurs during or shortly after the end of the infusion. It is commonly defined by >50% increase in serum creatinine (sCr).\""
+    },
+    {
+      "id": "NODE_DECISION_Receiving high-dose methotrexate",
+      "kind": "decision",
+      "x": 272, "y": 17, "w": 172, "h": 172,
+      "lines": ["Is the patient", "receiving or planned", "to receive high-dose", "methotrexate?"],
+      "opens": null,
+      "source": "Entry question in the manner of ARIA's CINV figure; not CPR wording. Basis, p.10: \"Use supportive care measures to prevent AKI in all patients receiving HDMTX.\""
+    },
+    {
+      "id": "NODE_INDICATIONS_Prevention & Prophylaxis",
+      "kind": "section",
+      "x": 458, "y": 73, "w": 306, "h": 60,
+      "lines": ["Prevention & Prophylaxis"],
+      "opens": "INDICATIONS",
+      "source": "p.10 headings: \"Prevention/Prophylaxis\", \"Indications for Prophylaxis\""
+    },
+    {
+      "id": "NODE_NOTE_Indications for prophylaxis",
+      "kind": "note",
+      "x": 790, "y": 29, "w": 417, "h": 196,
+      "lines": [
+        "Use supportive care measures to prevent AKI in all patients",
+        "receiving HDMTX.",
+        "",
+        "These measures include urine alkalinization and monitoring",
+        "of urine pH, hyperhydration, serial monitoring of renal",
+        "function, serial monitoring of methotrexate concentrations,",
+        "and adequate folinic acid rescue.",
+        "",
+        "For prior HDMTX-induced AKI or GFR <75 mL/min/1.73 m²,",
+        "consult an experienced oncologist, nephrologist or",
+        "clinical pharmacist.",
+        "",
+        "When available, follow disease-specific treatment protocol",
+        "guidelines over these recommendations."
+      ],
+      "opens": null,
+      "source": "p.10: \"Use supportive care measures to prevent AKI in all patients receiving HDMTX.\"; \"These measures include urine alkalinization and monitoring of urine pH\"; \"Consult with an experienced oncologist, nephrologist, or clinical pharmacist familiar with managing patients treated with HDMTX infusion for patients with prior HDMTX-induced AKI or GFR <75 mL/min/1.73 m2\"; \"When available, follow disease-specific treatment protocol guidelines over these recommendations.\""
+    },
+    {
+      "id": "NODE_BEFORE_Prior to HDMTX infusion",
+      "kind": "section",
+      "x": 15, "y": 337, "w": 380, "h": 60,
+      "lines": ["1. Prior to HDMTX infusion"],
+      "body": [
+        "• Ensure trained staff, an inpatient bed, MTX level",
+        "  monitoring, IV infusion pumps and folinic acid are",
+        "  available before HDMTX.",
+        "• Perform baseline assessments, and review medications",
+        "  so no interacting medications are used (eg, NSAIDs,",
+        "  proton pump inhibitors).",
+        "• Use IV hydration and alkalinization to achieve urine",
+        "  pH ≥7 and specific gravity ≤1.010 prior to the start",
+        "  of the MTX infusion.",
+        "• Start fluids at least 4-6 hours prior to HDMTX.",
+        "• Rate: 125 mL/m²/hour (200 mL/m²/hour has been",
+        "  recommended for doses of MTX ≥12 g/m²)."
+      ],
+      "bodyH": 248,
+      "opens": "BEFORE",
+      "source": "p.10: \"Perform the following baseline assessments prior to HDMTX to ensure the patient is clinically well\"; \"eg, non-steroidal anti-inflammatories, proton pump inhibitors\"; p.11: \"Ensure the following facilities are available prior to administering HDMTX\"; \"Use IV hydration and alkalinization to achieve urine pH ≥7 and specific gravity ≤1.010 prior to the start of the MTX infusion.\"; p.11 Table 1: \"Start fluids at least 4-6 hours prior to HDMTX administration.\"; \"200 mL/m2/hour has been recommended for doses of MTX ≥12 g/m2\""
+    },
+    {
+      "id": "NODE_ADAPT_Ringers lactate",
+      "kind": "adaptation",
+      "x": 15, "y": 661, "w": 240, "h": 104,
+      "heading": ["If a bicarbonate/acetate-", "containing solution is", "unavailable:"],
+      "lines": ["Ringer’s lactate may", "be used."],
+      "opens": null,
+      "source": "p.11 Table 1, Fluid: \"Ringer’s lactate may be used if a bicarbonate/acetate-containing solution is unavailable.\""
+    },
+    {
+      "id": "NODE_DURING_During HDMTX infusion",
+      "kind": "section",
+      "x": 421, "y": 337, "w": 380, "h": 60,
+      "lines": ["2. During HDMTX infusion"],
+      "body": [
+        "• Maintain urine pH ≥7 and specific gravity ≤1.010.",
+        "• Maintain continuous IV hyperhydration at",
+        "  ≥2.5-3 L/m²/24 hours without interruption.",
+        "• Avoid interacting medications, eg, nephrotoxins",
+        "  (NSAIDs, IV contrast, amphotericin, acyclovir),",
+        "  penicillins, proton pump inhibitors, azole",
+        "  antifungals. Hold TKIs as per protocol; if resumed",
+        "  before MTX <0.15 µM, consider extra MTX levels.",
+        "• If an interacting medicine is medically necessary,",
+        "  use clinical judgment and consult a pharmacist",
+        "  if available.",
+        "• Follow the treatment protocol for the timing of",
+        "  intrathecal MTX."
+      ],
+      "bodyH": 248,
+      "opens": "DURING",
+      "source": "p.11: \"Maintain urine pH ≥7 and specific gravity ≤1.010.\"; \"Maintain continuous IV hyperhydration at ≥2.5-3 L/m2/24 hours without interruption.\"; \"Consult pharmacist (if available) and use clinical judgment if the use of drugs with MTX interactions is medically necessary.\"; p.12: \"amphotericin, acyclovir, IV contrast, and NSAIDS\"; \"Penicillin or penicillin derivatives\"; \"Azole antifungals\"; \"The decision to hold TKIs until MTX clears should be as per the treatment protocol.\""
+    },
+    {
+      "id": "NODE_AFTER_After HDMTX infusion",
+      "kind": "section",
+      "x": 827, "y": 337, "w": 380, "h": 60,
+      "lines": ["3. After HDMTX infusion"],
+      "body": [
+        "• Maintain urine pH ≥7 and IV hyperhydration",
+        "  ≥2.5 L/m²/24 hours without interruption until MTX",
+        "  is undetectable or below protocol cut-off",
+        "  (≤0.1-0.2 µM).",
+        "• Monitor serum creatinine (compare to baseline)",
+        "  and plasma MTX concentration, if available.",
+        "• Folinic acid rescue as per treatment protocol; not",
+        "  before the prescribed starting time.",
+        "• Do not delay it beyond 42-48 hours from the start",
+        "  of the infusion, even if the infusion has not",
+        "  finished at the planned time.",
+        "• Folinic acid doses above 25 mg must be given IV."
+      ],
+      "bodyH": 248,
+      "opens": "AFTER",
+      "source": "p.12: \"Maintain urine pH ≥7 until MTX concentration is undetectable or below protocol cut-off (≤0.1-0.2 µM).\"; \"Maintain continuous IV hyperhydration at ≥2.5 L/m2/24 hours without interruption\"; \"Monitor serum creatinine (compare serum creatinine to baseline).\"; \"Do not delay folinic acid rescue beyond 42-48 hours from the start of the HDMTX infusion, even if the HDMTX infusion does not finish at the planned time.\"; \"Do not administer folinic acid prior to the prescribed starting time.\"; \"Doses above 25 mg are not adequately absorbed in the oral route and must be given intravenously.\""
+    },
+    {
+      "id": "NODE_MONITORING_Monitoring & Assessment",
+      "kind": "section",
+      "x": 458, "y": 794, "w": 306, "h": 60,
+      "lines": ["Monitoring & Assessment"],
+      "body": [
+        "Monitor plasma MTX levels and creatinine",
+        "at set timepoints, if possible (see table).",
+        "",
+        "Check serum creatinine before and at the end",
+        "of the infusion."
+      ],
+      "bodyH": 104,
+      "opens": "MONITORING",
+      "source": "p.18: \"Monitor plasma MTX levels, and creatinine at the following timepoints (see Table 4), if possible.\"; p.14: \"monitor serum creatinine before and at the end of HDMTX infusion\""
+    },
+    {
+      "id": "NODE_NOTE_Sampling",
+      "kind": "note",
+      "x": 15, "y": 920, "w": 418, "h": 58,
+      "lines": [
+        "During or shortly after the infusion, draw MTX from a different",
+        "lumen when possible. If MTX is unexpectedly high and serum",
+        "creatinine is normal, repeat with a new blood sample."
+      ],
+      "opens": null,
+      "source": "p.18: \"Draw plasma MTX concentration from a different lumen than the HDMTX infusion when drawn during or shortly after the end of the infusion, when possible.\"; \"Repeat measurement with a new blood sample if the plasma MTX concentration is unexpectedly elevated but the serum creatinine is normal.\""
+    },
+    {
+      "id": "NODE_ADAPT_One MTX level only",
+      "kind": "adaptation",
+      "x": 15, "y": 798, "w": 418, "h": 106,
+      "heading": ["If plasma MTX levels are not possible to measure at", "multiple timepoints, consider choosing one timepoint:"],
+      "lines": [
+        "Monitor at least once at 36 hours after the start of a",
+        "24-hour infusion or at 24 hours after the start of an",
+        "infusion ≤6 hours."
+      ],
+      "opens": null,
+      "source": "p.18: \"Monitor at least once at 36 hours after the start of a 24-hour infusion\"; \"at 24 hours after the start of an infusion ≤6 hours.\""
+    },
+    {
+      "id": "NODE_ADAPT_No MTX levels",
+      "kind": "adaptation",
+      "x": 789, "y": 798, "w": 418, "h": 126,
+      "heading": ["If plasma MTX concentration monitoring is not", "available at all:"],
+      "lines": [
+        "• Monitor serum creatinine closely and ensure adequate",
+        "  hyperhydration, urine pH, and use of folinic acid.",
+        "• Advocate for MTX level monitoring to be made available",
+        "  with relevant institutional leadership."
+      ],
+      "opens": null,
+      "source": "p.18: \"Monitor serum creatinine closely and ensure adequate hyperhydration, urine pH, and use of folinic acid\"; \"Advocate for MTX level monitoring to be made available with relevant institutional leadership\""
+    },
+    {
+      "id": "NODE_PRINCIPLES_Management",
+      "kind": "section",
+      "x": 458, "y": 990, "w": 306, "h": 60,
+      "lines": ["Management"],
+      "opens": "PRINCIPLES",
+      "source": "p.14 headings: \"Management\", \"General Principles\""
+    },
+    {
+      "id": "NODE_NOTE_Protocol guidelines",
+      "kind": "note",
+      "x": 789, "y": 970, "w": 418, "h": 100,
+      "lines": [
+        "This flowchart can help guide decision-making for",
+        "MTX-related nephrotoxicity based on clinical status and",
+        "resource availability.",
+        "",
+        "If available, refer to disease-specific and protocol-specific",
+        "guidelines for management of hydration, folinic acid dosing,",
+        "alkalinization, and MTX level monitoring."
+      ],
+      "opens": null,
+      "source": "p.14: \"can help guide decision-making for MTX-related nephrotoxicity based on clinical status and resource availability.\"; \"If available, refer to disease-specific and protocol-specific guidelines for management of hydration, folinic acid dosing, alkalinization, and MTX level monitoring.\""
+    },
+    {
+      "id": "NODE_DECISION_Plasma MTX measured",
+      "kind": "decision",
+      "x": 539, "y": 1078, "w": 144, "h": 144,
+      "lines": ["Is plasma MTX", "measured?"],
+      "opens": null,
+      "source": "p.15 Figure 1: \"Is plasma MTX measured?\""
+    },
+    {
+      "id": "NODE_DECISION_MTX and SCr",
+      "kind": "decision",
+      "x": 243, "y": 1254, "w": 184, "h": 184,
+      "lines": ["Is MTX >2 SD", "higher than expected", "AND SCr >50% ↑", "from baseline?*"],
+      "aria": "Is MTX more than 2 standard deviations higher than expected AND serum creatinine increased more than 50 percent from baseline? See footnote.",
+      "opens": null,
+      "source": "p.15 Figure 1: \"Is MTX >2 SD higher than expected AND SCr >50%\"; \"from baseline\" from p.14: \"An increase in serum creatinine >50% within 24-36 hours of pre-HDMTX baseline value\""
+    },
+    {
+      "id": "NODE_DELAYED_Delayed MTX Clearance",
+      "kind": "section",
+      "x": 15, "y": 1313, "w": 208, "h": 66,
+      "lines": ["Delayed MTX", "Clearance"],
+      "body": [
+        "See table for delayed MTX",
+        "clearance definitions based",
+        "on dose and timepoint (after",
+        "infusion start time).",
+        "",
+        "A HDMTX exposure prediction",
+        "tool may be used."
+      ],
+      "bodyH": 118,
+      "opens": "DELAYED",
+      "source": "p.13: \"See Table 2 for delayed methotrexate clearance definitions based on dose and timepoint.\"; p.14: \"A HDMTX exposure prediction tool may be used\""
+    },
+    {
+      "id": "NODE_DECISION_SCr only",
+      "kind": "decision",
+      "x": 795, "y": 1254, "w": 184, "h": 184,
+      "lines": ["Is SCr >50% ↑", "from baseline?*"],
+      "aria": "Is serum creatinine increased more than 50 percent from baseline? See footnote.",
+      "opens": null,
+      "source": "p.15 Figure 1: \"Is SCr >50%\"; p.14: \"pre-HDMTX baseline value\""
+    },
+    {
+      "id": "NODE_AKI_Acute Kidney Injury",
+      "kind": "section",
+      "x": 999, "y": 1313, "w": 208, "h": 66,
+      "lines": ["Acute Kidney", "Injury"],
+      "body": ["An increase in serum", "creatinine >50% within", "24-36 hours of pre-HDMTX", "baseline value may", "predict AKI."],
+      "bodyH": 96,
+      "opens": "AKI",
+      "source": "p.14: \"An increase in serum creatinine >50% within 24-36 hours of pre-HDMTX baseline value may predict AKI\""
+    },
+    {
+      "id": "NODE_NOTE_SCr threshold footnote",
+      "kind": "note",
+      "x": 476, "y": 1238, "w": 270, "h": 44,
+      "align": "center",
+      "lines": ["*Use >25% increase in SCr if", "recommended by treatment protocol."],
+      "opens": null,
+      "source": "p.15 Figure 1 footnote: \"Use >25% increase in SCr if recommended by treatment protocol.\""
+    },
+    {
+      "id": "NODE_MONITORING_Continue to monitor",
+      "kind": "action",
+      "x": 489, "y": 1294, "w": 244, "h": 104,
+      "lines": [
+        "Continue to monitor MTX",
+        "levels (if available) and SCr",
+        "every 24 hours, usual folinic",
+        "acid rescue and fluid rate",
+        "(125 mL/m²/hour)"
+      ],
+      "opens": "MONITORING",
+      "source": "p.15 Figure 1: \"Continue to monitor MTX levels (if available) and SCr every 24 hours, usual folinic acid rescue and fluid rate (125 mL/m2/hour)\""
+    },
+    {
+      "id": "NODE_NOTE_A no does not rule out AKI",
+      "kind": "note",
+      "x": 476, "y": 1414, "w": 270, "h": 84,
+      "lines": [
+        "\"No\" does not rule out AKI: an elevated",
+        "MTX level may indicate AKI earlier than a",
+        "rise in serum creatinine. Use clinical",
+        "judgment for additional supportive care."
+      ],
+      "opens": null,
+      "source": "p.14: \"Elevated plasma MTX concentration may indicate AKI earlier than a rise in serum creatinine.\"; p.13: \"clinical judgment should be used for additional supportive care interventions\""
+    },
+    {
+      "id": "NODE_DECISION_Glucarpidase available",
+      "kind": "decision",
+      "x": 260, "y": 1494, "w": 150, "h": 150,
+      "lines": ["Is glucarpidase", "available?"],
+      "opens": null,
+      "source": "p.15 Figure 1: \"Is glucarpidase available?\""
+    },
+    {
+      "id": "NODE_FOLINIC_Folinic acid rescue and increased fluids",
+      "kind": "action",
+      "x": 757, "y": 1513, "w": 236, "h": 112,
+      "lines": ["MTX not measured, SCr rise", "above the threshold:", "• Folinic acid rescue", "• Increase fluid rate to", "  200 mL/m²/hour"],
+      "opens": "FOLINIC",
+      "source": "p.15 Figure 1: \"Folinic acid rescue\"; \"Increase fluid rate to 200 mL/m2/hour\""
+    },
+    {
+      "id": "NODE_NOTE_Glucarpidase use and timing",
+      "kind": "note",
+      "x": 15, "y": 1556, "w": 175, "h": 372,
+      "lines": [
+        "Use glucarpidase for",
+        "patients with",
+        "HDMTX-induced AKI",
+        "and delayed MTX",
+        "elimination based on",
+        "the indications table.",
+        "",
+        "Administer it not later",
+        "than 48-60 hours",
+        "(optimal) from the",
+        "start of the HDMTX",
+        "infusion.",
+        "",
+        "After glucarpidase,",
+        "MTX immunoassay",
+        "results are inaccurate:",
+        "use HPLC for 48 hours,",
+        "if available."
+      ],
+      "opens": null,
+      "source": "p.16: \"Use glucarpidase for patients with HDMTX-induced AKI and delayed MTX elimination based on Table 3.\"; \"Administer glucarpidase not later than 48-60 hours (optimal) from the start of the HDMTX infusion.\"; p.18: \"MTX immunoassay serum concentration will be inaccurate due to the presence of the metabolite\"; \"If available, HPLC plasma concentration should be used for 48 hours following glucarpidase administration.\""
+    },
+    {
+      "id": "NODE_GLUCARPIDASE_Glucarpidase",
+      "kind": "action",
+      "x": 200, "y": 1691, "w": 290, "h": 210,
+      "lines": [
+        "• Administer glucarpidase within 60",
+        "  hours of the start of the infusion",
+        "• 50 units/kg as a bolus over 5 minutes",
+        "• Do not repeat within 48 hours of the",
+        "  first glucarpidase dose",
+        "• Increase fluid rate to 200 mL/m²/hour",
+        "  (see when to stop, right)",
+        "• Folinic acid without interruption",
+        "• Monitor SCr; continue MTX levels and",
+        "  folinic acid for >48 hours after",
+        "  glucarpidase (MTX may rebound)"
+      ],
+      "opens": "GLUCARPIDASE",
+      "source": "p.15 Figure 1: \"Administer glucarpidase within 60 hours\"; \"Increase fluid rate to 200 mL/m2/hour\"; \"Continue to monitor MTX and SCr\"; p.16: \"Dosing for glucarpidase is 50 units/kg given as a bolus injection over 5 minutes\"; \"Do not repeat administration of glucarpidase within 48 hours of the first dose.\"; p.17: \"Administer folinic acid without interruption after administration of glucarpidase.\"; p.18: \"Continue monitoring of MTX concentration and continue administration of folinic acid for >48 hours after glucarpidase administration, as MTX concentrations may begin to increase again\""
+    },
+    {
+      "id": "NODE_DECISION_Anuric",
+      "kind": "decision",
+      "x": 539, "y": 1686, "w": 144, "h": 144,
+      "lines": ["Is the patient", "anuric?"],
+      "opens": null,
+      "source": "p.15 Figure 1: \"Is the patient anuric?\""
+    },
+    {
+      "id": "NODE_FOLINIC_Folinic acid rescue if not anuric",
+      "kind": "action",
+      "x": 757, "y": 1710, "w": 236, "h": 96,
+      "lines": ["Not anuric:", "• Folinic acid rescue", "• Increase fluid rate to", "  200 mL/m²/hour"],
+      "opens": "FOLINIC",
+      "source": "p.15 Figure 1: \"Folinic acid rescue\"; \"Increase fluid rate to 200 mL/m2/hour\""
+    },
+    {
+      "id": "NODE_NOTE_How long to continue increased fluids",
+      "kind": "note",
+      "x": 1013, "y": 1596, "w": 194, "h": 198,
+      "lines": [
+        "For all three actions that",
+        "increase fluids to",
+        "200 mL/m²/hour:",
+        "",
+        "Continue increased fluids",
+        "until the plasma MTX",
+        "concentration is below the",
+        "threshold prescribed by the",
+        "treatment protocol (if",
+        "levels are available) or",
+        "until serum creatinine has",
+        "returned to baseline."
+      ],
+      "opens": null,
+      "source": "p.15 Figure 1 note: \"Continue increased fluids until the plasma MTX concentration is below the threshold prescribed by the treatment protocol (if levels are available) or until serum creatinine has returned to baseline.\""
+    },
+    {
+      "id": "NODE_DECISION_Dialysis available",
+      "kind": "decision",
+      "x": 521, "y": 1878, "w": 180, "h": 180,
+      "lines": ["Is hemodialysis or", "peritoneal dialysis", "available?"],
+      "opens": null,
+      "source": "p.15 Figure 1: \"Is hemodialysis or peritoneal dialysis available?\""
+    },
+    {
+      "id": "NODE_NOTE_Extracorporeal treatment",
+      "kind": "note",
+      "x": 15, "y": 1936, "w": 211, "h": 252,
+      "lines": [
+        "In severe MTX toxicity, do",
+        "not routinely use",
+        "extracorporeal treatments if",
+        "glucarpidase is available.",
+        "Do not use them instead of",
+        "glucarpidase.",
+        "",
+        "Use intermittent",
+        "high-efficiency hemodialysis,",
+        "where available, if",
+        "extracorporeal treatment is",
+        "required.",
+        "",
+        "Use folinic acid immediately",
+        "following extracorporeal",
+        "treatment."
+      ],
+      "opens": null,
+      "source": "p.17: \"do not routinely use extracorporeal treatments if glucarpidase is available\"; \"Do not use instead of administering glucarpidase.\"; \"Use intermittent high-efficiency hemodialysis, where available, if extracorporeal treatment is required\"; \"Use folinic acid immediately following extracorporeal treatment\""
+    },
+    {
+      "id": "NODE_EXTRACORPOREAL_Hemodialysis or peritoneal dialysis",
+      "kind": "action",
+      "x": 244, "y": 1930, "w": 210, "h": 76,
+      "lines": ["Nephrologist decides if", "and when: hemodialysis", "or peritoneal dialysis"],
+      "opens": "EXTRACORPOREAL",
+      "source": "p.15 Figure 1: \"Hemodialysis or peritoneal dialysis\"; p.17: \"Consult with a nephrologist for multi-disciplinary planning to determine if and when extracorporeal treatment is indicated\""
+    },
+    {
+      "id": "NODE_EXTRACORPOREAL_If dialysis is not available",
+      "kind": "action",
+      "x": 770, "y": 1930, "w": 236, "h": 76,
+      "lines": ["• Folinic acid rescue", "• Reduce fluid rate, consult", "  with nephrologist"],
+      "opens": "EXTRACORPOREAL",
+      "source": "p.15 Figure 1: \"Folinic acid rescue\"; \"Reduce fluid rate, consult with nephrologist\""
+    },
+    {
+      "id": "NODE_TEXT_Abbreviations",
+      "kind": "text",
+      "x": 15, "y": 2206, "w": 1192, "h": 20,
+      "lines": ["Abbreviations: AKI, acute kidney injury; HDMTX, high-dose methotrexate; MTX, methotrexate; SCr, serum creatinine; SD, standard deviations; ↑, increase."],
+      "opens": null,
+      "source": "p.15 Figure 1: \"Abbreviations: MTX, methotrexate; SCr, serum creatinine; SD, standard deviations\"; p.8 Abbreviations List"
+    }
+  ],
+  "edges": [
+    {"from": "NODE_OVERVIEW_Methotrexate-Related Nephrotoxicity", "to": "NODE_DECISION_Receiving high-dose methotrexate", "points": [[253, 103], [272, 103]], "style": "line"},
+    {"from": "NODE_DECISION_Receiving high-dose methotrexate", "to": "NODE_INDICATIONS_Prevention & Prophylaxis", "points": [[444, 103], [458, 103]], "style": "line"},
+    {"from": "NODE_OVERVIEW_Methotrexate-Related Nephrotoxicity", "to": "NODE_NOTE_Definitions", "points": [[131, 136], [131, 178]], "style": "leader"},
+    {"from": "NODE_INDICATIONS_Prevention & Prophylaxis", "to": "NODE_NOTE_Indications for prophylaxis", "points": [[764, 103], [790, 103]], "style": "leader"},
+    {"from": "NODE_INDICATIONS_Prevention & Prophylaxis", "to": "NODE_BEFORE_Prior to HDMTX infusion", "points": [[611, 133], [611, 305], [205, 305], [205, 334]]},
+    {"from": "NODE_INDICATIONS_Prevention & Prophylaxis", "to": "NODE_DURING_During HDMTX infusion", "points": [[611, 133], [611, 334]]},
+    {"from": "NODE_INDICATIONS_Prevention & Prophylaxis", "to": "NODE_AFTER_After HDMTX infusion", "points": [[611, 133], [611, 305], [1017, 305], [1017, 334]]},
+    {"from": "NODE_BEFORE_Prior to HDMTX infusion", "to": "NODE_ADAPT_Ringers lactate", "points": [[135, 645], [135, 661]], "style": "leader"},
+    {"from": "NODE_BEFORE_Prior to HDMTX infusion", "to": "NODE_MONITORING_Monitoring & Assessment", "points": [[300, 645], [300, 758], [611, 758], [611, 791]]},
+    {"from": "NODE_DURING_During HDMTX infusion", "to": "NODE_MONITORING_Monitoring & Assessment", "points": [[611, 645], [611, 791]]},
+    {"from": "NODE_AFTER_After HDMTX infusion", "to": "NODE_MONITORING_Monitoring & Assessment", "points": [[1017, 645], [1017, 758], [611, 758], [611, 791]]},
+    {"from": "NODE_MONITORING_Monitoring & Assessment", "to": "NODE_ADAPT_One MTX level only", "points": [[458, 824], [433, 824]], "style": "leader"},
+    {"from": "NODE_MONITORING_Monitoring & Assessment", "to": "NODE_ADAPT_No MTX levels", "points": [[764, 824], [789, 824]], "style": "leader"},
+    {"from": "NODE_MONITORING_Monitoring & Assessment", "to": "NODE_NOTE_Sampling", "points": [[458, 940], [433, 940]], "style": "leader"},
+    {"from": "NODE_MONITORING_Monitoring & Assessment", "to": "NODE_PRINCIPLES_Management", "points": [[611, 958], [611, 987]]},
+    {"from": "NODE_PRINCIPLES_Management", "to": "NODE_NOTE_Protocol guidelines", "points": [[764, 1020], [789, 1020]], "style": "leader"},
+    {"from": "NODE_PRINCIPLES_Management", "to": "NODE_DECISION_Plasma MTX measured", "points": [[611, 1050], [611, 1075]]},
+    {"from": "NODE_DECISION_Plasma MTX measured", "to": "NODE_DECISION_MTX and SCr", "points": [[539, 1150], [335, 1150], [335, 1251]], "label": "Yes", "labelAt": [437, 1150]},
+    {"from": "NODE_DECISION_Plasma MTX measured", "to": "NODE_DECISION_SCr only", "points": [[683, 1150], [887, 1150], [887, 1251]], "label": "No", "labelAt": [785, 1150]},
+    {"from": "NODE_NOTE_SCr threshold footnote", "to": "NODE_DECISION_MTX and SCr", "points": [[476, 1260], [343, 1260]], "style": "leader"},
+    {"from": "NODE_NOTE_SCr threshold footnote", "to": "NODE_DECISION_SCr only", "points": [[746, 1260], [879, 1260]], "style": "leader"},
+    {"from": "NODE_DELAYED_Delayed MTX Clearance", "to": "NODE_DECISION_MTX and SCr", "points": [[223, 1346], [243, 1346]], "style": "leader"},
+    {"from": "NODE_DECISION_SCr only", "to": "NODE_AKI_Acute Kidney Injury", "points": [[979, 1346], [999, 1346]], "style": "leader"},
+    {"from": "NODE_DECISION_MTX and SCr", "to": "NODE_MONITORING_Continue to monitor", "points": [[427, 1346], [486, 1346]], "label": "No", "labelAt": [451, 1346]},
+    {"from": "NODE_DECISION_SCr only", "to": "NODE_MONITORING_Continue to monitor", "points": [[795, 1346], [736, 1346]], "label": "No", "labelAt": [771, 1346]},
+    {"from": "NODE_MONITORING_Continue to monitor", "to": "NODE_NOTE_A no does not rule out AKI", "points": [[611, 1398], [611, 1414]], "style": "leader"},
+    {"from": "NODE_DECISION_MTX and SCr", "to": "NODE_DECISION_Glucarpidase available", "points": [[335, 1438], [335, 1491]], "label": "Yes", "labelAt": [335, 1460]},
+    {"from": "NODE_DECISION_SCr only", "to": "NODE_FOLINIC_Folinic acid rescue and increased fluids", "points": [[887, 1438], [887, 1518]], "label": "Yes", "labelAt": [887, 1478]},
+    {"from": "NODE_DECISION_Glucarpidase available", "to": "NODE_GLUCARPIDASE_Glucarpidase", "points": [[335, 1644], [335, 1688]], "label": "Yes", "labelAt": [335, 1662]},
+    {"from": "NODE_DECISION_Glucarpidase available", "to": "NODE_DECISION_Anuric", "points": [[410, 1569], [507, 1569], [507, 1758], [536, 1758]], "label": "No", "labelAt": [456, 1569]},
+    {"from": "NODE_FOLINIC_Folinic acid rescue and increased fluids", "to": "NODE_DECISION_Anuric", "points": [[757, 1569], [611, 1569], [611, 1683]]},
+    {"from": "NODE_NOTE_Glucarpidase use and timing", "to": "NODE_GLUCARPIDASE_Glucarpidase", "points": [[190, 1758], [200, 1758]], "style": "leader"},
+    {"from": "NODE_DECISION_Anuric", "to": "NODE_FOLINIC_Folinic acid rescue if not anuric", "points": [[683, 1758], [754, 1758]], "label": "No", "labelAt": [713, 1758]},
+    {"from": "NODE_DECISION_Anuric", "to": "NODE_DECISION_Dialysis available", "points": [[611, 1830], [611, 1875]], "label": "Yes", "labelAt": [611, 1850]},
+    {"from": "NODE_FOLINIC_Folinic acid rescue and increased fluids", "to": "NODE_NOTE_How long to continue increased fluids", "points": [[993, 1569], [1110, 1569], [1110, 1593]], "style": "leader"},
+    {"from": "NODE_FOLINIC_Folinic acid rescue if not anuric", "to": "NODE_NOTE_How long to continue increased fluids", "points": [[875, 1806], [875, 1830], [1110, 1830], [1110, 1794]], "style": "leader"},
+    {"from": "NODE_DECISION_Dialysis available", "to": "NODE_EXTRACORPOREAL_Hemodialysis or peritoneal dialysis", "points": [[521, 1968], [457, 1968]], "label": "Yes", "labelAt": [492, 1968]},
+    {"from": "NODE_DECISION_Dialysis available", "to": "NODE_EXTRACORPOREAL_If dialysis is not available", "points": [[701, 1968], [767, 1968]], "label": "No", "labelAt": [728, 1968]},
+    {"from": "NODE_NOTE_Extracorporeal treatment", "to": "NODE_EXTRACORPOREAL_Hemodialysis or peritoneal dialysis", "points": [[226, 1968], [244, 1968]], "style": "leader"}
+  ]
+}

@@ -1,0 +1,88 @@
+name: checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  # The project's own checks: the commands under "checks" in .github/team.json
+  project:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r pipeline/requirements.txt
+      # The documents and drawings are written by programs: they must be exactly what the programs write
+      - run: |
+          for topic in content/*/topic.json; do python pipeline/read_cpr.py "$(basename "$(dirname "$topic")")"; done
+          python pipeline/amg_map.py build
+          python pipeline/build.py --all
+          node scripts/pathway.mjs
+          git diff --stat --exit-code -- content sources ':!*.png' ':!public/cpr'
+      - run: npm ci
+      - run: python3 tools/checks.py
+
+  # The tools that keep people from overwriting each other, and the pipeline
+  tools:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r pipeline/requirements.txt
+      - run: python -m unittest discover -s tests_tools
+
+  # The way a clinician goes, in a real browser; the one-file preview of this change is kept as a download
+  journey:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run preview:file
+      - run: npm run e2e
+      - uses: actions/upload-artifact@v4
+        with:
+          name: preview
+          path: preview
+          retention-days: 30
+
+  # Said in words: were the instructions reviewed, and what changes for readers? RULES.md, R9 and R10
+  instructions:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - run: python3 tools/instructions.py --base origin/main
+
+  # The sentences that change for a reader, listed for the reviewer: RULES.md, R10
+  effect:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/clinical-effect.mjs --base origin/main >> "$GITHUB_STEP_SUMMARY"

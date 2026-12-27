@@ -1,0 +1,60 @@
+{
+  "comment": "The parts of the project that one person can check out. The first match wins, so order matters. <topic> stands for one topic key, such as METH_SUPP.",
+  "areas": [
+    {
+      "id": "carebook",
+      "name": "Topic list, cancer map and tools",
+      "description": "The Care Book list, supportive care by cancer, and the tools page",
+      "paths": ["content/carebook/**", "sources/carebook/**"]
+    },
+    {
+      "id": "topic/<topic>",
+      "name": "One topic",
+      "description": "Recipe, pathway and documents of one topic, for example topic/METH_SUPP",
+      "paths": ["content/<topic>/**", "sources/<topic>/**", "public/cpr/<topic>.pdf"]
+    },
+    {
+      "id": "questions",
+      "name": "Questions for experts",
+      "description": "The form and its answers",
+      "paths": ["src/host/review-form.json", "src/host/ReviewView.vue", "src/host/review.js", "src/host/review.css"]
+    },
+    {
+      "id": "pipeline",
+      "name": "From CPR to pages",
+      "description": "The scripts that read CPRs and write the documents and drawings",
+      "paths": ["pipeline/**", "scripts/**", "schemas/**"]
+    },
+    {
+      "id": "look",
+      "name": "Look and feel",
+      "description": "Styles, pictures and fonts. Fixed by R4",
+      "paths": ["src/supportive/styles/**", "src/host/aria-theme.css", "public/fonts/**", "public/aria-logo.png", ".github/aria-look.json"]
+    },
+    {
+      "id": "module",
+      "name": "The supportive care pages",
+      "description": "The module that goes into ARIA",
+      "paths": ["src/supportive/**"]
+    },
+    {
+      "id": "site",
+      "name": "The test site",
+      "description": "Stand-in for ARIA around the module, and the one-file preview",
+      "paths": ["src/host/**", "index.html", "preview/**"]
+    },
+    {
+      "id": "instructions",
+      "name": "Instructions",
+      "description": "Documents. Shared: everybody updates them together with their own change",
+      "shared": true,
+      "paths": ["docs/**", "README.md", "CHANGELOG.md", "SECURITY.md"]
+    },
+    {
+      "id": "project",
+      "name": "Everything else",
+      "description": "Tools, automation, rules for AI agents and tests",
+      "paths": ["**"]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+# ARIA supportive care pages
+
+Working supportive care pages for the [ARIA Guide](https://aria.stjude.org), built from ARIA's Clinical Practice Recommendations (CPRs) so that clinicians can review them and ARIA's developers can take them over. First clickable pathway: **methotrexate-related nephrotoxicity**, from CPR version 1.6 (October 2026).
+
+**A draft for testing. Not for clinical use, and not yet reviewed by clinicians.** Private: it holds unpublished ARIA drafts.
+
+## Look at it (no programming)
+
+1. On the [project page](https://github.com/nbhakta82/aria-supportive-care), press **Code**, then **Download ZIP**, and open the ZIP.
+2. In the folder `preview`, double-click **ARIA-supportive-care.html**. It opens in your browser. Keep the folder `cpr` beside it.
+3. Start with "Methotrexate-related nephrotoxicity: the new pathway".
+
+To **answer the open clinical questions**, open "Questions for experts" in the same file, then download your answers and email them, or send them through GitHub.
+
+## What is in it
+
+| Page | What a reader can do |
+|---|---|
+| Supportive care landing page | Three boxes, as on the survivorship landing page without its care plan box: browse, by cancer, tools |
+| Topic list | ARIA's 62 topics in ARIA's groups and order, with search. Topics built here open here; topics live on ARIA open ARIA; the rest are grey |
+| Methotrexate-related nephrotoxicity | Clickable pathway (the graphical format); tabs Background, Prevention & Prophylaxis, Diagnosis, Management, Monitoring & Assessment; Resources with references; the CPR's own Figure 1 beside the text; the published CPR as PDF |
+| Supportive care by cancer | What each of the five public disease guidelines (ALL, Hodgkin lymphoma, low-grade glioma, osteosarcoma, unilateral retinoblastoma) says, sorted by where it belongs: [the map](docs/AMG-MAP.md) |
+| Tools and resources | ARIA's care tools, methotrexate tools, family pages, the CPR |
+| Questions for experts, Who is working | For the review and the team |
+
+## Two page formats
+
+| Review of the CPR | Format | How |
+|---|---|---|
+| High-income (content) review only | **Text**: tabs and sections, the CPR's words | Two commands from the Word and PDF files ([ADD-A-TOPIC](docs/ADD-A-TOPIC.md)) |
+| Global (content and context) review complete | **Graphical**: a clickable pathway on top of the same text | The text page, plus a pathway drawn from `pathway.json` |
+
+Both formats use the same documents, so a topic moves from text to graphical without retyping anything.
+
+## For the ARIA software engineer
+
+**Start with the [engineering handoff](docs/HANDOFF.md).** A front-end module for ARIA's Vue 3 app, and documents in ARIA's own supportive care format. No back end, no new packages, no stored data.
+
+| Read | For |
+|---|---|
+| [Handoff](docs/HANDOFF.md) | Scope, work packages, release gates, known limits |
+| [Integration guide](docs/INTEGRATION.md) | Two ways into dev or production, and every place that touches ARIA |
+| [Technical specification](docs/SPECIFICATION.md) | Interface, routes, documents, the pathway format |
+| [Architecture](docs/ARCHITECTURE.md) | How the parts fit, and why |
+| [Differences from ARIA](docs/DIFFERENCES.md) | Where the pages look or behave differently |
+| [Security and privacy](SECURITY.md), [accessibility](docs/ACCESSIBILITY.md), [testing](docs/TESTING.md) | Checklists and results |
+
+## For clinicians, designers and their AI agents
+
+| Read | For |
+|---|---|
+| [Working together](docs/WORKING-TOGETHER.md) | Comment, change something, approve. You do not need to program |
+| [Add a topic](docs/ADD-A-TOPIC.md) | **What the topic team sends:** the CPR as PDF and Word, and whether global review is done |
+| [Pathway design](docs/PATHWAY-DESIGN.md) | The rules of the graphical format and the choices made for methotrexate |
+| [Questions for experts](docs/QUESTIONS.md) | How open points are asked and answered |
+| [Compare with ARIA](docs/COMPARE-WITH-ARIA.md) | Page by page against the running ARIA Guide, required for every new topic |
+| [Redesign options](docs/UI-PROPOSALS.md) | Options for the director to decide, with clickable mock-ups |
+| [Fixed rules](RULES.md), [version control](docs/VERSION-CONTROL.md) | What does not change without Nickhill; releases; going back |
+| [AGENTS.md](AGENTS.md) | Rules for AI agents |
+
+## What is where
+
+| Folder | What is in it |
+|---|---|
+| `content/<TOPIC>/` | A topic: its recipe (`topic.json`), pathway (`pathway.json`), and the documents the programs write |
+| `content/carebook/` | The topic list, the map by cancer, the tools page |
+| `sources/<TOPIC>/` | The CPR (Word and PDF), its words as read, differences, second reading |
+| `pipeline/`, `scripts/` | From CPR to documents and drawings, with the checks |
+| `src/supportive/` | The module that goes into ARIA |
+| `src/host/` | An imitation of ARIA around it, for review only |
+| `preview/` | The whole test site as one file, rebuilt at each release |
+
+```sh
+npm ci && npm run dev             # look at it while changing it
+npm run check                     # content, tests, both builds
+npm run preview:file && npm run e2e   # the one-file site, followed in a real browser
+python3 -m unittest discover -s tests_tools
+```
+
+Related projects: [ARIA disease pages](https://github.com/nbhakta82/aria-diseases) (leukemia) and [survivorship](https://github.com/nbhakta82/aria-survivorship). This project follows their design rules.
+
+Never put patient information or passwords here. No license has been chosen yet: ask before you reuse this elsewhere.

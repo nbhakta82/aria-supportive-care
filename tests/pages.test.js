@@ -1,0 +1,86 @@
+// @vitest-environment jsdom
+import { flushPromises, mount } from '@vue/test-utils'
+import { createMemoryHistory, createRouter } from 'vue-router'
+import { expect, test } from 'vitest'
+import { BASE, createSupportiveCare } from '../src/supportive/index.js'
+import { toHtml } from '../src/supportive/engine/text.js'
+
+const topicPath = `${BASE}/topics/methotrexate-related-nephrotoxicity`
+
+async function open(path, options) {
+  const pages = createSupportiveCare({ preview: true, ...options })
+  const router = createRouter({ history: createMemoryHistory(), routes: [{ path: '/', component: { template: '<p/>' } }, ...pages.routes] })
+  router.push(path)
+  await router.isReady()
+  const wrapper = mount({ template: '<RouterView />' }, { global: { plugins: [router, pages] }, attachTo: document.body })
+  await settle()
+  return { wrapper, router }
+}
+// Views and documents load when first asked for
+const settle = async () => {
+  for (let i = 0; i < 20; i++) {
+    await flushPromises()
+    await new Promise((r) => setTimeout(r, 5))
+  }
+}
+
+test('the landing page has the three boxes, without the care plan box of survivorship', async () => {
+  const { wrapper } = await open(BASE)
+  const tiles = wrapper.findAll('.ag-sc-tile strong').map((t) => t.text())
+  expect(tiles).toEqual(['Browse supportive care guidance', 'View supportive care by cancer', 'Tools and resources'])
+  wrapper.unmount()
+})
+
+test('a box of the pathway opens its section, also with the keyboard', async () => {
+  const { wrapper, router } = await open(topicPath)
+  const boxes = wrapper.findAll('.ag-flowchart-container [data-opens]')
+  expect(boxes.length).toBeGreaterThan(10)
+  await boxes.find((b) => b.attributes('data-opens') === 'GLUCARPIDASE').trigger('keydown', { key: 'Enter' })
+  await settle()
+  expect(router.currentRoute.value.path).toBe(`${topicPath}/glucarpidase`)
+  expect(wrapper.find('.ag-content h2').text()).toBe('Glucarpidase')
+  expect(wrapper.find('.ag-content table').text()).toContain('>30')
+  expect(wrapper.find('.ag-sc-review').text()).toContain('folinic acid')
+  wrapper.unmount()
+})
+
+test('every box of the pathway and every tab leads to a section with text', async () => {
+  const { wrapper, router } = await open(topicPath)
+  const codes = new Set(wrapper.findAll('.ag-flowchart-container [data-opens]').map((b) => b.attributes('data-opens')))
+  for (const code of [...codes, 'RESOURCES', 'REFERENCES']) {
+    await router.push(`${topicPath}/${code.toLowerCase()}`)
+    await settle()
+    expect(wrapper.find('.ag-content').text().length, code).toBeGreaterThan(40)
+    expect(wrapper.text(), code).not.toContain('has no part called')
+  }
+  wrapper.unmount()
+})
+
+test('a topic with only high-income review shows text and no pathway', async () => {
+  const { TOPICS } = await import('../src/supportive/content.js')
+  const topic = TOPICS.find((t) => t.key === 'METH_SUPP')
+  const stage = topic.stage
+  topic.stage = 'text'
+  try {
+    const { wrapper } = await open(topicPath)
+    expect(wrapper.find('.ag-flowchart-container').exists()).toBe(false)
+    expect(wrapper.find('.ag-content h2').text()).toBe('Background and Definition(s)')
+    wrapper.unmount()
+  } finally {
+    topic.stage = stage
+  }
+})
+
+test('an unknown topic or part says so instead of showing something else', async () => {
+  const { wrapper, router } = await open(`${BASE}/topics/no-such-topic`)
+  expect(wrapper.text()).toContain('No page for this topic')
+  await router.push(`${topicPath}/nothing`)
+  await settle()
+  expect(wrapper.text()).toContain('has no part called "nothing"')
+  wrapper.unmount()
+})
+
+test('text from documents cannot add its own markup', () => {
+  expect(toHtml('<img src=x onerror=alert(1)> **>50%** m^2^ [t](javascript:alert(1))')).toBe(
+    '&lt;img src=x onerror=alert(1)&gt; <strong>&gt;50%</strong> m<sup>2</sup> [t](javascript:alert(1))')
+})

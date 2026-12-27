@@ -1,0 +1,205 @@
+{
+ "words": [
+  {"term": "CPR", "meaning": "The ARIA Guide Clinical Practice Recommendations for methotrexate-related nephrotoxicity, version 1.6 (October 2026), file of 14 December 2026. Page numbers are those of the PDF."},
+  {"term": "Pathway", "meaning": "The new clickable figure of this prototype."},
+  {"term": "MTX, HDMTX", "meaning": "Methotrexate; high-dose methotrexate (more than 500 mg/m2)."},
+  {"term": "SCr", "meaning": "Serum creatinine."}
+ ],
+ "decided": [
+  {"what": "Until these questions are answered, the pages show the CPR's words and the pathway follows the CPR's Figure 1. A note 'Under review' stands where the answer could change care.", "why": "The CPR is the source (RULES.md, R1). Nothing is corrected silently.", "covers": []}
+ ],
+ "information": [
+  {"area": "Team draft pathway slides", "text": "The draft 'MTX Nephrotox_Clinical Pathway_12.14.26.pptx' in the Portal work folder differs from the CPR: urine specific gravity '≥1.010' and '≥1.1010' (CPR: ≤1.010), bicarbonate bolus in mEq/L (CPR: mEq/kg). This prototype was not built from those slides. Please correct them before they are used."},
+  {"area": "Links in the CPR", "text": "Four links of the CPR (three Together pages and the St. Jude MTX prediction tool) now redirect to new addresses, and one ISMP address moved. The pages link to the new addresses; please update the next CPR version."}
+ ],
+ "items": [
+  {
+   "id": "mtx-fig-folinic", "number": 1, "title": "Folinic acid with glucarpidase", "area": "Figure 1", "type": "single", "matters": true,
+   "now": "Figure 1's box for 'glucarpidase available' lists glucarpidase within 60 hours, fluids 200 mL/m2/hour and monitoring, but not folinic acid. Page 16 says to continue folinic acid with glucarpidase.",
+   "ask": "Should the glucarpidase box of the figure also say folinic acid rescue?",
+   "same": "The text of pages 16 and 17 stays as it is.",
+   "options": [
+    {"text": "Yes, add 'Continue folinic acid rescue' to the box", "changes": "The pathway and, ideally, the CPR figure gain the line."},
+    {"text": "No, the figure stays without it", "changes": "A clinician reading only the figure does not see folinic acid on this branch."}
+   ],
+   "recommended": 0,
+   "why": "Page 16: 'Continue folinic acid administration concurrently with glucarpidase administration.' Every other treatment box of Figure 1 names folinic acid.",
+   "sure": true,
+   "more": "Version 1.4.1 said not to give folinic acid until 2 hours after glucarpidase. Version 1.6 changed this to concurrent administration.",
+   "example": "A child on 5 g/m2 with delayed clearance receives glucarpidase: should folinic acid continue without a pause?",
+   "detail": "CPR p. 15 (Figure 1), p. 16 (Glucarpidase), p. 17 (Folinic acid Rescue).",
+   "to": "/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity", "linked": [], "followup": false
+  },
+  {
+   "id": "mtx-fig-fluids-anuria", "number": 2, "title": "More fluid before asking about anuria", "area": "Figure 1", "type": "single", "matters": true,
+   "now": "In Figure 1, when MTX is not measured and creatinine is up, the child gets folinic acid and fluids increased to 200 mL/m2/hour, and only then is asked 'Is the patient anuric?'. The glucarpidase box also increases fluids without asking.",
+   "ask": "Should the pathway ask about anuria before fluids are increased?",
+   "same": "Folinic acid rescue and the advice to consult a nephrologist.",
+   "options": [
+    {"text": "Yes, check urine output first; reduce fluids if anuric", "changes": "The order of two boxes changes, and the CPR figure should be changed too."},
+    {"text": "No, keep the order of Figure 1 and add a warning to check urine output", "changes": "A line 'check urine output' is added to the box."},
+    {"text": "No change", "changes": "The pathway stays as Figure 1."}
+   ],
+   "recommended": null,
+   "why": "The CPR does not say what to do about fluids before anuria is checked. This is a safety question for the topic leads.",
+   "sure": false,
+   "more": "An anuric child given 200 mL/m2/hour may become fluid overloaded.",
+   "example": "A child with no urine for 8 hours and creatinine doubled, with no MTX level: how much fluid?",
+   "detail": "CPR p. 15, Figure 1.",
+   "to": "/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity", "linked": [], "followup": false
+  },
+  {
+   "id": "mtx-fig-dialysis", "number": 3, "title": "Peritoneal dialysis", "area": "Figure 1", "type": "single", "matters": true,
+   "now": "Figure 1 offers 'Hemodialysis or peritoneal dialysis'. Page 17 says to use intermittent high-efficiency hemodialysis where extracorporeal treatment is required, and does not mention peritoneal dialysis.",
+   "ask": "Is peritoneal dialysis an acceptable option for removing methotrexate?",
+   "same": "That dialysis is not routine and never replaces glucarpidase.",
+   "options": [
+    {"text": "No: show hemodialysis only", "changes": "'or peritoneal dialysis' leaves the figure."},
+    {"text": "Yes, when hemodialysis is not available", "changes": "The text of page 17 should say so."}
+   ],
+   "recommended": 0,
+   "why": "Page 17 names only high-efficiency hemodialysis, and says extracorporeal treatments help only in very limited and rare circumstances.",
+   "sure": false,
+   "more": "Page 17 also asks centres without high-efficiency dialysis to set up referral pathways in advance.",
+   "example": "A district hospital with peritoneal dialysis only: transfer, or start peritoneal dialysis?",
+   "detail": "CPR p. 15 and p. 17.",
+   "to": "/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity/extracorporeal", "linked": ["mtx-fig-anuric-dialysis"], "followup": false
+  },
+  {
+   "id": "mtx-fig-anuric-dialysis", "number": 4, "title": "Dialysis for every anuric child without glucarpidase", "area": "Figure 1", "type": "single", "matters": true,
+   "now": "Figure 1 sends every anuric child without glucarpidase to dialysis, if available. Page 17 calls extracorporeal treatment beneficial only in very limited and rare circumstances, and asks for a nephrologist's plan.",
+   "ask": "Should the dialysis box say 'consult a nephrologist about dialysis' instead?",
+   "same": "Folinic acid after any extracorporeal treatment.",
+   "options": [
+    {"text": "Yes, add that a nephrologist decides", "changes": "The box names the nephrologist."},
+    {"text": "No, anuria without glucarpidase is one of those circumstances", "changes": "Page 17 should list anuria among the exceptional situations."}
+   ],
+   "recommended": 0,
+   "why": "Page 17: 'Consult with a nephrologist for multi-disciplinary planning to determine if and when extracorporeal treatment is indicated.'",
+   "sure": false,
+   "more": "The exceptional situations listed are: a short time after administration, likely toxic exposure, pregnancy, wrong patient, folinic acid shortage.",
+   "example": "Anuric at 40 hours, no glucarpidase, dialysis on site: start at once?",
+   "detail": "CPR p. 15 and p. 17.",
+   "to": "/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity/extracorporeal", "linked": ["mtx-fig-dialysis"], "followup": false
+  },
+  {
+   "id": "mtx-sd-threshold", "number": 5, "title": "'More than 2 SD higher than expected'", "area": "Thresholds", "type": "single", "matters": true,
+   "now": "Figure 1 asks 'Is MTX >2 SD higher than expected AND SCr >50% up?'. Tables 2 and 3 use fixed MTX levels by dose and time, and '2 SD' appears nowhere else.",
+   "ask": "What should the first question of the measured branch use?",
+   "same": "Tables 2 and 3.",
+   "options": [
+    {"text": "The levels of Table 3 (indications for glucarpidase)", "changes": "The box names Table 3; no standard deviation is needed."},
+    {"text": "Keep '>2 SD', and say where the expected values come from", "changes": "The CPR should give the expected levels or point to MTXPK."},
+    {"text": "Either Table 3 or >2 SD on MTXPK", "changes": "The box names both."}
+   ],
+   "recommended": null,
+   "why": "The CPR does not say which is meant; the two can disagree.",
+   "sure": false,
+   "more": "'AND' also means that a very high level with normal creatinine would be treated as usual.",
+   "example": "MTX 40 µM at 36 hours after 5 g/m2 over 24 hours, creatinine normal: glucarpidase?",
+   "detail": "CPR p. 13 (Table 2), p. 15 (Figure 1), p. 16 (Table 3).",
+   "to": "/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity/glucarpidase", "linked": [], "followup": false
+  },
+  {
+   "id": "mtx-glucarpidase-time", "number": 6, "title": "Latest time for glucarpidase", "area": "Thresholds", "type": "single", "matters": true,
+   "now": "Page 16: 'not later than 48-60 hours (optimal) from the start of the HDMTX infusion'. Figure 1: 'within 60 hours'.",
+   "ask": "How should the latest time be written?",
+   "same": "The dose of 50 units/kg.",
+   "options": [
+    {"text": "Ideally within 48 hours, and no later than 60 hours", "changes": "Text and figure say the same."},
+    {"text": "Within 60 hours", "changes": "The words 'not later than 48-60 hours (optimal)' are replaced."},
+    {"text": "Within 48 to 60 hours, as written", "changes": "No change."}
+   ],
+   "recommended": null,
+   "why": "'Not later than 48-60 hours (optimal)' can be read two ways.",
+   "sure": false,
+   "more": "Outcomes are better the earlier glucarpidase is given.",
+   "example": "Level reported at 55 hours: still give it?",
+   "detail": "CPR p. 15 and p. 16.",
+   "to": "/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity/glucarpidase", "linked": [], "followup": false
+  },
+  {
+   "id": "mtx-folinic-until", "number": 7, "title": "'Rescue until glucarpidase can be given'", "area": "Folinic acid", "type": "single", "matters": true,
+   "now": "Page 16: 'Use folinic acid rescue until glucarpidase can be given'. Page 17: give it without interruption after glucarpidase.",
+   "ask": "May the first sentence be changed so that nobody stops folinic acid?",
+   "same": "Folinic acid doses follow the treatment protocol.",
+   "options": [
+    {"text": "Yes: 'Use folinic acid rescue before, during and after glucarpidase'", "changes": "The sentence of page 16 changes."},
+    {"text": "No, it is clear enough", "changes": "No change."}
+   ],
+   "recommended": 0,
+   "why": "The two sentences read together could be understood as stopping when glucarpidase arrives.",
+   "sure": true,
+   "more": "This is new in version 1.6.",
+   "example": "Glucarpidase arrives at hour 50: the next folinic acid dose is due at hour 52.",
+   "detail": "CPR p. 16 and p. 17.",
+   "to": "/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity/folinic", "linked": [], "followup": false
+  },
+  {
+   "id": "mtx-folinic-units", "number": 8, "title": "Folinic acid doses given over 1-2 hours", "area": "Folinic acid", "type": "single", "matters": true,
+   "now": "Page 17: 'Administer folinic acid doses of >200-500 mg (or 50 x the patient's body surface area) over 1-2 hours.'",
+   "ask": "What is the threshold?",
+   "same": "That large doses are infused slowly.",
+   "options": [
+    {"text": "Doses above 50 mg/m2 or 200-500 mg", "note": "Please give the exact wording"},
+    {"text": "Doses above 500 mg", "changes": "The range is replaced."}
+   ],
+   "recommended": null,
+   "why": "'50 x the body surface area' has no unit, and '>200-500' is a range.",
+   "sure": false,
+   "more": "",
+   "example": "A child of 0.8 m2 due 300 mg: over 1-2 hours?",
+   "detail": "CPR p. 17.",
+   "to": "/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity/folinic", "linked": [], "followup": false
+  },
+  {
+   "id": "mtx-table2-table3", "number": 9, "title": "36 to 42 hour infusions in the two tables", "area": "Tables", "type": "single", "matters": false,
+   "now": "Table 2 puts 36-42 hour infusions under 1 g/m2 or less; Table 3 puts them under 1-8 g/m2. The definition of high dose (page 10) covers 2-36 hours only.",
+   "ask": "Which dose band do the 36-42 hour infusions belong to?",
+   "same": "The levels and time points.",
+   "options": [
+    {"text": "1 g/m2 or less (Table 2)", "changes": "Table 3 and page 10 are changed."},
+    {"text": "1-8 g/m2 (Table 3)", "changes": "Table 2 and page 10 are changed."},
+    {"text": "Both are right for different protocols", "note": "Please say which protocols"}
+   ],
+   "recommended": null,
+   "why": "The CPR does not settle it.",
+   "sure": false,
+   "more": "",
+   "example": "Which table applies to 1 g/m2 over 36 hours in ALL?",
+   "detail": "CPR p. 10, p. 13 (Table 2), p. 16 (Table 3).",
+   "to": "/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity/delayed", "linked": [], "followup": false
+  },
+  {
+   "id": "mtx-table4-gaps", "number": 10, "title": "Monitoring times not covered", "area": "Tables", "type": "longtext", "matters": false,
+   "now": "Table 4 has no row for 5-8 g/m2 over 24 hours, or for 36-42 hour infusions, and '36 hours (*occasionally monitored in ALL patients)' has an asterisk without a footnote. Single-level advice covers only 24 hour and 6 hour or shorter infusions.",
+   "ask": "What should monitoring be for the missing infusions?",
+   "same": "The rows that exist.",
+   "options": [],
+   "recommended": null,
+   "why": "The CPR does not say.",
+   "sure": false,
+   "more": "",
+   "example": "6 g/m2 over 24 hours with one level only: at which hour?",
+   "detail": "CPR p. 12, p. 13, p. 18.",
+   "to": "/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity/monitoring", "linked": [], "followup": false
+  },
+  {
+   "id": "mtx-wording", "number": 11, "title": "Two wording errors", "area": "Wording", "type": "single", "matters": false,
+   "now": "Page 8 spells out sCr as 'Serum creatinine clearance'. Pages 13 and 18 say 'folinic acid (folinic acid)'.",
+   "ask": "May these be corrected in the next version?",
+   "same": "All recommendations.",
+   "options": [
+    {"text": "Yes: 'Serum creatinine', and 'folinic acid' once"},
+    {"text": "No", "note": "Please say why"}
+   ],
+   "recommended": 0,
+   "why": "Figure 1 uses SCr for serum creatinine.",
+   "sure": true,
+   "more": "",
+   "example": "",
+   "detail": "CPR p. 8, p. 13, p. 18.",
+   "to": "/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity", "linked": [], "followup": false
+  }
+ ]
+}

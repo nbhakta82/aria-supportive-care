@@ -1,0 +1,467 @@
+{
+ "_id": "SUPPORTIVE_CARE_PREVENTION_N_PROPHYLAXIS",
+ "supportive_care_prevention_n_prophylaxis_val": [
+  {
+   "itemCode": "METH_SUPP",
+   "Prevention_N_Prophylaxis": [
+    {
+     "subMenu": "SUPP3",
+     "sidebarCategory": "Indications for prophylaxis",
+     "sidebarCategoryCode": "INDICATIONS",
+     "section": "Indications for prophylaxis",
+     "sectiondetails": [
+      {
+       "sNo": 1,
+       "blockId": "b071",
+       "page": 10,
+       "displayType": "PARAGRAPH",
+       "description": "The following are general recommendations based on multiple childhood cancer consortium protocols. **When available, follow disease-specific treatment protocol guidelines over these recommendations.**"
+      },
+      {
+       "sNo": 2,
+       "blockId": "b073",
+       "page": 10,
+       "displayType": "PARAGRAPH",
+       "description": "Use supportive care measures to prevent AKI in all patients receiving HDMTX."
+      },
+      {
+       "sNo": 3,
+       "blockId": "b074",
+       "page": 10,
+       "displayType": "BULLET",
+       "description": "These measures include urine alkalinization and monitoring of urine pH, hyperhydration (see Table 1), serial monitoring of renal function, serial monitoring of methotrexate concentrations, and adequate folinic acid rescue.",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 4,
+       "blockId": "b075",
+       "page": 10,
+       "displayType": "BULLET",
+       "description": "Consult with an experienced oncologist, nephrologist, or clinical pharmacist familiar with managing patients treated with HDMTX infusion for patients with prior HDMTX-induced AKI or GFR <75 mL/min/1.73 m^2^ (measured or estimated).",
+       "bulletHierarchy": "1"
+      }
+     ]
+    },
+    {
+     "subMenu": "SUPP3",
+     "sidebarCategory": "Prior to HDMTX infusion",
+     "sidebarCategoryCode": "BEFORE",
+     "section": "Prior to HDMTX infusion",
+     "sectiondetails": [
+      {
+       "sNo": 1,
+       "blockId": "b078",
+       "page": 10,
+       "displayType": "PARAGRAPH",
+       "description": "Perform the following baseline assessments prior to HDMTX to ensure the patient is clinically well:"
+      },
+      {
+       "sNo": 2,
+       "blockId": "b079",
+       "page": 10,
+       "displayType": "BULLET",
+       "description": "Physical examination for mucositis, jaundice, pleural effusions",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 3,
+       "blockId": "b080",
+       "page": 10,
+       "displayType": "BULLET",
+       "description": "Laboratory assessments: full blood count, renal function, and liver function",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 4,
+       "blockId": "b081",
+       "page": 10,
+       "displayType": "BULLET",
+       "description": "Review medications to ensure no interacting medications are used (eg, non-steroidal anti-inflammatories, proton pump inhibitors).",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 5,
+       "blockId": "b082",
+       "page": 10,
+       "displayType": "BULLET",
+       "description": "Ensure central venous access is available (or two peripheral lines, when possible).",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 6,
+       "blockId": "b083",
+       "page": 11,
+       "displayType": "BULLET",
+       "description": "Ensure the following facilities are available prior to administering HDMTX:",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 7,
+       "blockId": "b084",
+       "page": 11,
+       "displayType": "BULLET",
+       "description": "Well-trained staff for chemotherapy administration and monitoring",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 8,
+       "blockId": "b085",
+       "page": 11,
+       "displayType": "BULLET",
+       "description": "An inpatient bed",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 9,
+       "blockId": "b086",
+       "page": 11,
+       "displayType": "BULLET",
+       "description": "MTX concentration monitoring",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 10,
+       "blockId": "b087",
+       "page": 11,
+       "displayType": "BULLET",
+       "description": "IV infusion pumps",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 11,
+       "blockId": "b088",
+       "page": 11,
+       "displayType": "BULLET",
+       "description": "Folinic acid",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 12,
+       "blockId": "b089",
+       "page": 11,
+       "displayType": "PARAGRAPH",
+       "description": "Use IV hydration and alkalinization to achieve urine pH ≥7 and specific gravity ≤1.010 prior to the start of the MTX infusion. See Table 1 for recommendations on pre-HDMTX hydration."
+      },
+      {
+       "sNo": 13,
+       "blockId": "b091",
+       "page": 11,
+       "displayType": "TABLE",
+       "tableDetails": [
+        {
+         "displayCode": "TABLEHEADER",
+         "sNo": 1,
+         "tableTitle": "Table 1. Pre-HDMTX Hydration"
+        },
+        {
+         "displayCode": "RECORD",
+         "sNo": 2,
+         "tableCol1": "Timing",
+         "tableCol2": "Start fluids at least 4-6 hours prior to HDMTX administration.\nHydration exceeding 6 hours has not shown to be of additional benefit"
+        },
+        {
+         "displayCode": "RECORD",
+         "sNo": 3,
+         "tableCol1": "Rate",
+         "tableCol2": "125 mL/m^2^/hour\n(200 mL/m^2^/hour has been recommended for doses of MTX ≥12 g/m^2^)"
+        },
+        {
+         "displayCode": "RECORD",
+         "sNo": 4,
+         "tableCol1": "Fluid",
+         "tableCol2": "Dextrose (in 5% water) + 40-60 mEq/L alkalinizing agent + 10-20 mEq potassium chloride/L\nAlkalinizing agents: sodium bicarbonate or sodium acetate\nRinger’s lactate may be used if a bicarbonate/acetate-containing solution is unavailable."
+        },
+        {
+         "displayCode": "RECORD",
+         "sNo": 5,
+         "tableCol1": "Rapid hydration options",
+         "tableCol2": "750 mL/m^2^ over 1 hour\nAn acetate or bicarbonate bolus (0.5-1 mEq/kg over 15 minutes) may be used to raise the urine pH.\nA sodium chloride 0.9% bolus may be used to facilitate hydration."
+        }
+       ]
+      },
+      {
+       "sNo": 14,
+       "blockId": "b092",
+       "page": 11,
+       "displayType": "FOOTNOTE",
+       "description": "Abbreviations: HDMTX, high-dose methotrexate; kg, kilogram; L, liter; m^2^, meters squared; mEq, milliequivalents; mL, milliliters"
+      }
+     ]
+    },
+    {
+     "subMenu": "SUPP3",
+     "sidebarCategory": "During HDMTX infusion",
+     "sidebarCategoryCode": "DURING",
+     "section": "During HDMTX infusion",
+     "sectiondetails": [
+      {
+       "sNo": 1,
+       "blockId": "b099",
+       "page": 11,
+       "displayType": "BULLET",
+       "description": "Maintain urine pH ≥7 and specific gravity ≤1.010.",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 2,
+       "blockId": "b100",
+       "page": 11,
+       "displayType": "BULLET",
+       "description": "Maintain continuous IV hyperhydration at ≥2.5-3 L/m^2^/24 hours without interruption.",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 3,
+       "blockId": "b101",
+       "page": 11,
+       "displayType": "BULLET",
+       "description": "Avoid medications with a potential for a drug-drug interaction with MTX.",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 4,
+       "blockId": "b102",
+       "page": 11,
+       "displayType": "BULLET",
+       "description": "Consult pharmacist (if available) and use clinical judgment if the use of drugs with MTX interactions is medically necessary.",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 5,
+       "blockId": "b103",
+       "page": 11,
+       "displayType": "BULLET",
+       "description": "Consider IV medication incompatibilities that may cause precipitation in the line",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 6,
+       "blockId": "b104",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Common interactions to avoid:",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 7,
+       "blockId": "b105",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Nephrotoxins (eg, amphotericin, acyclovir, IV contrast, and NSAIDS)",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 8,
+       "blockId": "b106",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Penicillin or penicillin derivatives",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 9,
+       "blockId": "b107",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Tyrosine kinase inhibitors may decrease the excretion of MTX.",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 10,
+       "blockId": "b108",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "The decision to hold TKIs until MTX clears should be as per the treatment protocol. Consider monitoring additional MTX concentrations if resumed before the concentration is <0.15 µM.",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 11,
+       "blockId": "b109",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "PPIs (eg, omeprazole and pantoprazole)",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 12,
+       "blockId": "b110",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Azole antifungals (eg, fluconazole, and particularly voriconazole and posaconazole)",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 13,
+       "blockId": "b111",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Sulfamethoxazole/trimethoprim (Septra®/Bactrim®) is often held during HDMTX administration; some studies have shown no difference in clearance with concurrent administration.",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 14,
+       "blockId": "b112",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Follow the treatment protocol instructions regarding timing of intrathecal MTX during HDMTX infusions.",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 15,
+       "blockId": "b113",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "To achieve the highest CSF concentration of MTX, the optimal timepoint for administering intrathecal MTX is during hours 12-26 of a 24-hour HDMTX infusion.",
+       "bulletHierarchy": "2"
+      }
+     ]
+    },
+    {
+     "subMenu": "SUPP3",
+     "sidebarCategory": "After HDMTX infusion",
+     "sidebarCategoryCode": "AFTER",
+     "section": "After HDMTX infusion",
+     "sectiondetails": [
+      {
+       "sNo": 1,
+       "blockId": "b115",
+       "page": 12,
+       "displayType": "PARAGRAPH",
+       "description": "The following interventions are recommended after HDMTX infusion:"
+      },
+      {
+       "sNo": 2,
+       "blockId": "b116",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Maintain urine pH ≥7 until MTX concentration is undetectable or below protocol cut-off (≤0.1-0.2 µM).",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 3,
+       "blockId": "b117",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Maintain continuous IV hyperhydration at ≥2.5 L/m2/24 hours without interruption until MTX concentration is undetectable or below protocol cut-off (≤0.1-0.2 µM).",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 4,
+       "blockId": "b118",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Monitor serum creatinine (compare serum creatinine to baseline).",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 5,
+       "blockId": "b119",
+       "page": 12,
+       "adapted": "Y",
+       "displayType": "BULLET",
+       "description": "Monitor plasma MTX concentration, if available, at least from the end of the MTX infusion until MTX concentrations are below threshold according to treatment protocols (commonly <0.1-0.2 µM).",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 6,
+       "blockId": "b120",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "If **serial** plasma MTX concentration monitoring is not possible:",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 7,
+       "blockId": "b121",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Monitor at least once at 36 hours after the start of a 24 hour infusion or at 24 hours after the start of an infusion ≤6 hours.",
+       "bulletHierarchy": "3"
+      },
+      {
+       "sNo": 8,
+       "blockId": "b122",
+       "page": 12,
+       "adapted": "Y",
+       "displayType": "BULLET",
+       "description": "If plasma MTX concentration monitoring is **not available at all**:",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 9,
+       "blockId": "b123",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Monitor serum creatinine closely and ensure adequate hyperhydration, urine pH, and use of folinic acid.",
+       "bulletHierarchy": "3"
+      },
+      {
+       "sNo": 10,
+       "blockId": "b124",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Use folinic acid rescue according to treatment protocol (based on the prescribed dose and duration of HDMTX infusion)",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 11,
+       "blockId": "b125",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Do not delay folinic acid rescue beyond 42-48 hours from the start of the HDMTX infusion, even if the HDMTX infusion does not finish at the planned time.",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 12,
+       "blockId": "b126",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Do not administer folinic acid prior to the prescribed starting time.",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 13,
+       "blockId": "b127",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Use route of administration (IV or oral) that ensures patient will receive full dose at required time points.",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 14,
+       "blockId": "b128",
+       "page": 12,
+       "displayType": "BULLET",
+       "description": "Doses up to 25 mg may be given orally. Doses above 25 mg are not adequately absorbed in the oral route and must be given intravenously.",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 15,
+       "blockId": "b129",
+       "page": 13,
+       "displayType": "BULLET",
+       "description": "The folinic acid dose must be increased in proportion to the MTX concentration when MTX clearance is delayed due to HDMTX-induced AKI.",
+       "bulletHierarchy": "2"
+      },
+      {
+       "sNo": 16,
+       "blockId": "b130",
+       "page": 13,
+       "displayType": "BULLET",
+       "description": "Ensure infusions finish within the prescribed length.",
+       "bulletHierarchy": "1"
+      },
+      {
+       "sNo": 17,
+       "blockId": "b131",
+       "page": 13,
+       "displayType": "BULLET",
+       "description": "Infusions should not be delayed beyond prescribed length for desired pharmacokinetic effect. Any leftover medication should be discarded.",
+       "bulletHierarchy": "2"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

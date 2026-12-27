@@ -1,0 +1,7 @@
+{
+ "comment": "EndNote record numbers that cannot be matched by author and year. Checked against the CPR PDF, version 1.6: footnotes of Table 1 (page 11) number them 3 and 4.",
+ "records": {
+  "396": 3,
+  "397": 4
+ }
+}

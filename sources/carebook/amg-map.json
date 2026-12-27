@@ -1,0 +1,3173 @@
+{
+  "diseases": [
+    {
+      "code": "ALL",
+      "name": "Acute Lymphoblastic Leukemia",
+      "slug": "acute-lymphoblastic-leukemia",
+      "amg": {
+        "title": "Acute Lymphoblastic Leukemia (ALL) Adapted Management Guideline (AMG)",
+        "version": "1.4",
+        "date": "2026-06",
+        "url": "https://aria.stjude.org/assets/ds_acute-lymphoblastic-leukemia-ByRm_ZgX.pdf",
+        "file": "ds_acute-lymphoblastic-leukemia-ByRm_ZgX.pdf",
+        "pageCount": 600,
+        "sha256": "35cc62bfe351aa343b16d2d3372e07c4b45b0621586589fcaf8090ee5e93d080"
+      },
+      "topics": [
+        {
+          "topic": "Anaphylaxis",
+          "relation": "specific",
+          "section": "15.1.2 › Systemic Allergic Reactions/Anaphylaxis",
+          "pages": [
+            277
+          ],
+          "quote": "For severe hypersensitivity to a short- or long-acting E. coli-based asparaginase product",
+          "note": "Asparaginase reaction severity and replacement decisions belong in the treatment protocol."
+        },
+        {
+          "topic": "Anaphylaxis",
+          "relation": "specific",
+          "section": "16.1.1.3 › Monitoring and Precautions",
+          "pages": [
+            304
+          ],
+          "quote": "Have medications to treat hypersensitivity reactions readily available for each administration",
+          "note": "Agent-specific monitoring and preparedness; serial asparaginase sections also cover this."
+        },
+        {
+          "topic": "Disseminated intravascular coagulation",
+          "relation": "specific",
+          "section": "15.2.2.5 › Table 48. Management of Other Clinically Relevant Blinatumomab-Associated AEs",
+          "pages": [
+            284
+          ],
+          "quote": "DIC, hemolysis",
+          "note": "The grouped list invokes grade-based blinatumomab pause, restart or discontinuation rules. This is drug management, not a stand-alone DIC pathway."
+        },
+        {
+          "topic": "Extravasation",
+          "relation": "specific",
+          "section": "16.21.2 › Monitoring and Precautions",
+          "pages": [
+            322
+          ],
+          "quote": "Administration via central line is suggested to prevent extravasation",
+          "note": "Vincristine administration and fallback instructions belong with the drug."
+        },
+        {
+          "topic": "Extravasation",
+          "relation": "general-repeated",
+          "section": "19.1.9 › Chemotherapy Administration by Peripheral IV",
+          "pages": [
+            332
+          ],
+          "quote": "Vesicants given by peripheral IV should not be given via infusion pump",
+          "note": "General vesicant prevention text; link out while keeping constraints on route and treatment access."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "specific",
+          "section": "19.1.3 › Fever Management",
+          "pages": [
+            330
+          ],
+          "quote": "This includes patients on maintenance",
+          "note": "Keep the ALL phase, urgency and access/hospitalization context; p. 331 adds phase- and subgroup-specific admission advice."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "general-repeated",
+          "section": "19.3.2 › Fever and Neutropenia",
+          "pages": [
+            342
+          ],
+          "quote": "Institutions should be encouraged to expedite neutrophil count results where feasible",
+          "note": "General recognition, cultures and initial therapy with CPR referral."
+        },
+        {
+          "topic": "Hyperleukocytosis",
+          "relation": "specific",
+          "section": "6.4.2 › Diagnostic Lumbar Puncture",
+          "pages": [
+            81
+          ],
+          "quote": "Hyperleukocytosis is not an indication to delay the diagnostic LP",
+          "note": "Disease procedure timing, not a leukostasis treatment pathway."
+        },
+        {
+          "topic": "Hyperleukocytosis",
+          "relation": "specific",
+          "section": "19.3.11.1 › Platelet Transfusions",
+          "pages": [
+            345
+          ],
+          "quote": "coagulation abnormalities, and hyperleukocytosis, platelet transfusion thresholds should be higher",
+          "note": "Disease-specific cautions within platelet transfusion guidance."
+        },
+        {
+          "topic": "Increased intracranial pressure",
+          "relation": "mention",
+          "section": "6.1 › Clinical Presentation",
+          "pages": [
+            75
+          ],
+          "quote": "Rarely, increased intracranial pressure may lead to lethargy",
+          "note": "Presenting feature; no emergency intracranial-pressure instructions at this locus."
+        },
+        {
+          "topic": "Mediastinal mass",
+          "relation": "specific",
+          "section": "6.5 › Radiographic Evaluation",
+          "pages": [
+            85
+          ],
+          "quote": "Avoid having patients with a large mediastinal mass lie flat for a CT scan",
+          "note": "Keep the pretreatment airway/imaging caveat coupled to ALL evaluation; p. 81 also lists airway compression as a reason to delay LP."
+        },
+        {
+          "topic": "Pancreatitis",
+          "relation": "specific",
+          "section": "15.1.3.7 › Pancreatitis",
+          "pages": [
+            278
+          ],
+          "quote": "Grade 2 (asymptomatic enzyme elevation or radiographic findings only)",
+          "note": "Asparaginase hold and rechallenge depend on severity; not a general pancreatitis protocol."
+        },
+        {
+          "topic": "Pancreatitis",
+          "relation": "specific",
+          "section": "15.6.3 › Pancreatitis",
+          "pages": [
+            287
+          ],
+          "quote": "Discontinue steroids, except for stress doses",
+          "note": "Specific dexamethasone decision (see parallel prednisone advice, p. 301)."
+        },
+        {
+          "topic": "Pancreatitis",
+          "relation": "specific",
+          "section": "15.13.3 › Pancreatitis",
+          "pages": [
+            301
+          ],
+          "quote": "Do not modify dose for asymptomatic elevations of amylase and/or lipase",
+          "note": "Prednisone/prednisolone decision."
+        },
+        {
+          "topic": "Seizures",
+          "relation": "specific",
+          "section": "15.2.2.4 › Table 45. Management of Blinatumomab-Associated Seizure",
+          "pages": [
+            282
+          ],
+          "quote": "Management of Blinatumomab-Associated Seizure",
+          "note": "Blinatumomab interruption and restart rules, not general emergency seizure management."
+        },
+        {
+          "topic": "Seizures",
+          "relation": "specific",
+          "section": "16.2.2.2 › Seizure Prophylaxis",
+          "pages": [
+            308
+          ],
+          "quote": "Seizure Prophylaxis",
+          "note": "Agent-specific blinatumomab prophylaxis guidance."
+        },
+        {
+          "topic": "Sepsis",
+          "relation": "specific",
+          "section": "19.2 › Table 58. Important Acute Complications of ALL Therapy",
+          "pages": [
+            341
+          ],
+          "quote": "Sepsis Ill appearance Tachycardia Hypotension",
+          "note": "ALL phase and recognition table; not an independent acute sepsis management section."
+        },
+        {
+          "topic": "Stroke",
+          "relation": "mention",
+          "section": "19.2 › Table 58. Important Acute Complications of ALL Therapy",
+          "pages": [
+            341
+          ],
+          "quote": "other cerebral vascular event [stroke]",
+          "note": "Named within thrombosis recognition; no acute stroke pathway."
+        },
+        {
+          "topic": "Tumor lysis syndrome",
+          "relation": "specific",
+          "section": "19.2 › Table 58. Important Acute Complications of ALL Therapy",
+          "pages": [
+            341
+          ],
+          "quote": "(e.g., high WBC)",
+          "note": "Phase- and burden-related risk note for ALL induction; p. 342 gives the general CPR summary."
+        },
+        {
+          "topic": "Tumor lysis syndrome",
+          "relation": "general-repeated",
+          "section": "19.3.3 › Tumor Lysis Syndrome",
+          "pages": [
+            342
+          ],
+          "quote": "sudden release of tumor cell contents into the bloodstream",
+          "note": "General risk, prevention and monitoring, with CPR referral on p. 343."
+        },
+        {
+          "topic": "Typhlitis",
+          "relation": "specific",
+          "section": "15.15.5 › Constipation or Ileus (≥grade 3) or Typhlitis",
+          "pages": [
+            303
+          ],
+          "quote": "Hold dose(s); institute aggressive regimen to treat constipation",
+          "note": "Regimen hold section includes typhlitis; quote is the start of the shared bowel toxicity instructions, not a stand-alone typhlitis treatment recommendation."
+        },
+        {
+          "topic": "Typhlitis",
+          "relation": "specific",
+          "section": "19.2 › Table 58. Important Acute Complications of ALL Therapy",
+          "pages": [
+            337
+          ],
+          "quote": "Enterocolitis/ typhlitis",
+          "note": "Phase-linked signs and recognition; no full management pathway here."
+        },
+        {
+          "topic": "Veno-Occlusive Disease",
+          "relation": "specific",
+          "section": "15.14.1 › Thioguanine: Hepatic Impairment",
+          "pages": [
+            302
+          ],
+          "quote": "blood flow to assess for possible sinusoidal obstruction syndrome (SOS; formerly VOD)",
+          "note": "ALL thioguanine section gives Doppler assessment and when to hold or avoid this drug; keep the treatment decision in the AMG."
+        },
+        {
+          "topic": "Veno-Occlusive Disease",
+          "relation": "general-repeated",
+          "section": "19.3.5 › Hepatic Veno-occlusive Disease / Sinusoidal Obstructive Syndrome",
+          "pages": [
+            343
+          ],
+          "quote": "pediatric diagnostic criteria and severity grading should be used",
+          "note": "General diagnosis, grading and management with CPR referral."
+        },
+        {
+          "topic": "Bacterial prophylaxis",
+          "relation": "specific",
+          "section": "19.3.8 › Bacterial Prophylaxis",
+          "pages": [
+            344
+          ],
+          "quote": "Strongly consider in patients with Down syndrome and infants receiving full intensity therapy",
+          "note": "Disease-specific group/phase and local policy context."
+        },
+        {
+          "topic": "Catheter-related infection",
+          "relation": "mention",
+          "section": "11 › Blinatumomab evidence",
+          "pages": [
+            102
+          ],
+          "quote": "incidence of ≥grade 3 sepsis and catheter-related infections",
+          "note": "Trial safety finding, not a guideline for catheter infection."
+        },
+        {
+          "topic": "Catheter-related infection",
+          "relation": "specific",
+          "section": "19.1.8 › Central Lines",
+          "pages": [
+            332
+          ],
+          "quote": "For sites lacking supportive care to manage serious infections",
+          "note": "Retain ALL central-line candidacy and access criteria; link to catheter infection CPR for prevention and treatment."
+        },
+        {
+          "topic": "Culture-positive bloodstream infections",
+          "relation": "mention",
+          "section": "19.1.3 › Fever Management",
+          "pages": [
+            330
+          ],
+          "quote": "reliability of family to return if positive blood culture",
+          "note": "Fever discharge logistics only; separate positive-bloodstream-infection treatment not established here."
+        },
+        {
+          "topic": "Fungal prophylaxis",
+          "relation": "specific",
+          "section": "19.3.7 › Fungal Prophylaxis",
+          "pages": [
+            344
+          ],
+          "quote": "receiving high risk BFM therapy to receive antifungal prophylaxis",
+          "note": "Retain regimen indication, including azole/vincristine interaction."
+        },
+        {
+          "topic": "HIV infection",
+          "relation": "specific",
+          "section": "19.3.14 › Human Immunodeficiency Virus (HIV)",
+          "pages": [
+            348
+          ],
+          "quote": "with HIV infection and ALL will be treated according to the same ALL chemotherapy",
+          "note": "ALL treatment and ART coordination, including interactions."
+        },
+        {
+          "topic": "Herpes simplex virus infection",
+          "relation": "specific",
+          "section": "19.3.9 › Viral Prophylaxis",
+          "pages": [
+            344
+          ],
+          "quote": "recurrent HSV infection",
+          "note": "Condition triggering consideration of prophylaxis in ALL; not a general HSV treatment guideline."
+        },
+        {
+          "topic": "Immunizations",
+          "relation": "specific",
+          "section": "19.1.15 › Vaccination",
+          "pages": [
+            334
+          ],
+          "quote": "wait until start of maintenance to administer these",
+          "note": "ALL phase timing, transplant boundary and advice for household contacts."
+        },
+        {
+          "topic": "Parasitic infections",
+          "relation": "specific",
+          "section": "18 › Clinical Recommendations Prior to Starting Therapy",
+          "pages": [
+            328
+          ],
+          "quote": "concurrently with definitive anti-parasitic treatment",
+          "note": "Disease-specific timing and dose considerations when life-threatening parasitic infection coincides with ALL."
+        },
+        {
+          "topic": "Pneumocystis Pneumonia (PJP or PCP)",
+          "relation": "specific",
+          "section": "15.10.3 › Oral Mercaptopurine and Methotrexate During Maintenance",
+          "pages": [
+            292
+          ],
+          "quote": "substituting a different medication for Pneumocystis jirovecii pneumonia (PJP) prophylaxis",
+          "note": "Different ALL treatment phase: consider a switch if antimetabolite adjustment repeatedly causes count drops. Do not conflate this with the HDMTX rule."
+        },
+        {
+          "topic": "Pneumocystis Pneumonia (PJP or PCP)",
+          "relation": "specific",
+          "section": "16.16.3 › Monitoring and Precautions",
+          "pages": [
+            320
+          ],
+          "quote": "we do not recommend holding TMP/SMX during HDMTX therapy",
+          "note": "Important protocol-specific exception; do not flatten to the older general blurbs."
+        },
+        {
+          "topic": "Pneumocystis Pneumonia (PJP or PCP)",
+          "relation": "specific",
+          "section": "19.1.2 › Infection Prophylaxis",
+          "pages": [
+            329
+          ],
+          "quote": "recommended from the start of induction",
+          "note": "ALL phase and duration context."
+        },
+        {
+          "topic": "Pneumocystis Pneumonia (PJP or PCP)",
+          "relation": "general-repeated",
+          "section": "19.3.6 › Pneumocystis Jirovecii Pneumonia (PJP) Prophylaxis",
+          "pages": [
+            343
+          ],
+          "quote": "Start prophylaxis against Pneumocystis jirovecii pneumonia (PJP)",
+          "note": "General prevention and drug alternatives, with CPR link on p. 344."
+        },
+        {
+          "topic": "Respiratory viral infection",
+          "relation": "mention",
+          "section": "19.1.1 › Infection Risk",
+          "pages": [
+            329
+          ],
+          "quote": "Some viral infections may be life threatening to patients with ALL",
+          "note": "Names influenza, RSV and SARS-CoV-2 and encourages exposure prevention; no full respiratory-virus pathway."
+        },
+        {
+          "topic": "Tuberculosis",
+          "relation": "specific",
+          "section": "19.3.13 › Tuberculosis",
+          "pages": [
+            348
+          ],
+          "quote": "anti-TB drugs can be given concurrently with chemotherapy",
+          "note": "Keep ALL chemotherapy and interaction context."
+        },
+        {
+          "topic": "Varicella virus infection",
+          "relation": "specific",
+          "section": "19.3.9 › Viral Prophylaxis",
+          "pages": [
+            344
+          ],
+          "quote": "those who develop de novo VZV or re-activation during treatment",
+          "note": "ALL prophylaxis indication; household vaccination guidance is separate on p. 334."
+        },
+        {
+          "topic": "Hypertension",
+          "relation": "specific",
+          "section": "15.6.1 › Hypertension",
+          "pages": [
+            287
+          ],
+          "quote": "Do not reduce dexamethasone dose for hypertension",
+          "note": "Dexamethasone-specific treatment continuation; p. 301 has parallel prednisone advice."
+        },
+        {
+          "topic": "Methotrexate-related nephrotoxicity",
+          "relation": "specific",
+          "section": "15.11.3.5 › Renal Impairment",
+          "pages": [
+            299
+          ],
+          "quote": "Renal Impairment",
+          "note": "ALL methotrexate dose decisions, distinct from general kidney-injury guidance."
+        },
+        {
+          "topic": "Methotrexate-related nephrotoxicity",
+          "relation": "specific",
+          "section": "16.16.3 › Monitoring and Precautions",
+          "pages": [
+            319
+          ],
+          "quote": "Check if patient is receiving nephrotoxic medications",
+          "note": "Delayed clearance, hydration and rescue decisions linked to the ALL HDMTX regimen."
+        },
+        {
+          "topic": "Methotrexate-related nephrotoxicity",
+          "relation": "specific",
+          "section": "16.16.3 › Monitoring and Precautions",
+          "pages": [
+            320
+          ],
+          "quote": "Screen patients for interacting and concurrent nephrotoxic medications",
+          "note": "High-dose protocol precautions and interactions."
+        },
+        {
+          "topic": "Nutrition",
+          "relation": "specific",
+          "section": "13.1.3 › Treatment Recommendations for Patients with Malnutrition",
+          "pages": [
+            248
+          ],
+          "quote": "for manifestations of refeeding syndrome as well as TLS",
+          "note": "Severe malnutrition management and choice of induction/support in ALL."
+        },
+        {
+          "topic": "Nutrition",
+          "relation": "specific",
+          "section": "19.3.12 › Malnourishment",
+          "pages": [
+            348
+          ],
+          "quote": "treatment adjustments recommended for children with severe malnutrition",
+          "note": "Keep the disease dosing/lower-intensity choices detailed in §13.1 alongside the supportive link."
+        },
+        {
+          "topic": "Pain",
+          "relation": "specific",
+          "section": "15.15.1 › Severe Neuropathic Pain",
+          "pages": [
+            302
+          ],
+          "quote": "Severe Neuropathic Pain",
+          "note": "Vincristine-specific symptom effect on treatment and supportive options."
+        },
+        {
+          "topic": "Peripheral neuropathy",
+          "relation": "specific",
+          "section": "15.15 › Vincristine › Table 56",
+          "pages": [
+            302
+          ],
+          "quote": "Modified Balis Grading Scale for Neuropathy",
+          "note": "Retain vincristine toxicity grading and restarting/dose decisions, alongside general supportive care."
+        },
+        {
+          "topic": "Radiation therapy complications",
+          "relation": "specific",
+          "section": "17.1.11.1 › Short-Term (Acute) Toxicity",
+          "pages": [
+            326
+          ],
+          "quote": "Short-Term (Acute) Toxicity",
+          "note": "Cranial radiation complications; same section separates acute from late effects."
+        },
+        {
+          "topic": "Chemotherapy-induced nausea and vomiting(CINV)",
+          "relation": "general-repeated",
+          "section": "19.3.1 › Chemotherapy-Induced Nausea and Vomiting",
+          "pages": [
+            342
+          ],
+          "quote": "The emetogenicity classification determines the initial prophylaxis for CINV",
+          "note": "General prevention categories and reference to the CPR."
+        },
+        {
+          "topic": "Constipation",
+          "relation": "specific",
+          "section": "19.2 › Table 58. Important Acute Complications of ALL Therapy",
+          "pages": [
+            337
+          ],
+          "quote": "Close monitoring of bowel movement frequency prior to vincristine administration",
+          "note": "Drug and phase-specific monitoring, and caveat on concomitant azoles."
+        },
+        {
+          "topic": "Diarrhea",
+          "relation": "mention",
+          "section": "19.2 › Table 58. Important Acute Complications of ALL Therapy",
+          "pages": [
+            337
+          ],
+          "quote": "Abdominal tenderness Fever Diarrhea",
+          "note": "Flagged as a feature of typhlitis, not a diarrhea treatment section."
+        },
+        {
+          "topic": "Drug-induced liver injury",
+          "relation": "specific",
+          "section": "15.11.3.1 › Table 55. Dose Adjustment for IDMTX/HDMTX-Induced Hepatotoxicity",
+          "pages": [
+            297
+          ],
+          "quote": "Dose Adjustment for IDMTX/HDMTX-Induced Hepatotoxicity",
+          "note": "Protocol thresholds and hold/resume decisions; not general DILI diagnosis."
+        },
+        {
+          "topic": "Mucositis",
+          "relation": "specific",
+          "section": "15.11.3.3 › Mucositis",
+          "pages": [
+            297
+          ],
+          "quote": "Mucositis",
+          "note": "Intermediate/high-dose MTX decisions linked to regimen toxicity."
+        },
+        {
+          "topic": "Mucositis",
+          "relation": "general-repeated",
+          "section": "19.3.4 › Mucositis",
+          "pages": [
+            343
+          ],
+          "quote": "Cryotherapy may be beneficial for older children and adolescents receiving short infusions",
+          "note": "General prevention and management with CPR referral."
+        },
+        {
+          "topic": "Anemia",
+          "relation": "mention",
+          "section": "19.2 › Table 58. Important Acute Complications of ALL Therapy",
+          "pages": [
+            339
+          ],
+          "quote": "Lymphopenia, Anemia, Thrombocytopenia",
+          "note": "Anemia is listed as one cytopenia; this is not a general or protocol-specific anemia threshold."
+        },
+        {
+          "topic": "Blood product transfusions",
+          "relation": "specific",
+          "section": "19.1.10 › Blood Products",
+          "pages": [
+            333
+          ],
+          "quote": "the regimens are designed to minimize myelosuppression",
+          "note": "Stratum suitability depends on blood product access and lumbar-puncture support."
+        },
+        {
+          "topic": "Blood product transfusions",
+          "relation": "specific",
+          "section": "19.3.11.1 › Platelet Transfusions",
+          "pages": [
+            347
+          ],
+          "quote": "the significant risk of inadequately treating the CNS",
+          "note": "ALL-specific lumbar-puncture decision by disease status and available resources."
+        },
+        {
+          "topic": "Thrombocytopenia",
+          "relation": "specific",
+          "section": "15.1.3.2 › Coagulopathy or Thrombocytopenia",
+          "pages": [
+            277
+          ],
+          "quote": "Do not withhold dose for abnormal laboratory findings",
+          "note": "Asparaginase hold criteria depend on clinical findings; not a platelet replacement threshold."
+        },
+        {
+          "topic": "Thrombocytopenia",
+          "relation": "specific",
+          "section": "19.3.11.1 › Platelet Transfusions",
+          "pages": [
+            345
+          ],
+          "quote": "platelet transfusion thresholds should be higher",
+          "note": "ALL bleeding/procedure context; do not reuse these thresholds as a general algorithm."
+        },
+        {
+          "topic": "Thromboembolic events",
+          "relation": "specific",
+          "section": "15.1.3.8 › Thrombosis (CNS and Non-CNS Events)",
+          "pages": [
+            278
+          ],
+          "quote": "Hold asparaginase until symptoms resolve",
+          "note": "ALL-specific treatment interruption and resumption."
+        },
+        {
+          "topic": "Thromboembolic events",
+          "relation": "specific",
+          "section": "15.2.2.1 › Grade 4 Central Nervous System/Psychiatric, Grade 4 Thromboembolic or Grade 4 CRS",
+          "pages": [
+            279
+          ],
+          "quote": "Permanently discontinue blinatumomab",
+          "note": "Keep blinatumomab re-challenge rule with the drug and include scope from subsection heading."
+        },
+        {
+          "topic": "Oral care",
+          "relation": "specific",
+          "section": "19.3.16 › Dental Consultation",
+          "pages": [
+            348
+          ],
+          "quote": "consideration should be made of removal prior to starting leukemia therapy",
+          "note": "General prevention plus an ALL-specific orthodontic consideration."
+        },
+        {
+          "topic": "Drug-induced nephrotoxicity",
+          "relation": "specific",
+          "section": "15.8.3 › Renal Impairment",
+          "pages": [
+            288
+          ],
+          "quote": "Dose Adjustment for Etoposide-Induced Renal Dysfunction",
+          "note": "Drug-dose rules, not a general nephrotoxicity assessment; MTX is mapped separately."
+        },
+        {
+          "topic": "Hemorrhagic cystitis",
+          "relation": "specific",
+          "section": "16.4 › Cyclophosphamide › Supportive Care",
+          "pages": [
+            310
+          ],
+          "quote": "when hemorrhagic cystitis has occurred with lower doses",
+          "note": "Agent- and regimen-specific mesna decision; keep with the plan."
+        },
+        {
+          "topic": "Hemorrhagic cystitis",
+          "relation": "specific",
+          "section": "16.15.1 › Mesna Administration",
+          "pages": [
+            316
+          ],
+          "quote": "mesna is required to prevent hemorrhagic cystitis",
+          "note": "Keep ifosfamide-specific mesna administration with treatment."
+        },
+        {
+          "topic": "Drug-induced encephalopathy",
+          "relation": "specific",
+          "section": "16.12.3 › Ifosfamide Monitoring and Precautions",
+          "pages": [
+            315
+          ],
+          "quote": "including encephalopathy, which may present as confusion",
+          "note": "Agent-linked neurotoxicity warning and support; check bedside action against clinician-approved drug text."
+        },
+        {
+          "topic": "Posterior reversible encephalopathy syndrome (PRES)",
+          "relation": "specific",
+          "section": "19.2 › Table 58. Important Acute Complications of ALL Therapy",
+          "pages": [
+            340
+          ],
+          "quote": "Usually associated with drug-related hypertension",
+          "note": "ALL phase, drugs and warning signs, not a full PRES pathway."
+        },
+        {
+          "topic": "Drug-induced hyperglycemia",
+          "relation": "specific",
+          "section": "15.6.2 › Hyperglycemia",
+          "pages": [
+            287
+          ],
+          "quote": "Do not reduce dexamethasone dose for hyperglycemia",
+          "note": "Dexamethasone treatment continuation."
+        },
+        {
+          "topic": "Fertility preservation",
+          "relation": "specific",
+          "section": "19.3.15 › Fertility Considerations",
+          "pages": [
+            348
+          ],
+          "quote": "The future fertility of all patients will potentially be affected by this therapy",
+          "note": "Disease-treatment risk with pre-treatment options and resource context; coordinate with survivorship."
+        },
+        {
+          "topic": "Indications for stress-dose hormones",
+          "relation": "specific",
+          "section": "19.2 › Table 58. Important Acute Complications of ALL Therapy",
+          "pages": [
+            336
+          ],
+          "quote": "stress steroids may be indicated",
+          "note": "Clinical recognition linked to recent steroid exposure; not a full endocrine management section."
+        },
+        {
+          "topic": "Syndrome of Inappropriate Anti-diuretic hormone (SIADH)",
+          "relation": "specific",
+          "section": "19.2 › Table 58. Important Acute Complications of ALL Therapy",
+          "pages": [
+            341
+          ],
+          "quote": "SIADH Hyponatremia Decreased urine output",
+          "note": "Phase-linked clinical recognition; not a full SIADH management section."
+        },
+        {
+          "topic": "Cardiomyopathy",
+          "relation": "specific",
+          "section": "16.7 › Daunorubicin › Supportive Care",
+          "pages": [
+            312
+          ],
+          "quote": "dexrazoxane should be given first",
+          "note": "Agent administration for prevention, separate from general surveillance in survivorship."
+        },
+        {
+          "topic": "Pericardial effusion",
+          "relation": "mention",
+          "section": "16.5 › Cytarabine › Monitoring and Precautions",
+          "pages": [
+            311
+          ],
+          "quote": "pericardial and pleural effusions",
+          "note": "Drug safety feature to recognize, not effusion management."
+        },
+        {
+          "topic": "Pleural effusion",
+          "relation": "mention",
+          "section": "6 › Table 6. Physical Examination for Suspected Leukemia",
+          "pages": [
+            77
+          ],
+          "quote": "stridor, pleural effusion",
+          "note": "Presentation checklist item, not pleural effusion management."
+        },
+        {
+          "topic": "Osteonecrosis",
+          "relation": "specific",
+          "section": "15.6.4 › Osteonecrosis",
+          "pages": [
+            287
+          ],
+          "quote": "Do not modify corticosteroid therapy",
+          "note": "Keep the drug decision and protocol context for musculoskeletal complications."
+        }
+      ]
+    },
+    {
+      "code": "HOD",
+      "name": "Hodgkin Lymphoma",
+      "slug": "hodgkin-lymphoma",
+      "amg": {
+        "title": "Hodgkin lymphoma (HL) Adapted Management Guideline (AMG)",
+        "version": "1.4",
+        "date": "2024-06",
+        "url": "https://aria.stjude.org/assets/ds_hodgkin-lymphoma-B1t_XfnC.pdf",
+        "file": "ds_hodgkin-lymphoma-B1t_XfnC.pdf",
+        "pageCount": 123,
+        "sha256": "82e7bcefeebf32b6eb95afc38c04bdf6f7238f4a136c0628a2b89cca5518272b"
+      },
+      "topics": [
+        {
+          "topic": "Anaphylaxis",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Bleomycin Dose Modifications for Hypersensitivity",
+          "pages": [
+            35
+          ],
+          "quote": "for severe hypersensitivity reactions",
+          "note": "Drug-specific response/rechallenge guidance, not a general emergency pathway."
+        },
+        {
+          "topic": "Extravasation",
+          "relation": "mention",
+          "section": "Chemotherapy Drug Modifications for Toxicities › Table 12",
+          "pages": [
+            34
+          ],
+          "quote": "extravasation",
+          "note": "Drug-toxicity table flags risk; the table is not a management section."
+        },
+        {
+          "topic": "Extravasation",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › DOXOrubicin",
+          "pages": [
+            38
+          ],
+          "quote": "extravasation can lead to severe tissue necrosis",
+          "note": "Doxorubicin route/access precautions; not an extravasation antidote pathway."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "specific",
+          "section": "Chemotherapy Drug Modifications for Toxicities › Hematologic Toxicity and Severe Infections",
+          "pages": [
+            34
+          ],
+          "quote": "Chemotherapy should be held during severe infection",
+          "note": "Treatment hold/recovery consequences stay with the AMG."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Minimal Supportive Care for Children Undergoing Chemotherapy with the OEPA/COP-Dac Regimen",
+          "pages": [
+            69
+          ],
+          "quote": "Prompt access to a facility bed in the event of fever",
+          "note": "OEPA/COP-Dac resource requirements; treatment-stratum decision also depends on these capabilities."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Fever, Febrile Neutropenia, and Infection",
+          "pages": [
+            71
+          ],
+          "quote": "Institutions should be encouraged to expedite neutrophil count results where feasible",
+          "note": "General recognition, cultures and initial therapy; the section links to the CPR."
+        },
+        {
+          "topic": "Mediastinal mass",
+          "relation": "specific",
+          "section": "Diagnostic Evaluation › Complications",
+          "pages": [
+            20
+          ],
+          "quote": "a significant mediastinal mass is compressing the airway",
+          "note": "Hodgkin diagnostic workup and airway precautions; keep with urgent disease presentation."
+        },
+        {
+          "topic": "Spinal cord compression",
+          "relation": "specific",
+          "section": "Principles of Radiation Therapy › Urgent Radiotherapy",
+          "pages": [
+            61
+          ],
+          "quote": "airway compromise, spinal cord compression",
+          "note": "Exception to the usual RT/treatment approach in life-threatening presentation."
+        },
+        {
+          "topic": "Stroke",
+          "relation": "mention",
+          "section": "Principles of Radiation Therapy › Cardiac Exposure, Cardiovascular Mortality, and Stroke Risk",
+          "pages": [
+            57
+          ],
+          "quote": "Cardiovascular Mortality, and Stroke Risk",
+          "note": "Radiation late-risk discussion, not acute stroke management; route late effects to survivorship."
+        },
+        {
+          "topic": "Veno-Occlusive Disease",
+          "relation": "general-repeated",
+          "section": "Chemotherapy Drug Modifications for Toxicities › Hepatic Sinusoidal Obstruction Syndrome",
+          "pages": [
+            35
+          ],
+          "quote": "Full recommendations for the management of VOD/SOS can be found in the ARIA Guide",
+          "note": "General VOD text with CPR referral; separate from expanded supportive-care material."
+        },
+        {
+          "topic": "Veno-Occlusive Disease",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Hepatic Sinusoidal Obstruction Syndrome",
+          "pages": [
+            72
+          ],
+          "quote": "Older models are not recommended to use in children",
+          "note": "Expanded background and diagnostic comparison, not Hodgkin-specific."
+        },
+        {
+          "topic": "Veno-Occlusive Disease",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Diagnostic Clinical Criteria Using the EBMT Model",
+          "pages": [
+            73
+          ],
+          "quote": "The diagnosis of hepatic SOS in children is based on",
+          "note": "General diagnostic and grading detail belongs in the VOD CPR."
+        },
+        {
+          "topic": "HIV infection",
+          "relation": "specific",
+          "section": "Comorbidities › Patients with HL and Known HIV Infection",
+          "pages": [
+            75
+          ],
+          "quote": "Patients with HIV infection and HL",
+          "note": "Retain this section as a disease-specific link for treatment coordination and monitoring."
+        },
+        {
+          "topic": "Herpes simplex virus infection",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Mucositis and Herpes Simplex Virus (HSV)",
+          "pages": [
+            72
+          ],
+          "quote": "Seropositive tests for HSV should be conducted where available",
+          "note": "An actual cross-condition subsection, not simply a passing mention; clinical editors should reconcile with current HSV and mucositis guidance."
+        },
+        {
+          "topic": "Immunizations",
+          "relation": "specific",
+          "section": "End-of-Therapy Follow-Up",
+          "pages": [
+            76
+          ],
+          "quote": "immunizations after 6 months of completion of chemotherapy",
+          "note": "Follow-up timing and ASCT distinction; send to immunizations and survivorship editors rather than carrying into acute care navigation."
+        },
+        {
+          "topic": "Parasitic infections",
+          "relation": "mention",
+          "section": "Diagnostic Evaluation › Additional Laboratory Testing",
+          "pages": [
+            23
+          ],
+          "quote": "Stool examination for parasites",
+          "note": "Screening table only, not management of specific parasitic infection."
+        },
+        {
+          "topic": "Pneumocystis Pneumonia (PJP or PCP)",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Pneumocystis Pneumonia/Pneumocystis Jirovecii Prophylaxis",
+          "pages": [
+            71
+          ],
+          "quote": "PCP prophylaxis should be continued for the entire duration of therapy",
+          "note": "General prevention summary and CPR referral; reconcile the MTX caveat against the current PJP CPR before replacing."
+        },
+        {
+          "topic": "Tuberculosis",
+          "relation": "specific",
+          "section": "Comorbidities › Tuberculosis",
+          "pages": [
+            75
+          ],
+          "quote": "the anti-TB drugs can be started simultaneously with chemotherapy",
+          "note": "Hodgkin treatment can be coordinated with TB therapy; keep the concurrent-treatment and interaction context."
+        },
+        {
+          "topic": "Hypertension",
+          "relation": "mention",
+          "section": "Chemotherapy Drug Modifications for Toxicities › Table 12",
+          "pages": [
+            34
+          ],
+          "quote": "Hypertension, hyperglycemia",
+          "note": "Named as a prednisone toxicity in the overview table."
+        },
+        {
+          "topic": "Nutrition",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Minimal Supportive Care for Children Undergoing Chemotherapy with the OEPA/COP-Dac Regimen",
+          "pages": [
+            69
+          ],
+          "quote": "Nutritional support when required",
+          "note": "An access requirement in the OEPA/COP-Dac stratum decision; not a nutrition algorithm."
+        },
+        {
+          "topic": "Nutrition",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Nutrition",
+          "pages": [
+            72
+          ],
+          "quote": "Local general pediatric malnutrition guidelines should be followed",
+          "note": "General nutritional supplementation criteria. Distinguish from regimen capability requirements."
+        },
+        {
+          "topic": "Nutrition",
+          "relation": "specific",
+          "section": "Comorbidities › Malnourished Children",
+          "pages": [
+            74
+          ],
+          "quote": "no reduction in chemotherapy doses for patients with severe malnourishment",
+          "note": "Retain regimen-specific dosing and monitoring."
+        },
+        {
+          "topic": "Peripheral neuropathy",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › VinCRIStine Dose Modifications for Neuropathy and Paralytic Ileus",
+          "pages": [
+            42
+          ],
+          "quote": "VinCRIStine Dose Modifications for Neuropathy and Paralytic Ileus",
+          "note": "Keep the drug hold/restart directions with the regimen."
+        },
+        {
+          "topic": "Radiation therapy complications",
+          "relation": "specific",
+          "section": "Principles of Radiation Therapy › Radiation-Related Toxicity",
+          "pages": [
+            61
+          ],
+          "quote": "Radiation-Related Toxicity",
+          "note": "Disease treatment radiation exposures and toxicity; link to the radiation plan and keep field-specific prevention there."
+        },
+        {
+          "topic": "Radiation therapy complications",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › During Radiation Therapy",
+          "pages": [
+            74
+          ],
+          "quote": "weekly full blood count is recommended while on radiotherapy",
+          "note": "Regimen-specific radiotherapy monitoring recommendation."
+        },
+        {
+          "topic": "Chemotherapy-induced nausea and vomiting(CINV)",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Chemotherapy-Induced Nausea and Vomiting",
+          "pages": [
+            70
+          ],
+          "quote": "The risk of acute CINV should be assessed based on the emetogenicity classification",
+          "note": "General classification and prophylaxis summary; directs readers to the CINV CPR."
+        },
+        {
+          "topic": "Constipation",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › VinCRIStine Dose Modifications for Neuropathy and Paralytic Ileus",
+          "pages": [
+            42
+          ],
+          "quote": "Paralytic Ileus",
+          "note": "Severe bowel toxicity changes vincristine treatment; not a general constipation management section."
+        },
+        {
+          "topic": "Drug-induced liver injury",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › DOXOrubicin Dose Modifications for Hyperbilirubinemia",
+          "pages": [
+            38
+          ],
+          "quote": "DOXOrubicin Dose Modifications for Hyperbilirubinemia",
+          "note": "Protocol treatment thresholds for hepatic dysfunction; not DILI diagnosis."
+        },
+        {
+          "topic": "Mucositis",
+          "relation": "specific",
+          "section": "Chemotherapy Drug Modifications for Toxicities › Severe Mucositis: Treatment Modifications",
+          "pages": [
+            34
+          ],
+          "quote": "Severe Mucositis: Treatment Modifications",
+          "note": "This is a protocol dose/timing section (head and neck treatment), not the generic mucositis summary."
+        },
+        {
+          "topic": "Mucositis",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Mucositis",
+          "pages": [
+            71
+          ],
+          "quote": "Cryotherapy may be beneficial for older patients receiving short infusions",
+          "note": "General prevention and management with CPR referral."
+        },
+        {
+          "topic": "Blood product transfusions",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Minimal Supportive Care for Children Undergoing Chemotherapy with the OEPA/COP-Dac Regimen",
+          "pages": [
+            69
+          ],
+          "quote": "Access to blood component therapy",
+          "note": "Regimen-specific minimum capability."
+        },
+        {
+          "topic": "Blood product transfusions",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Blood Products",
+          "pages": [
+            74
+          ],
+          "quote": "Irradiated blood products are recommended, but not required",
+          "note": "General blood-product guidance; clinical reconciliation before consolidation."
+        },
+        {
+          "topic": "Oral care",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Dental Consultation",
+          "pages": [
+            72
+          ],
+          "quote": "Dental consultation is recommended prior to initiating therapy for patients with tumors involving head or neck structures",
+          "note": "Head/neck and radiation guidance is phrased generically; focus any disease card on the relevant radiation plans."
+        },
+        {
+          "topic": "Drug-induced nephrotoxicity",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Bleomycin Dose Modifications for Renal Dysfunction",
+          "pages": [
+            36
+          ],
+          "quote": "Formula for Bleomycin-Induced Renal Dysfunction",
+          "note": "Drug dosing according to renal function; parallel cyclophosphamide and etoposide tables appear on pp. 38–39."
+        },
+        {
+          "topic": "Hemorrhagic cystitis",
+          "relation": "specific",
+          "section": "Chemotherapy Drug Modifications for Toxicities › Prevention of Hemorrhagic Cystitis",
+          "pages": [
+            35
+          ],
+          "quote": "Mesna, if available, is strongly recommended",
+          "note": "Retain prevention linked to the prescribed cyclophosphamide/ifosfamide schedules."
+        },
+        {
+          "topic": "Drug-induced hyperglycemia",
+          "relation": "mention",
+          "section": "Chemotherapy Drug Modifications for Toxicities › Table 12",
+          "pages": [
+            34
+          ],
+          "quote": "Hypertension, hyperglycemia",
+          "note": "Prednisone adverse-effect listing only."
+        },
+        {
+          "topic": "Fertility preservation",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Fertility Considerations",
+          "pages": [
+            74
+          ],
+          "quote": "Fertility Considerations",
+          "note": "Pre-treatment options and treatment-linked counseling; coordinate with survivorship."
+        },
+        {
+          "topic": "Cardiomyopathy",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › DOXOrubicin",
+          "pages": [
+            38
+          ],
+          "quote": "Cardiomyopathy may occur",
+          "note": "Drug-specific symptoms and assessment; avoid treating cardiotoxicity monitoring as generic."
+        },
+        {
+          "topic": "Pericardial effusion",
+          "relation": "mention",
+          "section": "Staging",
+          "pages": [
+            26
+          ],
+          "quote": "Pericardial effusion is not considered to be an E-lesion",
+          "note": "Staging qualification, not effusion management."
+        },
+        {
+          "topic": "Pleural effusion",
+          "relation": "specific",
+          "section": "Diagnostic Evaluation › Complications",
+          "pages": [
+            20
+          ],
+          "quote": "a pleural effusion that can be tapped",
+          "note": "HL-specific procedural consideration in urgent diagnostic workup, not general fluid management."
+        }
+      ]
+    },
+    {
+      "code": "LGG",
+      "name": "Low-Grade Glioma",
+      "slug": "low-grade-glioma",
+      "amg": {
+        "title": "Low-grade Glioma (LGG) of Brain and Spine Adapted Management Guideline (AMG)",
+        "version": "1.4",
+        "date": "2025-07",
+        "url": "https://aria.stjude.org/assets/ds_low-grade-glioma-DlGIUJby.pdf",
+        "file": "ds_low-grade-glioma-DlGIUJby.pdf",
+        "pageCount": 120,
+        "sha256": "ff2af5b4bf1a7877c6e6e8df2f2ad0c36f781a80f580135a0dd472fd5d03737a"
+      },
+      "topics": [
+        {
+          "topic": "Anaphylaxis",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Carboplatin",
+          "pages": [
+            62
+          ],
+          "quote": "if true anaphylaxis (laryngospasm, wheezing) occurs",
+          "note": "Carboplatin infusion reaction and whether to continue; keep drug decision in AMG."
+        },
+        {
+          "topic": "Extravasation",
+          "relation": "specific",
+          "section": "Principles of Chemotherapy › Treatment Administration",
+          "pages": [
+            56
+          ],
+          "quote": "extravasation of vincristine can cause severe burns",
+          "note": "Vincristine access and administration precautions."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "specific",
+          "section": "Chemotherapy Drug Modifications for Toxicities › Hematologic Toxicity and Severe Infections: Dose Modifications",
+          "pages": [
+            61
+          ],
+          "quote": "patients who developed severe infection or prolonged neutropenia in a previous chemotherapy cycle",
+          "note": "Regimen dose-management consequences of severe infection or prolonged neutropenia; keep with chemotherapy."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Fever and Neutropenia",
+          "pages": [
+            76
+          ],
+          "quote": "Institutions should be encouraged to expedite neutrophil count results where feasible",
+          "note": "General cultures and empiric management with CPR referral."
+        },
+        {
+          "topic": "Increased intracranial pressure",
+          "relation": "specific",
+          "section": "Surgery › Hydrocephalus",
+          "pages": [
+            52
+          ],
+          "quote": "an immediate reduction in the intracranial pressure and stabilization of the patient",
+          "note": "CSF diversion/decompression in tumor-related hydrocephalus."
+        },
+        {
+          "topic": "Seizures",
+          "relation": "specific",
+          "section": "Surgery › Seizure Management of Lesional Epilepsy",
+          "pages": [
+            51
+          ],
+          "quote": "localizing seizures to the site of LGG warrant tumor resection",
+          "note": "Lesion-directed epilepsy assessment and surgery, not just emergency seizure care."
+        },
+        {
+          "topic": "Seizures",
+          "relation": "specific",
+          "section": "Surgery › Postoperative Care",
+          "pages": [
+            55
+          ],
+          "quote": "prolonged continuation beyond 1 week in the absence of clinical seizures",
+          "note": "Perioperative planning and risk-specific prophylaxis, separate from emergency seizure care."
+        },
+        {
+          "topic": "Stroke",
+          "relation": "mention",
+          "section": "Principles of Radiation Therapy › Side Effects of Radiation Therapy",
+          "pages": [
+            73
+          ],
+          "quote": "before they progress to stroke",
+          "note": "Stroke named as a possible outcome of radiation vasculopathy; no acute stroke pathway."
+        },
+        {
+          "topic": "HIV infection",
+          "relation": "specific",
+          "section": "Comorbidities › Patients with LGG and Known HIV Infection",
+          "pages": [
+            78
+          ],
+          "quote": "Patients with HIV infection and LGG will be treated according to the same LGG chemotherapy and RT regimen",
+          "note": "Disease regimen, ART coordination, monitoring and drug interactions."
+        },
+        {
+          "topic": "Parasitic infections",
+          "relation": "mention",
+          "section": "Diagnostic Evaluation › Pretreatment Workup",
+          "pages": [
+            37
+          ],
+          "quote": "Stool examination for parasites (based on local epidemiology)",
+          "note": "Screening table only."
+        },
+        {
+          "topic": "Pneumocystis Pneumonia (PJP or PCP)",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Pneumocystis Jirovecii Pneumonia Prophylaxis",
+          "pages": [
+            76
+          ],
+          "quote": "PCP prophylaxis should be continued for the entire duration of therapy",
+          "note": "General prophylaxis and alternatives with CPR referral."
+        },
+        {
+          "topic": "Tuberculosis",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Tuberculosis",
+          "pages": [
+            77
+          ],
+          "quote": "especially chemotherapy for LGG",
+          "note": "Concurrent treatment/prophylaxis and appendix for drug interactions."
+        },
+        {
+          "topic": "Varicella virus infection",
+          "relation": "mention",
+          "section": "Diagnostic Evaluation › Pretreatment Workup",
+          "pages": [
+            37
+          ],
+          "quote": "serology results for CMV, varicella-zoster virus, and EBV",
+          "note": "Screening table only; not VZV prevention/treatment guidance."
+        },
+        {
+          "topic": "Hypertension",
+          "relation": "mention",
+          "section": "Chemotherapy Drug Modifications for Toxicities › Toxicities table",
+          "pages": [
+            61
+          ],
+          "quote": "Hypertension, diarrhea, electrolyte abnormalities",
+          "note": "Adverse-event list does not constitute a hypertension section."
+        },
+        {
+          "topic": "Nutrition",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Nutrition",
+          "pages": [
+            77
+          ],
+          "quote": "local general pediatric malnutrition guidelines should be followed",
+          "note": "General nutritional supplementation criteria."
+        },
+        {
+          "topic": "Nutrition",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Malnourished Children",
+          "pages": [
+            77
+          ],
+          "quote": "This treatment guide for LGG does not recommend reducing the dose",
+          "note": "Keep up-front dosing, monitoring and optic-pathway tumor warning with the disease page."
+        },
+        {
+          "topic": "Pain",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Vinblastine and Vincristine",
+          "pages": [
+            63
+          ],
+          "quote": "If jaw pain develops, analgesics should be used",
+          "note": "Drug-specific pain occurrence and response, not a general pain card."
+        },
+        {
+          "topic": "Peripheral neuropathy",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Vinblastine and Vincristine",
+          "pages": [
+            63
+          ],
+          "quote": "Peripheral neuropathy or paresthesia is common with vincristine",
+          "note": "Drug-specific toxicity and treatment advice."
+        },
+        {
+          "topic": "Peripheral neuropathy",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Malnourished Children",
+          "pages": [
+            77
+          ],
+          "quote": "receiving prolonged courses of vinca alkaloids are at increased risk of peripheral neuropathies",
+          "note": "Disease regimen and malnutrition interaction; keep the monitoring note with treatment."
+        },
+        {
+          "topic": "Radiation therapy complications",
+          "relation": "specific",
+          "section": "Principles of Radiation Therapy › Side Effects of Radiation Therapy",
+          "pages": [
+            73
+          ],
+          "quote": "The most common presentations of HPA dysfunction after irradiation in patients with LGG",
+          "note": "LGG radiation risks and surveillance; keep radiation-field details; separate survivorship material."
+        },
+        {
+          "topic": "Chemotherapy-induced nausea and vomiting(CINV)",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Chemotherapy-Induced Nausea and Vomiting",
+          "pages": [
+            76
+          ],
+          "quote": "The risk of acute CINV should be assessed based on the emetogenicity classification",
+          "note": "General prophylaxis principles and CPR referral."
+        },
+        {
+          "topic": "Diarrhea",
+          "relation": "mention",
+          "section": "Chemotherapy Drug Modifications for Toxicities › Toxicities table",
+          "pages": [
+            61
+          ],
+          "quote": "Hypertension, edema, rash, diarrhea",
+          "note": "Adverse-event list; not a diarrhea algorithm."
+        },
+        {
+          "topic": "Drug-induced liver injury",
+          "relation": "mention",
+          "section": "Chemotherapy Drug Modifications for Toxicities › Toxicities table",
+          "pages": [
+            61
+          ],
+          "quote": "Nausea, vomiting, neutropenia, hepatotoxicity",
+          "note": "Adverse-event list; not DILI management."
+        },
+        {
+          "topic": "Mucositis",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Mucositis",
+          "pages": [
+            76
+          ],
+          "quote": "Oral mucositis is a common side effect",
+          "note": "General mouth care and mucositis measures continue on the next page."
+        },
+        {
+          "topic": "Mucositis",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Mucositis",
+          "pages": [
+            77
+          ],
+          "quote": "ensure adequate hydration, encourage a bland diet",
+          "note": "Continuation of the general summary and the CPR referral."
+        },
+        {
+          "topic": "Blood product transfusions",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Blood Products",
+          "pages": [
+            77
+          ],
+          "quote": "for children with LGG, the need for blood product support is low",
+          "note": "Specific LGG qualification to general irradiation practice."
+        },
+        {
+          "topic": "Oral care",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Dental Consultation",
+          "pages": [
+            77
+          ],
+          "quote": "A dental consultation is recommended before initiating therapy for children with brain tumors",
+          "note": "Brain-tumor and radiotherapy context, including orthodontic advice."
+        },
+        {
+          "topic": "Ototoxicity",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Carboplatin Dose Modification for Ototoxicity",
+          "pages": [
+            62
+          ],
+          "quote": "Left ear SIOP grade 3 ototoxicity and right ear SIOP grade 2 ototoxicity",
+          "note": "Regimen-specific grading and dose decisions."
+        },
+        {
+          "topic": "Drug-induced nephrotoxicity",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Carboplatin Dose Modification for Renal Dysfunction",
+          "pages": [
+            62
+          ],
+          "quote": "Renal dysfunction may occur in patients receiving carboplatin",
+          "note": "Keep carboplatin dose adjustment in the treatment section."
+        },
+        {
+          "topic": "Hormone replacement therapy",
+          "relation": "mention",
+          "section": "Principles of Radiation Therapy › Side Effects of Radiation Therapy",
+          "pages": [
+            73
+          ],
+          "quote": "cumulative incidences of thyroid hormone replacement",
+          "note": "Post-radiotherapy outcome and late-effects context; not a hormone replacement protocol."
+        },
+        {
+          "topic": "Syndrome of Inappropriate Anti-diuretic hormone (SIADH)",
+          "relation": "mention",
+          "section": "Chemotherapy Drug Modifications for Toxicities › Toxicities table",
+          "pages": [
+            61
+          ],
+          "quote": "(SIADH) secretion, vesication with extravasation",
+          "note": "Toxicity named in the table; not general SIADH guidance."
+        }
+      ]
+    },
+    {
+      "code": "OST",
+      "name": "Osteosarcoma",
+      "slug": "osteosarcoma",
+      "amg": {
+        "title": "Osteosarcoma Clinical Practice and Adapted Management Guideline",
+        "version": "1.4",
+        "date": "2026-07",
+        "url": "https://aria.stjude.org/assets/ds_osteosarcoma-C4OviBQ8.pdf",
+        "file": "ds_osteosarcoma-C4OviBQ8.pdf",
+        "pageCount": 135,
+        "sha256": "458cf3753cbd689989f654c15fe0611134d0ce24b1e9aee13bf635bb0752a819"
+      },
+      "topics": [
+        {
+          "topic": "Anaphylaxis",
+          "relation": "specific",
+          "section": "Appendix XII › Carboplatin Dose Modifications for Hypersensitivity",
+          "pages": [
+            121
+          ],
+          "quote": "if true anaphylaxis (laryngospasm, wheezing) occurs",
+          "note": "Drug-specific response and continuation decision, not an acute anaphylaxis pathway."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "general-repeated",
+          "section": "Supportive Care Recommendations › Fever and Neutropenia",
+          "pages": [
+            44
+          ],
+          "quote": "Institutional definitions of fever may vary",
+          "note": "General initial evaluation and management with CPR referral."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "specific",
+          "section": "Appendix XIV › Febrile Neutropenia",
+          "pages": [
+            130
+          ],
+          "quote": "growth factor should be used in subsequent cycles of myelosuppressive chemotherapy",
+          "note": "Secondary growth factor after a complicated episode; keep the future-cycle decision with chemotherapy."
+        },
+        {
+          "topic": "Sepsis",
+          "relation": "specific",
+          "section": "Appendix XIV › Febrile Neutropenia",
+          "pages": [
+            130
+          ],
+          "quote": "febrile neutropenia accompanied by microbiologic documented infection or sepsis",
+          "note": "This is a trigger for growth factor in later cycles, not acute sepsis management."
+        },
+        {
+          "topic": "Spinal cord compression",
+          "relation": "specific",
+          "section": "Appendix V › Indications for Radiotherapy",
+          "pages": [
+            98
+          ],
+          "quote": "urgent radiotherapy is indicated for spinal cord compression if surgical decompression is not available",
+          "note": "Conditional local treatment of compression; keep in osteosarcoma RT, with an emergency link."
+        },
+        {
+          "topic": "Catheter-related infection",
+          "relation": "general-repeated",
+          "section": "Supportive Care Recommendations › Catheter-Related Infections",
+          "pages": [
+            43
+          ],
+          "quote": "CVCs should be placed only when needed and removed promptly when they are no longer required",
+          "note": "General prevention and management text; CPR referral on the next page."
+        },
+        {
+          "topic": "Parasitic infections",
+          "relation": "mention",
+          "section": "Diagnostic Evaluation › Baseline Workup",
+          "pages": [
+            22
+          ],
+          "quote": "Stool examination for parasites",
+          "note": "Screening table only, not treatment."
+        },
+        {
+          "topic": "Methotrexate-related nephrotoxicity",
+          "relation": "general-repeated",
+          "section": "Supportive Care Recommendations › Methotrexate-Related Nephrotoxicity",
+          "pages": [
+            44
+          ],
+          "quote": "To prevent nephrotoxicity and delays in renal elimination",
+          "note": "General HDMTX kidney-protection summary, continued on the next page."
+        },
+        {
+          "topic": "Methotrexate-related nephrotoxicity",
+          "relation": "general-repeated",
+          "section": "Supportive Care Recommendations › Methotrexate-Related Nephrotoxicity",
+          "pages": [
+            45
+          ],
+          "quote": "For delayed MTX clearance causing acute kidney injury",
+          "note": "General delayed-clearance summary and referral, not the regimen nomogram."
+        },
+        {
+          "topic": "Methotrexate-related nephrotoxicity",
+          "relation": "pointer",
+          "section": "Appendix XII › Support for Delayed Clearance of HDMTX",
+          "pages": [
+            125
+          ],
+          "quote": "refer to the ARIA Guide Supportive Care Clinical Practice Recommendations for Methotrexate-related Nephrotoxicity",
+          "note": "This subheading is a direct referral for delayed clearance secondary to renal impairment; separate from the renal-dose table and Appendix XV schedule."
+        },
+        {
+          "topic": "Methotrexate-related nephrotoxicity",
+          "relation": "specific",
+          "section": "Appendix XII › HDMTX Dose Modifications for Renal Impairment",
+          "pages": [
+            125
+          ],
+          "quote": "HDMTX Dose Modifications for Renal Impairment",
+          "note": "Osteosarcoma dose decisions keyed to renal impairment."
+        },
+        {
+          "topic": "Methotrexate-related nephrotoxicity",
+          "relation": "specific",
+          "section": "Appendix XV › High-Dose Methotrexate Monitoring and Precautions",
+          "pages": [
+            132
+          ],
+          "quote": "High-Dose Methotrexate Monitoring and Precautions",
+          "note": "Retain the regimen-specific monitoring and rescue table as the protocol authority."
+        },
+        {
+          "topic": "Methotrexate-related nephrotoxicity",
+          "relation": "specific",
+          "section": "Appendix XV › High-Dose Methotrexate Monitoring and Precautions",
+          "pages": [
+            133
+          ],
+          "quote": "assure that adequate hydration and alkalinization are being achieved",
+          "note": "Continuation of the monitoring and rescue table; the footnotes also reference the CPR."
+        },
+        {
+          "topic": "Nutrition",
+          "relation": "general-repeated",
+          "section": "Supportive Care Recommendations › Nutrition",
+          "pages": [
+            45
+          ],
+          "quote": "All patients should also receive dietary counselling",
+          "note": "General pediatric oncology screening, assessment and nutrition support; continued and linked on p. 46."
+        },
+        {
+          "topic": "Nutrition",
+          "relation": "general-repeated",
+          "section": "Supportive Care Recommendations › Nutrition",
+          "pages": [
+            46
+          ],
+          "quote": "Clinical Practice Recommendations for Nutrition on the ARIA Guide web portal",
+          "note": "Continuation of the general section and the named CPR referral; public production bundle does not include a Nutrition CPR PDF."
+        },
+        {
+          "topic": "Pain",
+          "relation": "specific",
+          "section": "Principles of Surgery",
+          "pages": [
+            28
+          ],
+          "quote": "pain control and quality of life",
+          "note": "Osteosarcoma surgical decision discussed in relation to pain; distinct from general symptom treatment."
+        },
+        {
+          "topic": "Pain",
+          "relation": "general-repeated",
+          "section": "Supportive Care Recommendations › Pain",
+          "pages": [
+            45
+          ],
+          "quote": "Proper assessment and management of acute pain are important",
+          "note": "General multimodal assessment and treatment; refers to Pain CPR."
+        },
+        {
+          "topic": "Radiation therapy complications",
+          "relation": "specific",
+          "section": "Principles of Radiation Therapy › Organs at Risk",
+          "pages": [
+            101
+          ],
+          "quote": "Organs at Risk",
+          "note": "Radiation field constraints and prevention of tissue injury; operative RT guidance belongs in the AMG."
+        },
+        {
+          "topic": "Chemotherapy-induced nausea and vomiting(CINV)",
+          "relation": "general-repeated",
+          "section": "Supportive Care Recommendations › Chemotherapy-Induced Nausea and Vomiting",
+          "pages": [
+            44
+          ],
+          "quote": "The risk of acute CINV should be assessed based on the emetogenicity classification",
+          "note": "General prophylaxis framework and reference to the CPR."
+        },
+        {
+          "topic": "Chemotherapy-induced nausea and vomiting(CINV)",
+          "relation": "specific",
+          "section": "Appendix XI › ARIA Guide-modified Fractionated Cisplatin Doxorubicin",
+          "pages": [
+            113
+          ],
+          "quote": "such as hydration treatment and antiemetics, are limited",
+          "note": "Availability of antiemetic and hydration support influences choice of regimen; not a separate antiemetic protocol."
+        },
+        {
+          "topic": "Drug-induced liver injury",
+          "relation": "specific",
+          "section": "Appendix XII › HDMTX Dose Modifications for Hepatic Impairment",
+          "pages": [
+            124
+          ],
+          "quote": "Transient transaminase elevations following HDMTX are common",
+          "note": "Protocol-specific retreatment thresholds and escalation; not a DILI diagnosis algorithm."
+        },
+        {
+          "topic": "Mucositis",
+          "relation": "general-repeated",
+          "section": "Supportive Care Recommendations › Mucositis",
+          "pages": [
+            45
+          ],
+          "quote": "Cryotherapy may be beneficial for older children and adolescents receiving short infusions",
+          "note": "General prevention and clinical measures with CPR referral."
+        },
+        {
+          "topic": "Mucositis",
+          "relation": "specific",
+          "section": "Appendix XII › Support for HDMTX-induced Mucositis",
+          "pages": [
+            125
+          ],
+          "quote": "consider skipping the second dose and proceeding with the next cycle of chemotherapy",
+          "note": "HDMTX doublet decision stays in the protocol."
+        },
+        {
+          "topic": "Anemia",
+          "relation": "mention",
+          "section": "Appendix VIII › Cancer Predisposition Syndromes",
+          "pages": [
+            109
+          ],
+          "quote": "normocytic/macrocytic anemia may have additional workup",
+          "note": "Predisposition signal, not anemia supportive treatment."
+        },
+        {
+          "topic": "Blood product transfusions",
+          "relation": "general-repeated",
+          "section": "Supportive Care Recommendations › Blood Product Transfusion Indications",
+          "pages": [
+            43
+          ],
+          "quote": "Blood products should be leukocyte-reduced, especially for infants",
+          "note": "General product preparation and irradiation language, not an osteosarcoma threshold."
+        },
+        {
+          "topic": "Thrombocytopenia",
+          "relation": "specific",
+          "section": "Principles of Surgery",
+          "pages": [
+            27
+          ],
+          "quote": "are recommended preoperatively",
+          "note": "Platelet and neutrophil threshold for osteosarcoma surgery; not general thrombocytopenia treatment."
+        },
+        {
+          "topic": "Thrombocytopenia",
+          "relation": "specific",
+          "section": "Appendix XI › Chemotherapy Schedules",
+          "pages": [
+            112
+          ],
+          "quote": "Each cycle should begin when ANC",
+          "note": "Count criteria for this regimen; schedules vary (see each plan), not a generic platelet transfusion threshold."
+        },
+        {
+          "topic": "Ototoxicity",
+          "relation": "specific",
+          "section": "Appendix XII › Carboplatin Dose Modifications for Ototoxicity",
+          "pages": [
+            121
+          ],
+          "quote": "Carboplatin Dose Modifications for Ototoxicity",
+          "note": "Carboplatin hearing-based dose modification."
+        },
+        {
+          "topic": "Ototoxicity",
+          "relation": "specific",
+          "section": "Appendix XII › Cisplatin Dose Modifications for Ototoxicity",
+          "pages": [
+            122
+          ],
+          "quote": "Dose modification should be based on the highest grade of hearing loss",
+          "note": "Cisplatin hearing grades and substitution/dose actions; keep in protocol."
+        },
+        {
+          "topic": "Drug-induced nephrotoxicity",
+          "relation": "specific",
+          "section": "Appendix XII › Cisplatin Dose Modifications for Renal Impairment",
+          "pages": [
+            123
+          ],
+          "quote": "Cisplatin Dose Modifications for Renal Impairment",
+          "note": "Platinum-specific decision; separate from the methotrexate CPR."
+        },
+        {
+          "topic": "Drug-induced nephrotoxicity",
+          "relation": "specific",
+          "section": "Appendix XII › Ifosfamide Dose Modifications for Renal Impairment",
+          "pages": [
+            124
+          ],
+          "quote": "Ifosfamide Dose Modifications for Renal Impairment",
+          "note": "Agent-specific dose and renal support categories."
+        },
+        {
+          "topic": "Hemorrhagic cystitis",
+          "relation": "specific",
+          "section": "Appendix XIV › Prevention of Hemorrhagic Cystitis",
+          "pages": [
+            130
+          ],
+          "quote": "Mesna is indicated when ifosfamide is given as part of a treatment regimen",
+          "note": "Protocol prevention and hydration/mesna support belongs with the treatment plan."
+        },
+        {
+          "topic": "Cardiomyopathy",
+          "relation": "specific",
+          "section": "Appendix XIV › Doxorubicin",
+          "pages": [
+            130
+          ],
+          "quote": "To prevent left ventricular dysfunction and heart failure",
+          "note": "Osteosarcoma regimen-linked cardioprotection; do not copy as a blanket recommendation."
+        },
+        {
+          "topic": "Pleural effusion",
+          "relation": "mention",
+          "section": "Clinical Presentation",
+          "pages": [
+            20
+          ],
+          "quote": "associated pleural effusion",
+          "note": "Advanced presentation finding, not supportive management."
+        },
+        {
+          "topic": "Wound complications",
+          "relation": "specific",
+          "section": "Principles of Surgery › Postoperative Care",
+          "pages": [
+            42
+          ],
+          "quote": "the risk of wound complications",
+          "note": "Wound risk is weighed against chemotherapy resumption and available institutional resources."
+        }
+      ]
+    },
+    {
+      "code": "RBU",
+      "name": "Unilateral Retinoblastoma",
+      "slug": "retinoblastoma-unilateral",
+      "amg": {
+        "title": "Unilateral Retinoblastoma (RBU) Adapted Management Guideline (AMG)",
+        "version": "1.4",
+        "date": "2025-10",
+        "url": "https://aria.stjude.org/assets/ds_retinoblastoma-unilateral-uNPM5lvB.pdf",
+        "file": "ds_retinoblastoma-unilateral-uNPM5lvB.pdf",
+        "pageCount": 127,
+        "sha256": "827bf4669c06ff117b80fa808dabd3d5686fe8f9c38e168ef535133b5a4cc9d1"
+      },
+      "topics": [
+        {
+          "topic": "Anaphylaxis",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Carboplatin Dose Modifications for Hypersensitivity",
+          "pages": [
+            52
+          ],
+          "quote": "if true anaphylaxis (laryngospasm, wheezing) occurs",
+          "note": "Drug-specific response and continuation decision."
+        },
+        {
+          "topic": "Extravasation",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Cisplatin › Administration Considerations",
+          "pages": [
+            53
+          ],
+          "quote": "If extravasation occurs, apply a cold compress",
+          "note": "Drug-specific prevention and response; reconcile agents and products before cross-linking."
+        },
+        {
+          "topic": "Extravasation",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Idarubicin › Administration Considerations",
+          "pages": [
+            58
+          ],
+          "quote": "Monitor for pain or redness at the IV site during infusion",
+          "note": "Idarubicin-specific advice."
+        },
+        {
+          "topic": "Extravasation",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Vincristine › Administration Considerations",
+          "pages": [
+            59
+          ],
+          "quote": "If extravasation occurs, apply cold compress",
+          "note": "Keep as cited AMG wording and send to pharmacy to reconcile against standard vinca extravasation guidance before exposing in a web card."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "specific",
+          "section": "Chemotherapy Drug Modification for Toxicities › Febrile Neutropenia",
+          "pages": [
+            51
+          ],
+          "quote": "Episodes of febrile neutropenia, sepsis or a microbiologically documented infection",
+          "note": "Keep the drug-support decision after a complicated episode in the AMG."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Minimum resources and interventions",
+          "pages": [
+            66
+          ],
+          "quote": "Prompt access to an inpatient facility in the event of a fever",
+          "note": "Keep the access requirement with the RBU treatment context, separate from the general CPR's clinical management."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Fever and Neutropenia",
+          "pages": [
+            67
+          ],
+          "quote": "Institutions should be encouraged to expedite neutrophil count results where feasible",
+          "note": "General definitions, cultures and initial therapy; refers to the CPR."
+        },
+        {
+          "topic": "Fever and neutropenia",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Fever and Neutropenia",
+          "pages": [
+            67
+          ],
+          "quote": "The combination and dosage of those drugs can produce myelosuppression and increase the risk of infection",
+          "note": "Specific toxicity and monitoring context of the named RBU regimens."
+        },
+        {
+          "topic": "Seizures",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Seizures",
+          "pages": [
+            67
+          ],
+          "quote": "should be worked up for metastatic disease as a possible cause",
+          "note": "The cerebral metastasis workup and prevention decisions belong with RBU care."
+        },
+        {
+          "topic": "Sepsis",
+          "relation": "specific",
+          "section": "Chemotherapy Drug Modification for Toxicities › Febrile Neutropenia",
+          "pages": [
+            51
+          ],
+          "quote": "Episodes of febrile neutropenia, sepsis or a microbiologically documented infection",
+          "note": "Protocol consequence of sepsis in a section on febrile neutropenia; no acute sepsis protocol in this section."
+        },
+        {
+          "topic": "Veno-Occlusive Disease",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Veno-Occlusive Disease/Sinusoidal Obstructive Syndrome",
+          "pages": [
+            68
+          ],
+          "quote": "Pediatric diagnostic criteria and severity grading should be used",
+          "note": "General diagnosis, grading and management; CPR referral."
+        },
+        {
+          "topic": "HIV infection",
+          "relation": "specific",
+          "section": "Comorbidities › HIV Infection",
+          "pages": [
+            69
+          ],
+          "quote": "Patients with HIV infection and RBU will be treated according to the same RBU chemotherapy regimen",
+          "note": "Disease regimen and monitoring, with ART treatment context."
+        },
+        {
+          "topic": "Parasitic infections",
+          "relation": "mention",
+          "section": "Diagnostic Evaluation › Baseline Workup",
+          "pages": [
+            24
+          ],
+          "quote": "Stool examination for parasites",
+          "note": "Screening table only, not treatment."
+        },
+        {
+          "topic": "Tuberculosis",
+          "relation": "specific",
+          "section": "Comorbidities › Tuberculosis",
+          "pages": [
+            69
+          ],
+          "quote": "the anti-TB drugs can be started simultaneously",
+          "note": "Concurrent chemotherapy and drug interaction advice."
+        },
+        {
+          "topic": "Nutrition",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Nutrition",
+          "pages": [
+            68
+          ],
+          "quote": "Local general pediatric malnutrition guidelines should be followed",
+          "note": "General nutritional supplementation text; check its parenteral wording against LGG/HOD and the nutrition CPR before consolidation."
+        },
+        {
+          "topic": "Nutrition",
+          "relation": "specific",
+          "section": "Comorbidities › Malnutrition",
+          "pages": [
+            68
+          ],
+          "quote": "no reduction in chemotherapy doses for patients with severe malnourishment",
+          "note": "Regimen-specific dose/monitoring advice, which must stay with RBU."
+        },
+        {
+          "topic": "Pain",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Pain",
+          "pages": [
+            66
+          ],
+          "quote": "Proper assessment and management of acute pain is important",
+          "note": "General multimodal pain section with referral to the CPR."
+        },
+        {
+          "topic": "Pain",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › Pain",
+          "pages": [
+            66
+          ],
+          "quote": "Children with retinoblastoma may present with severe pain associated with the ocular or orbital tumor",
+          "note": "Keep retinoblastoma pain causes and the glaucoma/enucleation decision with the disease page."
+        },
+        {
+          "topic": "Peripheral neuropathy",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Vincristine",
+          "pages": [
+            59
+          ],
+          "quote": "Peripheral neuropathy or paresthesia is common with vincristine",
+          "note": "Drug-specific monitoring and dose advice."
+        },
+        {
+          "topic": "Radiation therapy complications",
+          "relation": "specific",
+          "section": "Supportive Care Guidelines › During Radiation Therapy",
+          "pages": [
+            68
+          ],
+          "quote": "To prevent delays in the radiation schedule",
+          "note": "Radiation-linked full blood count monitoring."
+        },
+        {
+          "topic": "Radiation therapy complications",
+          "relation": "specific",
+          "section": "Radiation Therapy › Treatment Checks",
+          "pages": [
+            100
+          ],
+          "quote": "Most patients require anti-emetics",
+          "note": "Radiation-related symptom support, separate from chemotherapy-induced nausea and vomiting."
+        },
+        {
+          "topic": "Chemotherapy-induced nausea and vomiting(CINV)",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Chemotherapy-Induced Nausea and Vomiting",
+          "pages": [
+            66
+          ],
+          "quote": "The risk of acute CINV should be assessed based on the emetogenicity classification",
+          "note": "General emetogenicity and prophylaxis summary; CPR referral on p. 67."
+        },
+        {
+          "topic": "Constipation",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Vincristine",
+          "pages": [
+            59
+          ],
+          "quote": "Patients may suffer from constipation/obstipation with weekly vincristine",
+          "note": "Drug-specific management and dose advice."
+        },
+        {
+          "topic": "Drug-induced liver injury",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Doxorubicin Dose Modifications for Hyperbilirubinemia",
+          "pages": [
+            56
+          ],
+          "quote": "Doxorubicin Dose Modifications for Hyperbilirubinemia",
+          "note": "Treatment adjustments for elevated bilirubin; not a general DILI diagnosis section."
+        },
+        {
+          "topic": "Mucositis",
+          "relation": "specific",
+          "section": "Chemotherapy Drug Modification for Toxicities › Severe Mucositis: Treatment Modifications",
+          "pages": [
+            51
+          ],
+          "quote": "Severe Mucositis: Treatment Modifications",
+          "note": "Keep regimen dose changes following severe mucositis."
+        },
+        {
+          "topic": "Mucositis",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Mucositis",
+          "pages": [
+            67
+          ],
+          "quote": "Oral mucositis is a common side effect",
+          "note": "General mouth care and mucositis recommendations, continued on p. 68."
+        },
+        {
+          "topic": "Mucositis",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Mucositis",
+          "pages": [
+            68
+          ],
+          "quote": "ensure adequate hydration, encourage a bland diet",
+          "note": "Continuation of general advice and the CPR referral."
+        },
+        {
+          "topic": "Anemia",
+          "relation": "specific",
+          "section": "Radiation Therapy › Treatment Checks",
+          "pages": [
+            100
+          ],
+          "quote": "should be reserved for severe anemia",
+          "note": "Radiation supportive threshold in the context of local transfusion safety; not a general anemia threshold."
+        },
+        {
+          "topic": "Blood product transfusions",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Blood Products",
+          "pages": [
+            68
+          ],
+          "quote": "Blood products should be leukocyte-reduced especially for infants",
+          "note": "General product preparation; not a patient-specific indication."
+        },
+        {
+          "topic": "Blood product transfusions",
+          "relation": "specific",
+          "section": "Radiation Therapy › Treatment Checks",
+          "pages": [
+            100
+          ],
+          "quote": "blood transfusion comes with its own risks in LMICs",
+          "note": "Review radiation-related use separately from general product preparation; local feasibility matters."
+        },
+        {
+          "topic": "Thrombocytopenia",
+          "relation": "specific",
+          "section": "Chemotherapy Drug Modification for Toxicities › Hematologic Toxicity and Severe Infections",
+          "pages": [
+            51
+          ],
+          "quote": "hold chemotherapy until counts are met",
+          "note": "Treatment hold/recovery threshold belongs with regimen; not a transfusion indication."
+        },
+        {
+          "topic": "Oral care",
+          "relation": "general-repeated",
+          "section": "Supportive Care Guidelines › Dental Consultation",
+          "pages": [
+            68
+          ],
+          "quote": "dental consultation is recommended prior to initiation of therapy for patients with tumor involving head/neck structures",
+          "note": "General head-and-neck radiation/therapy context."
+        },
+        {
+          "topic": "Ototoxicity",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Cisplatin Dose Modification for Ototoxicity",
+          "pages": [
+            53
+          ],
+          "quote": "retinoblastoma will survive with vision impairment",
+          "note": "The guideline emphasizes hearing preservation in the context of impaired vision; cisplatin monitoring and hearing-based treatment decisions belong in the AMG."
+        },
+        {
+          "topic": "Drug-induced nephrotoxicity",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Cisplatin Dose Modifications for Nephrotoxicity",
+          "pages": [
+            53
+          ],
+          "quote": "Cisplatin Dose Modifications for Nephrotoxicity",
+          "note": "Drug-specific dosing replaces generic extrapolation."
+        },
+        {
+          "topic": "Hemorrhagic cystitis",
+          "relation": "specific",
+          "section": "Chemotherapy Drug Modification for Toxicities › Prevention of Hemorrhagic Cystitis",
+          "pages": [
+            52
+          ],
+          "quote": "Mesna is indicated when ifosfamide or high-dose cyclophosphamide are given",
+          "note": "Resolves legacy workbook question about whether there is AMG guidance. Check exact regimen eligibility before card release."
+        },
+        {
+          "topic": "Hemorrhagic cystitis",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Cyclophosphamide: Mesna and Hyperhydration Support",
+          "pages": [
+            54
+          ],
+          "quote": "requires hyperhydration to prevent hemorrhagic",
+          "note": "Retinoblastoma protocol supportive instructions; keep the schedule with the regimen."
+        },
+        {
+          "topic": "Cardiomyopathy",
+          "relation": "specific",
+          "section": "Individual Drug Toxicities and Modifications › Doxorubicin Dose Modifications for Cardiac Toxicity",
+          "pages": [
+            56
+          ],
+          "quote": "When a patient is receiving doxorubicin, cardiomyopathy may occur",
+          "note": "Keep associated evaluation and treatment implications next to dose instructions."
+        },
+        {
+          "topic": "Skin complications",
+          "relation": "specific",
+          "section": "Radiation Therapy › Treatment Checks",
+          "pages": [
+            100
+          ],
+          "quote": "Skin reactions around the pinna and neck",
+          "note": "Radiation field and irritation management context."
+        },
+        {
+          "topic": "Wound complications",
+          "relation": "specific",
+          "section": "Principles of Radiation Therapy",
+          "pages": [
+            61
+          ],
+          "quote": "considering the risk of wound complications during radiotherapy",
+          "note": "Timing considerations after surgery belong with the radiation plan."
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "topic": "Anaphylaxis",
+      "group": "Emergencies",
+      "cprs": []
+    },
+    {
+      "topic": "Disseminated intravascular coagulation",
+      "group": "Emergencies",
+      "cprs": [
+        {
+          "file": "sc_disseminated-intravascular-coagulation-CzZEi3LE.pdf",
+          "path": "library/sc_disseminated-intravascular-coagulation-CzZEi3LE.pdf",
+          "version": "1.4.1",
+          "date": "2025-07",
+          "source": "public",
+          "note": "Names cancers in the underlying causes table; does not give ALL-specific chemotherapy rules.",
+          "diseaseReferences": [
+            {
+              "page": 16,
+              "names": "ALL, acute promyelocytic leukemia (APL), other myeloid leukemias, CML in blast crisis, adenocarcinoma",
+              "quote": "Acute lymphoblastic leukemia",
+              "kind": "clinical-text",
+              "note": "Underlying causes table, not an ALL-specific treatment rule."
+            },
+            {
+              "page": 21,
+              "names": "Acute promyelocytic leukemia (APL)",
+              "quote": "acute promyelocytic leukemia [APL]",
+              "kind": "clinical-text",
+              "note": "Clinical example in the severe bleeding and hyperfibrinolysis text."
+            }
+          ],
+          "url": "https://aria.stjude.org/assets/sc_disseminated-intravascular-coagulation-CzZEi3LE.pdf"
+        }
+      ]
+    },
+    {
+      "topic": "Extravasation",
+      "group": "Emergencies",
+      "cprs": [
+        {
+          "file": "ARIA Guide Extravasation CPR Revised 20Oct2026GB_ENF.docx",
+          "path": "Group C Topics/Extravasation/ARIA Guide Extravasation CPR Revised 20Oct2026GB_ENF.docx",
+          "version": null,
+          "date": "2026-10-20",
+          "source": "onedrive-docx",
+          "note": "Revision date in filename; no named cancer was located in clinical text.",
+          "diseaseReferences": []
+        }
+      ]
+    },
+    {
+      "topic": "Fever and neutropenia",
+      "group": "Emergencies",
+      "cprs": [
+        {
+          "file": "sc_fever-and-neutropenia-k7d7xzZd.pdf",
+          "path": "library/sc_fever-and-neutropenia-k7d7xzZd.pdf",
+          "version": "1.6.1",
+          "date": "2026-02-03",
+          "source": "public",
+          "note": "Named diagnoses contribute to invasive fungal disease risk classification, not to a universal AML or ALL treatment rule.",
+          "diseaseReferences": [
+            {
+              "page": 12,
+              "names": "AML",
+              "quote": "Acute myeloid leukemia during induction or other high dose chemotherapy phases",
+              "kind": "clinical-text",
+              "note": "Defines invasive fungal disease risk by diagnosis and treatment phase."
+            },
+            {
+              "page": 12,
+              "names": "High-risk ALL",
+              "quote": "High-risk acute lymphoblastic leukemia (depends on protocol)",
+              "kind": "clinical-text",
+              "note": "Explicitly dependent on protocol and phase."
+            }
+          ],
+          "url": "https://aria.stjude.org/assets/sc_fever-and-neutropenia-k7d7xzZd.pdf"
+        },
+        {
+          "file": "ARIA Guide FN CPR 25 OCT 2026.pdf",
+          "path": "Group A Topics/FN/ARIA Guide FN CPR 25 OCT 2026.pdf",
+          "version": "1.6.1",
+          "date": "2026-02-03",
+          "source": "onedrive-pdf",
+          "note": "Later-dated filename, same version and update date on cover. Names AML and high-risk ALL in the same risk context.",
+          "diseaseReferences": [
+            {
+              "page": 12,
+              "names": "AML",
+              "quote": "Acute myeloid leukemia during induction or other high dose chemotherapy phases",
+              "kind": "clinical-text",
+              "note": "Defines invasive fungal disease risk by diagnosis and treatment phase."
+            },
+            {
+              "page": 12,
+              "names": "High-risk ALL",
+              "quote": "High-risk acute lymphoblastic leukemia (depends on protocol)",
+              "kind": "clinical-text",
+              "note": "Explicitly dependent on protocol and phase."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Hyperleukocytosis",
+      "group": "Emergencies",
+      "cprs": []
+    },
+    {
+      "topic": "Increased intracranial pressure",
+      "group": "Emergencies",
+      "cprs": []
+    },
+    {
+      "topic": "Mediastinal mass",
+      "group": "Emergencies",
+      "cprs": []
+    },
+    {
+      "topic": "Pancreatitis",
+      "group": "Emergencies",
+      "cprs": [
+        {
+          "file": "sc_pancreatitis-z_9HEt1h.pdf",
+          "path": "library/sc_pancreatitis-z_9HEt1h.pdf",
+          "version": "1.6.3",
+          "date": "2024-12",
+          "source": "public",
+          "note": "ALL and B-lymphoblastic lymphoma are named in references (p. 21); clinical recommendations are primarily agent/exposure-based.",
+          "diseaseReferences": [
+            {
+              "page": 21,
+              "names": "ALL, B-lymphoblastic lymphoma",
+              "quote": "B-Lymphoblastic Leukemia (B-ALL) and the Treatment of Patients with Localized B- Lymphoblastic Lymphoma",
+              "kind": "reference-only",
+              "note": "Reference title only; use asparaginase exposure, not diagnosis alone, when linking to the CPR."
+            }
+          ],
+          "url": "https://aria.stjude.org/assets/sc_pancreatitis-z_9HEt1h.pdf"
+        },
+        {
+          "file": "ARIA Guide Pancreatitits CPR_v1.6 LW 5 NOV 2026.pdf",
+          "path": "Group C Topics/Pancreatitis/4. CPR/ARIA Guide Pancreatitits CPR_v1.6 LW 5 NOV 2026.pdf",
+          "version": "1.6",
+          "date": "2026-09",
+          "source": "onedrive-pdf",
+          "note": "ALL and B-lymphoblastic lymphoma are named in references (pp. 23–24); no named cancer located in clinical guidance. Version shown is the cover of this draft, not a claim that it supersedes public v1.6.3.",
+          "diseaseReferences": [
+            {
+              "page": 23,
+              "names": "ALL",
+              "quote": "acute lymphoblastic leukaemia (AllTogether-1)",
+              "kind": "reference-only",
+              "note": "Reference title only."
+            },
+            {
+              "page": 24,
+              "names": "ALL, B-lymphoblastic lymphoma",
+              "quote": "B-Lymphoblastic Leukemia (B-ALL) and the Treatment of Patients with Localized B- Lymphoblastic Lymphoma",
+              "kind": "reference-only",
+              "note": "Reference title only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Seizures",
+      "group": "Emergencies",
+      "cprs": []
+    },
+    {
+      "topic": "Sepsis",
+      "group": "Emergencies",
+      "cprs": [
+        {
+          "file": "ARIA Guide Sepsis and Septic Shock CPR_for APT.docx",
+          "path": "Group C Topics/Sepsis/5. Portal work/ARIA Guide Sepsis and Septic Shock CPR_for APT.docx",
+          "version": null,
+          "date": null,
+          "source": "onedrive-docx",
+          "note": "Portal-work DOCX; no named cancer found in clinical text.",
+          "diseaseReferences": []
+        },
+        {
+          "file": "ARIA Guide Sepsis and Septic Shock CPR_V1.6_Final LW 17 OCT 2026.pdf",
+          "path": "Group C Topics/Sepsis/ARIA Guide Sepsis and Septic Shock CPR_V1.6_Final LW 17 OCT 2026.pdf",
+          "version": "1.6",
+          "date": "2026-06",
+          "source": "onedrive-pdf",
+          "note": "An adult lung cancer source is in the references; no named cancer was located in clinical text.",
+          "diseaseReferences": [
+            {
+              "page": 43,
+              "names": "Lung cancer",
+              "quote": "Implications for Chemotherapy Cycles in Lung Cancer Patients",
+              "kind": "reference-only",
+              "note": "Reference title only; adult data, not a pediatric disease recommendation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Spinal cord compression",
+      "group": "Emergencies",
+      "cprs": []
+    },
+    {
+      "topic": "Stroke",
+      "group": "Emergencies",
+      "cprs": []
+    },
+    {
+      "topic": "Tumor lysis syndrome",
+      "group": "Emergencies",
+      "cprs": [
+        {
+          "file": "sc_tumor-lysis-syndrome-B-BH2iBb.pdf",
+          "path": "library/sc_tumor-lysis-syndrome-B-BH2iBb.pdf",
+          "version": "1.6.1",
+          "date": "2026-01",
+          "source": "public",
+          "note": "Uses broad risk classes such as acute leukemia and high-grade bulky lymphomas; no named subtype located in clinical text.",
+          "diseaseReferences": [
+            {
+              "page": 11,
+              "names": "Acute leukemia, high-grade bulky lymphomas",
+              "quote": "acute leukemia and high-grade bulky lymphomas",
+              "kind": "broad-risk-group",
+              "note": "Broad disease classes, not named subtypes."
+            },
+            {
+              "page": 13,
+              "names": "Acute leukemia",
+              "quote": "All patients with acute leukemia",
+              "kind": "broad-risk-group",
+              "note": "Broad risk group. Do not infer that the public CPR explicitly names Burkitt lymphoma from this phrase."
+            }
+          ],
+          "url": "https://aria.stjude.org/assets/sc_tumor-lysis-syndrome-B-BH2iBb.pdf"
+        },
+        {
+          "file": "TLS CPR Post Context Panel 25 OCT 2026.pdf",
+          "path": "Group A Topics/TLS/4. CPR/TLS CPR Post Context Panel 25 OCT 2026.pdf",
+          "version": "1.6.1",
+          "date": "2026-01",
+          "source": "onedrive-pdf",
+          "note": "Later-dated filename, same version and update date on cover. Uses the same broad disease groups in pp. 11 and 13.",
+          "diseaseReferences": [
+            {
+              "page": 11,
+              "names": "Acute leukemia, high-grade bulky lymphomas",
+              "quote": "acute leukemia and high-grade bulky lymphomas",
+              "kind": "broad-risk-group",
+              "note": "Broad disease groups again, not named subtypes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Typhlitis",
+      "group": "Emergencies",
+      "cprs": []
+    },
+    {
+      "topic": "Veno-Occlusive Disease",
+      "group": "Emergencies",
+      "cprs": [
+        {
+          "file": "sc_veno-occlusive-disease-qccW_ev3.pdf",
+          "path": "mapping/public-cpr/sc_veno-occlusive-disease-qccW_ev3.pdf",
+          "version": "1.4.1",
+          "date": "2025-07",
+          "source": "public",
+          "note": "Neuroblastoma appears in a narrowly defined tandem transplant context; not a recommendation for all patients with that diagnosis.",
+          "diseaseReferences": [
+            {
+              "page": 15,
+              "names": "High-risk neuroblastoma",
+              "quote": "High-risk neuroblastoma (during the second of tandem hematopoietic stem cell transplant)",
+              "kind": "clinical-text",
+              "note": "Applies to the specified transplant context."
+            }
+          ],
+          "url": "https://aria.stjude.org/assets/sc_veno-occlusive-disease-qccW_ev3.pdf"
+        }
+      ]
+    },
+    {
+      "topic": "Bacterial prophylaxis",
+      "group": "Infection Related",
+      "cprs": [
+        {
+          "file": "Antimicrobial Prophylaxis CPR.docx",
+          "path": "Group C Topics/Antimicrobial/Antimicrobial Prophylaxis CPR.docx",
+          "version": null,
+          "date": null,
+          "source": "onedrive-docx",
+          "note": "Undated working copy. Names AML and relapsed ALL with treatment intensity and neutropenia criteria.",
+          "diseaseReferences": [
+            {
+              "paragraph": 62,
+              "names": "AML, relapsed ALL",
+              "quote": "children with AML and relapsed ALL receiving intensive chemotherapy",
+              "kind": "clinical-text",
+              "note": "Working recommendation limited by treatment intensity and anticipated neutropenia."
+            }
+          ]
+        },
+        {
+          "file": "Bacterial Prophylaxis_CPR Draft_9.2.24 - BJSedit.docx",
+          "path": "Group C Topics/Antimicrobial/Bacterial Prophylaxis/CPR Drafts/Bacterial Prophylaxis_CPR Draft_9.2.24 - BJSedit.docx",
+          "version": null,
+          "date": "2024-09-02",
+          "source": "onedrive-docx",
+          "note": "Working filename date; names AML and relapsed ALL in the context of intensive treatment.",
+          "diseaseReferences": [
+            {
+              "paragraph": 9,
+              "names": "AML, relapsed ALL",
+              "quote": "AML and relapsed ALL receiving intensive chemotherapy",
+              "kind": "clinical-text",
+              "note": "Working draft classification based on treatment intensity and neutropenia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Candidiasis",
+      "group": "Infection Related",
+      "cprs": []
+    },
+    {
+      "topic": "Catheter-related infection",
+      "group": "Infection Related",
+      "cprs": [
+        {
+          "file": "sc_catheter-related-infection-B0HvAB-U.pdf",
+          "path": "mapping/public-cpr/sc_catheter-related-infection-B0HvAB-U.pdf",
+          "version": "1.4.1",
+          "date": "2025-07",
+          "source": "public",
+          "note": "No named cancer located in clinical text.",
+          "diseaseReferences": [],
+          "url": "https://aria.stjude.org/assets/sc_catheter-related-infection-B0HvAB-U.pdf"
+        },
+        {
+          "file": "ARIA CRI CPR v1.3 LW 8 DEC 2026.docx",
+          "path": "Group B Topics/CRI/4. CPR/ARIA CRI CPR v1.3 LW 8 DEC 2026.docx",
+          "version": "1.3",
+          "date": "2026-12-08",
+          "source": "onedrive-docx",
+          "note": "Working filename version/date; no named cancer found in clinical text.",
+          "diseaseReferences": []
+        }
+      ]
+    },
+    {
+      "topic": "Clostridium difficile infection",
+      "group": "Infection Related",
+      "cprs": []
+    },
+    {
+      "topic": "Culture-positive bloodstream infections",
+      "group": "Infection Related",
+      "cprs": []
+    },
+    {
+      "topic": "Fungal prophylaxis",
+      "group": "Infection Related",
+      "cprs": [
+        {
+          "file": "Antimicrobial Prophylaxis CPR.docx",
+          "path": "Group C Topics/Antimicrobial/Antimicrobial Prophylaxis CPR.docx",
+          "version": null,
+          "date": null,
+          "source": "onedrive-docx",
+          "note": "Same undated working copy, fungal section. Names AML and ALL-dependent risk and cites HL among sporadic or unknown-risk groups.",
+          "diseaseReferences": [
+            {
+              "paragraph": 25,
+              "names": "AML, ALL",
+              "quote": "acute myeloid leukemia, acute lymphoblastic leukemia depending on treatment protocol",
+              "kind": "clinical-text",
+              "note": "Protocol-dependent fungal risk classification."
+            },
+            {
+              "paragraph": 56,
+              "names": "Hodgkin lymphoma",
+              "quote": "Hodgkin lymphoma",
+              "kind": "clinical-text",
+              "note": "Listed among sporadic or unknown-risk groups, not a prophylaxis indication."
+            },
+            {
+              "paragraph": 69,
+              "names": "AML",
+              "quote": "receiving treatment for AML that is expected to result in profound and prolonged neutropenia",
+              "kind": "clinical-text",
+              "note": "Working recommendation limited to an anticipated neutropenia context."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "HIV infection",
+      "group": "Infection Related",
+      "cprs": []
+    },
+    {
+      "topic": "Herpes simplex virus infection",
+      "group": "Infection Related",
+      "cprs": []
+    },
+    {
+      "topic": "Immunizations",
+      "group": "Infection Related",
+      "cprs": []
+    },
+    {
+      "topic": "Parasitic infections",
+      "group": "Infection Related",
+      "cprs": []
+    },
+    {
+      "topic": "Pneumocystis Pneumonia (PJP or PCP)",
+      "group": "Infection Related",
+      "cprs": [
+        {
+          "file": "sc_pneumocystis-jirovecii-pneumonia-CK7wnT8N.pdf",
+          "path": "mapping/public-cpr/sc_pneumocystis-jirovecii-pneumonia-CK7wnT8N.pdf",
+          "version": "1.0",
+          "date": "2023-08",
+          "source": "public",
+          "note": "ALL appears under epidemiology, significant risk and prophylaxis eligibility.",
+          "diseaseReferences": [
+            {
+              "page": 7,
+              "names": "ALL",
+              "quote": "Acute lymphoblastic leukemia",
+              "kind": "clinical-text",
+              "note": "Names ALL in significant-risk guidance."
+            },
+            {
+              "page": 8,
+              "names": "ALL",
+              "quote": "Acute lymphoblastic leukemia",
+              "kind": "clinical-text",
+              "note": "Identifies ALL as a significant-risk population under prophylaxis guidance."
+            }
+          ],
+          "url": "https://aria.stjude.org/assets/sc_pneumocystis-jirovecii-pneumonia-CK7wnT8N.pdf"
+        }
+      ]
+    },
+    {
+      "topic": "Respiratory viral infection",
+      "group": "Infection Related",
+      "cprs": []
+    },
+    {
+      "topic": "Tuberculosis",
+      "group": "Infection Related",
+      "cprs": []
+    },
+    {
+      "topic": "Varicella virus infection",
+      "group": "Infection Related",
+      "cprs": []
+    },
+    {
+      "topic": "Hypertension",
+      "group": "General",
+      "cprs": []
+    },
+    {
+      "topic": "Methotrexate-related nephrotoxicity",
+      "group": "General",
+      "cprs": [
+        {
+          "file": "sc_methotrexate-related-nephrotoxicity-BhxsxEYE.pdf",
+          "path": "library/sc_methotrexate-related-nephrotoxicity-BhxsxEYE.pdf",
+          "version": "1.0",
+          "date": "2024-07",
+          "source": "public",
+          "note": "Explicitly names ALL and osteosarcoma in epidemiology and as evidence for the monitoring figure.",
+          "diseaseReferences": [
+            {
+              "page": 11,
+              "names": "ALL, osteosarcoma",
+              "quote": "for acute lymphoblastic leukemia treatment, and 1.8% of children receiving 12 g/m2 for osteosarcoma treatment",
+              "kind": "clinical-text",
+              "note": "Epidemiology reports different exposures in these cancers; not a prescribing instruction."
+            },
+            {
+              "page": 14,
+              "names": "ALL, osteosarcoma",
+              "quote": "ALL and osteosarcoma studies",
+              "kind": "clinical-text",
+              "note": "These studies informed pharmacokinetic parameters; not a direct link to the AMGs."
+            }
+          ],
+          "url": "https://aria.stjude.org/assets/sc_methotrexate-related-nephrotoxicity-BhxsxEYE.pdf"
+        },
+        {
+          "file": "ARIA MTX Neph CPR 14 DEC 2026 ls.pdf",
+          "path": "Group B Topics/MTX-Related Toxicities/4. CPR/ARIA MTX Neph CPR 14 DEC 2026 ls.pdf",
+          "version": "1.6",
+          "date": "2026-10",
+          "source": "onedrive-pdf",
+          "note": "Names ALL and osteosarcoma in the body and explicitly refers readers back to both AMGs. Version and date shown here are the cover, not the working filename.",
+          "diseaseReferences": [
+            {
+              "page": 10,
+              "names": "ALL, osteosarcoma",
+              "quote": "for acute lymphoblastic leukemia treatment, and 1.8% of children receiving 12 g/m2 for osteosarcoma treatment",
+              "kind": "clinical-text",
+              "note": "Clinical background on incidence and exposure."
+            },
+            {
+              "page": 14,
+              "names": "ALL, osteosarcoma",
+              "quote": "ALL and osteosarcoma studies",
+              "kind": "clinical-text",
+              "note": "PK figure attribution."
+            },
+            {
+              "page": 17,
+              "names": "ALL, osteosarcoma",
+              "quote": "Acute Lymphoblastic Leukemia or Osteosarcoma Adapted Management Guideline",
+              "kind": "amg-backlink",
+              "note": "Explicit reverse referral to protocol-specific rescue dosing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Nutrition",
+      "group": "General",
+      "cprs": [
+        {
+          "file": "ARIA Supp Nutrition CPR v 1_2 5 MAY 2026 kb.pdf",
+          "path": "Group C Topics/Nutrition/4. CPR/ARIA Supp Nutrition CPR v 1_2 5 MAY 2026 kb.pdf",
+          "version": "1.2",
+          "date": "2026-05-05",
+          "source": "onedrive-pdf",
+          "note": "Names Ewing sarcoma and broader groups such as CNS tumors in risk assessment. A later v1.3 resolved-comments working DOCX also names Ewing sarcoma.",
+          "diseaseReferences": [
+            {
+              "page": 16,
+              "names": "Ewing sarcoma; central nervous system tumors (broader group)",
+              "quote": "Ewing sarcoma",
+              "kind": "clinical-text",
+              "note": "Risk assessment, not a disease-specific feeding protocol."
+            }
+          ]
+        },
+        {
+          "file": "ARIA Supp Nutrition CPR v1_3 Round 1 Survey Resolved Comments_December 2026 GB.docx",
+          "path": "Group C Topics/Nutrition/4. CPR/ARIA Supp Nutrition CPR v1_3 Round 1 Survey Resolved Comments_December 2026 GB.docx",
+          "version": "1.3",
+          "date": "2026-12",
+          "source": "onedrive-docx",
+          "note": "Working filename version/date; names Ewing sarcoma in clinical text, also found in the May PDF.",
+          "diseaseReferences": [
+            {
+              "paragraph": 569,
+              "names": "Ewing sarcoma",
+              "quote": "Ewing sarcoma",
+              "kind": "clinical-text",
+              "note": "Disease-specific risk group in the working document."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Pain",
+      "group": "General",
+      "cprs": [
+        {
+          "file": "sc_pain-Doz0fnQB.pdf",
+          "path": "library/sc_pain-Doz0fnQB.pdf",
+          "version": "1.6.1",
+          "date": "2026-01-12",
+          "source": "public",
+          "note": "No named cancer located in clinical text.",
+          "diseaseReferences": [],
+          "url": "https://aria.stjude.org/assets/sc_pain-Doz0fnQB.pdf"
+        },
+        {
+          "file": "ARIA Guide Pain CPR 2 JUN 2026 ls.pdf",
+          "path": "Group B Topics/Pain/4. CPR/ARIA Guide Pain CPR 2 JUN 2026 ls.pdf",
+          "version": "1.6.1",
+          "date": "2026-01-12",
+          "source": "onedrive-pdf",
+          "note": "Later-dated filename, same version and update date on cover. No named cancer located in clinical text.",
+          "diseaseReferences": []
+        }
+      ]
+    },
+    {
+      "topic": "Peripheral neuropathy",
+      "group": "General",
+      "cprs": []
+    },
+    {
+      "topic": "Radiation therapy complications",
+      "group": "General",
+      "cprs": []
+    },
+    {
+      "topic": "Chemotherapy-induced nausea and vomiting(CINV)",
+      "group": "Gastrointestinal",
+      "cprs": [
+        {
+          "file": "sc_chemotherapy-induced-nausea-and-vomiting-D0L1iJ5Z.pdf",
+          "path": "library/sc_chemotherapy-induced-nausea-and-vomiting-D0L1iJ5Z.pdf",
+          "version": "1.6.1",
+          "date": "2026-02",
+          "source": "public",
+          "note": "High-grade glioma is named in a case-series citation, not presented as disease-level guidance and not low-grade glioma.",
+          "diseaseReferences": [
+            {
+              "page": 13,
+              "names": "High-grade glioma",
+              "quote": "high-grade glioma treated with lomustine-a case series",
+              "kind": "reference-only",
+              "note": "Reference title only; not low-grade glioma or a general rule for glioma."
+            },
+            {
+              "page": 25,
+              "names": "High-grade glioma",
+              "quote": "high- grade glioma treated with lomustine-a case series",
+              "kind": "reference-only",
+              "note": "Reference title only; repeated in the bibliography."
+            }
+          ],
+          "url": "https://aria.stjude.org/assets/sc_chemotherapy-induced-nausea-and-vomiting-D0L1iJ5Z.pdf"
+        },
+        {
+          "file": "ARIA CINV CPR with EndNote 26MAR2026.pdf",
+          "path": "Group B Topics/CINV/ARIA CINV CPR with EndNote 26MAR2026.pdf",
+          "version": "1.6.1",
+          "date": "2026-02",
+          "source": "onedrive-pdf",
+          "note": "Later-dated filename, same version and update date on cover. High-grade glioma appears in references, not as diagnosis-level guidance.",
+          "diseaseReferences": [
+            {
+              "page": 13,
+              "names": "High-grade glioma",
+              "quote": "high-grade glioma treated with lomustine-a case series",
+              "kind": "reference-only",
+              "note": "Reference title only; not low-grade glioma."
+            },
+            {
+              "page": 25,
+              "names": "High-grade glioma",
+              "quote": "high- grade glioma treated with lomustine-a case series",
+              "kind": "reference-only",
+              "note": "Reference title only; repeated in the bibliography."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Constipation",
+      "group": "Gastrointestinal",
+      "cprs": []
+    },
+    {
+      "topic": "Diarrhea",
+      "group": "Gastrointestinal",
+      "cprs": []
+    },
+    {
+      "topic": "Drug-induced liver injury",
+      "group": "Gastrointestinal",
+      "cprs": []
+    },
+    {
+      "topic": "Mucositis",
+      "group": "Gastrointestinal",
+      "cprs": [
+        {
+          "file": "sc_mucositis-DvxKQ6pw.pdf",
+          "path": "library/sc_mucositis-DvxKQ6pw.pdf",
+          "version": "1.4.1",
+          "date": "2023-09",
+          "source": "public",
+          "note": "Acute leukemia appears in a reference title on p. 19, not as a named clinical recommendation.",
+          "diseaseReferences": [
+            {
+              "page": 19,
+              "names": "Acute leukemia",
+              "quote": "pediatric patients with acute leukemia",
+              "kind": "reference-only",
+              "note": "Reference title only."
+            }
+          ],
+          "url": "https://aria.stjude.org/assets/sc_mucositis-DvxKQ6pw.pdf"
+        },
+        {
+          "file": "ARIA Mucositis CPR v1.3 LW 15 DEC 2026.docx",
+          "path": "Group A Topics/Mucositis/4. CPR/ARIA Mucositis CPR v1.3 LW 15 DEC 2026.docx",
+          "version": "1.3",
+          "date": "2026-12-15",
+          "source": "onedrive-docx",
+          "note": "Working filename version/date; no named cancer found in clinical text.",
+          "diseaseReferences": []
+        }
+      ]
+    },
+    {
+      "topic": "Anemia",
+      "group": "Hematological",
+      "cprs": []
+    },
+    {
+      "topic": "Blood product transfusions",
+      "group": "Hematological",
+      "cprs": []
+    },
+    {
+      "topic": "Thrombocytopenia",
+      "group": "Hematological",
+      "cprs": []
+    },
+    {
+      "topic": "Thromboembolic events",
+      "group": "Hematological",
+      "cprs": [
+        {
+          "file": "ARIA Supportive Care TEE CPR v.1.2 Nov2026.pdf",
+          "path": "Group C Topics/Thromboembolic Events/3. Context/Round 1/ARIA Supportive Care TEE CPR v.1.2 Nov2026.pdf",
+          "version": "1.2",
+          "date": "2026-09",
+          "source": "onedrive-pdf",
+          "note": "Context-panel draft; several diagnoses are named in risk and management text. Do not expose as a public CPR link.",
+          "diseaseReferences": [
+            {
+              "page": 18,
+              "names": "APL, ALL, rhabdomyosarcoma, Ewing sarcoma, osteosarcoma",
+              "quote": "(rhabdomyosarcoma, Ewing, and osteosarcoma)",
+              "kind": "clinical-text",
+              "note": "Risk-factor table also names leukemia and lymphoma; named groups are not interchangeable with treatment indications."
+            },
+            {
+              "page": 18,
+              "names": "APL, ALL",
+              "quote": "Leukemia (higher risk): APL and ALL",
+              "kind": "clinical-text",
+              "note": "Separate disease risk row within the same table."
+            },
+            {
+              "page": 20,
+              "names": "Wilms tumor, hepatoblastoma, osteosarcoma",
+              "quote": "Wilms tumor and IVC clot, hepatoblastoma with thrombosis, or osteosarcoma and DVT",
+              "kind": "clinical-text",
+              "note": "Tumor-associated events in clinical recommendations."
+            },
+            {
+              "page": 26,
+              "names": "Hodgkin lymphoma",
+              "quote": "pediatric patients with solid tumors, including Hodgkin lymphoma",
+              "kind": "clinical-text",
+              "note": "Prophylaxis text; retain its recommendation and population limits in context."
+            },
+            {
+              "page": 26,
+              "names": "ALL",
+              "quote": "predicting ALL (Acute Lymphoblastic Leukemia) chemotherapy-associated VTE in children",
+              "kind": "clinical-text",
+              "note": "Names a disease-specific risk model."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "Oral care",
+      "group": "Ear, Nose, and Throat",
+      "cprs": []
+    },
+    {
+      "topic": "Ototoxicity",
+      "group": "Ear, Nose, and Throat",
+      "cprs": []
+    },
+    {
+      "topic": "Drug-induced nephrotoxicity",
+      "group": "Renal/Genitourinary",
+      "cprs": []
+    },
+    {
+      "topic": "Hemorrhagic cystitis",
+      "group": "Renal/Genitourinary",
+      "cprs": []
+    },
+    {
+      "topic": "Drug-induced encephalopathy",
+      "group": "Neurological",
+      "cprs": []
+    },
+    {
+      "topic": "Posterior fossa syndrome",
+      "group": "Neurological",
+      "cprs": []
+    },
+    {
+      "topic": "Posterior reversible encephalopathy syndrome (PRES)",
+      "group": "Neurological",
+      "cprs": []
+    },
+    {
+      "topic": "Drug-induced hyperglycemia",
+      "group": "Endocrine",
+      "cprs": []
+    },
+    {
+      "topic": "Fertility preservation",
+      "group": "Endocrine",
+      "cprs": []
+    },
+    {
+      "topic": "Hormone replacement therapy",
+      "group": "Endocrine",
+      "cprs": []
+    },
+    {
+      "topic": "Indications for stress-dose hormones",
+      "group": "Endocrine",
+      "cprs": []
+    },
+    {
+      "topic": "Syndrome of Inappropriate Anti-diuretic hormone (SIADH)",
+      "group": "Endocrine",
+      "cprs": []
+    },
+    {
+      "topic": "Cardiomyopathy",
+      "group": "Cardiovascular",
+      "cprs": []
+    },
+    {
+      "topic": "Pericardial effusion",
+      "group": "Cardiovascular",
+      "cprs": []
+    },
+    {
+      "topic": "Pleural effusion",
+      "group": "Respiratory",
+      "cprs": []
+    },
+    {
+      "topic": "Skin complications",
+      "group": "Skin",
+      "cprs": []
+    },
+    {
+      "topic": "Wound complications",
+      "group": "Skin",
+      "cprs": []
+    },
+    {
+      "topic": "Osteonecrosis",
+      "group": "Musculoskeletal",
+      "cprs": []
+    }
+  ]
+}

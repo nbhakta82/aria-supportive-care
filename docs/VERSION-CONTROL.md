@@ -1,0 +1,43 @@
+# Version control
+
+How several people change these pages at the same time without losing work, and how to go back. **GitHub holds the one approved version, called `main`.** Everybody works on a copy of their own (see [Working together](WORKING-TOGETHER.md)).
+
+```mermaid
+flowchart LR
+  A["main<br/>(approved)"] -->|start| B["a colleague's work folder"]
+  B -->|save| D["their branch on GitHub"]
+  D -->|finish| F{"Checks, preview file,<br/>approval"}
+  F -->|merge| A
+```
+
+## Versions
+
+Three things carry a version:
+
+| What | Where | Goes up when |
+|---|---|---|
+| The CPR a topic shows | `sources/<TOPIC>/cpr.json`, shown on the page | The topic team releases a new CPR |
+| A topic's pages | `pagesVersion` in `content/<TOPIC>/topic.json` | Its pages change |
+| The whole project (a **release**) | `package.json`, a git tag such as `v0.1.0`, [CHANGELOG](../CHANGELOG.md) | A set of topics is ready for review, dev or production |
+
+Topics are added one after another: each is one area, one pull request, then in the next release. ARIA's engineers take **releases, not `main`**.
+
+| Release number | Goes up when |
+|---|---|
+| First (1.0.0) | Something ARIA relies on changes: options, routes, identifiers, document format |
+| Second (0.2.0) | New topics or functions, or a recommendation changes |
+| Third (0.1.1) | Corrections that change nothing for patients |
+
+To make one: "Prepare release ___". The agent updates `CHANGELOG.md` and versions, rebuilds `preview/` with `npm run preview:file` (the only time `preview/` changes), and after approval sets the tag.
+
+## Going back
+
+| You want | Say to your agent |
+|---|---|
+| Undo what I have not saved | "Put this file back to my last save." |
+| Take back something merged | "Revert pull request number ___ and send it for approval." |
+| See how something was before | "Show me what this topic said at release ___." |
+
+## Never
+
+Never keep a work folder in OneDrive, iCloud, Dropbox, Documents or Desktop: they damage the history. On the present GitHub plan `main` of a private project cannot be locked: **nobody pushes to `main` directly**, and nobody merges past a red check.

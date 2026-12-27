@@ -1,0 +1,149 @@
+/*
+ * Styles of the supportive care pages, all inside .ag-sc. Colors, text sizes and weights are ARIA's
+ * (.github/aria-look.json, RULES.md R4; tests/design.test.js). Measures follow ARIA 6.3.0's Care Book.
+ */
+.ag-sc h1 { font-size: 2rem; }
+.ag-sc h2 { font-size: 1.4rem; }
+.ag-sc h3 { font-size: 1.2rem; }
+.ag-sc section { margin-bottom: 1.5rem; }
+.ag-sc-small { color: #5c636a; font-size: .9rem; }
+
+/* Landing page, as the survivorship one */
+.ag-sc-hero { margin: 1.5rem 0; padding: 2rem 1.5rem; border-radius: .5rem; background: #491367; color: #ffffff; text-align: center; }
+.ag-sc-hero h1 { color: #ffffff; font-weight: 800; }
+.ag-sc-hero p { margin: 0; font-size: 1.2rem; }
+.ag-sc-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.ag-sc-tile { display: flex; flex-direction: column; align-items: center; gap: .5rem; height: 100%; padding: 1.5rem 1rem; border: 2px solid #e3d5e9; border-radius: .5rem; background: #ffffff; color: #212529; text-align: center; text-decoration: none; box-shadow: 0 .2rem .4rem #00000026; }
+.ag-sc-tile:hover { border-color: #712d91; background: #f8f4fa; color: #212529; }
+.ag-sc-tile i { color: #712d91; font-size: 2.5rem; }
+.ag-sc-tile strong { color: #491367; font-size: 1.2rem; font-weight: 600; }
+.ag-sc-tile span { font-weight: 400; }
+.ag-sc-card { padding: 1.25rem 1.5rem; border-radius: .5rem; background: #ffffff; box-shadow: 0 .2rem .4rem #00000026; }
+.ag-sc-recent, .ag-sc-links { margin: 0; padding: 0; list-style: none; }
+.ag-sc-recent li, .ag-sc-links li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .75rem; padding: .4rem 0; border-bottom: 1px solid #e9ecef; }
+
+/* Topic list */
+.ag-sc-search { max-width: 24rem; margin-bottom: 1.5rem; }
+.ag-sc-list { padding-left: 1.6rem; }
+.ag-sc-list li { padding: .2rem 0; line-height: 1.8; list-style: square; }
+.ag-sc-list li::marker { color: #adb5bd; }
+.ag-sc-list a { font-weight: 600; text-decoration: none; }
+.ag-sc-list a:hover { text-decoration: underline; }
+.ag-sc-list i { font-size: .8rem; }
+.ag-sc-off { color: #5c636a; font-weight: 600; }
+.ag-sc-new { margin-left: .5rem; background: #712d91; font-weight: 600; }
+
+/* A topic */
+.ag-sc-title { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin-top: 1.5rem; }
+.ag-sc-title h1 { margin: 0; color: #343a40; }
+.ag-sc-updated { background: #4b7a2b; font-size: .9rem; font-weight: 600; white-space: normal; }
+.ag-sc-info { min-width: 2.5rem; min-height: 2.5rem; border: 0; background: none; color: #5c636a; font-size: 1.2rem; }
+.ag-flowchart-button { display: flex; gap: .5rem; margin-left: auto; }
+.ag-sc-status { margin: .25rem 0 1rem; padding-bottom: .75rem; border-bottom: 1px solid #ced4da; font-size: .9rem; }
+
+.ag-sc .ag-site-nav { margin-bottom: 1rem; border-radius: .25rem; background: #ffffff; box-shadow: 0 .2rem .4rem #00000026; }
+.ag-sc .ag-site-nav .nav-item + .nav-item { border-left: 1px solid #712d9133; }
+.ag-sc .ag-site-nav .nav-link { display: flex; align-items: center; justify-content: center; gap: .35rem; height: 100%; padding: 1rem .5rem; border-radius: 0; color: #712d91; font-weight: 600; }
+.ag-sc .ag-site-nav .nav-link:hover { background: #f8f4fa; }
+.ag-sc .ag-site-nav .nav-link.active { background: #e3d5e9; color: #491367; box-shadow: inset 0 -3px 0 #712d91; }
+.ag-sc .ag-site-nav .nav-item { position: relative; }
+.ag-sc .ag-site-nav .nav-link.active::after { content: ''; position: absolute; top: 100%; left: 50%; border: .5rem solid transparent; border-top-color: #e3d5e9; border-bottom: 0; transform: translateX(-50%); }
+
+.ag-sc .ag-content-wrap { display: flex; align-items: stretch; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.ag-sc .ag-sidebar { flex: 0 0 25%; align-self: flex-start; position: sticky; top: .5rem; padding: 1.5rem; border-radius: .25rem; }
+.ag-sc .ag-sidebar ul { margin: 0; padding: 0; list-style: none; }
+.ag-sc .ag-sidebar li { margin-bottom: .5rem; }
+.ag-sc .ag-sidebar a { display: block; padding: .25rem 0; color: #dee2e6; font-weight: 400; line-height: 1.4; text-decoration: none; }
+.ag-sc .ag-sidebar a:hover { color: #ffffff; text-decoration: underline; }
+.ag-sc .ag-sidebar a.active { color: #ffffff; font-weight: 600; }
+.ag-sc .ag-content-col { flex: 1; min-width: 0; }
+.ag-sc .ag-content { margin-bottom: 1rem; }
+.ag-sc .ag-content h2 { padding-bottom: .5rem; border-bottom: 2px solid #e3d5e9; }
+.ag-sc .ag-content h2:focus { outline: none; }
+.ag-sc-source { margin: 1rem 0 0; color: #5c636a; font-size: .9rem; }
+
+.ag-sc-rows ul ul, .ag-sc-rows ol ul { margin-top: .25rem; }
+.ag-sc-rows li { line-height: 1.8; }
+.ag-sc-rows ul, .ag-sc-rows ul ul { list-style: square; }
+.ag-sc-level { display: block; color: #5c636a; font-size: .9rem; }
+.ag-sc-rows h3 { margin-top: 1rem; }
+.ag-sc-rows sup { font-size: .8rem; }
+.ag-sc-footnote { margin-bottom: .25rem; color: #495057; font-size: .9rem; line-height: 1.5; }
+.ag-sc-table table { margin-bottom: .5rem; font-size: .9rem; }
+.ag-sc-table caption { caption-side: top; color: #212529; font-size: 1rem; font-weight: 600; }
+.ag-sc-table thead th { background: #e3d5e9; color: #212529; vertical-align: bottom; }
+.ag-sc-table tbody th { font-weight: 600; vertical-align: top; }
+.ag-sc-rows a, .ag-sc-links a { overflow-wrap: anywhere; }
+.ag-sc-nowrap { white-space: nowrap; }
+.ag-sc-table:focus-visible { outline: 3px solid #712d91; }
+.ag-sc-figure { margin: 1rem 0; }
+.ag-sc-figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border: 1px solid #ced4da; background: #ffffff; }
+.ag-sc-figure figcaption { color: #5c636a; font-size: .9rem; text-align: center; }
+.ag-sc-adapted { display: inline-block; width: 1.2rem; margin-right: .35rem; color: #712d91; vertical-align: -.2em; }
+.ag-sc-adapted svg { display: block; width: 100%; fill: currentColor; }
+
+.ag-sc-review { margin-bottom: 1rem; padding: .75rem 1rem; border: 2px solid #fac013; border-radius: .25rem; background: #fff6da; }
+.ag-sc-review p { margin: 0; color: #644d08; }
+.ag-sc-review ul { margin: 0; }
+.ag-sc-disclaimer { margin: 1.5rem 0; color: #495057; font-size: .9rem; font-style: italic; }
+
+/* The pathway: drawn 1222 units wide, as ARIA's four, and scaled to the page */
+.ag-sc .ag-flowchart-container { margin-bottom: 1.5rem; padding: 1rem; border-radius: .5rem; background: #ffffff; box-shadow: 0 .2rem .4rem #00000026; overflow-x: auto; }
+.ag-sc .ag-flowchart-container svg { display: block; width: 100%; height: auto; max-width: 100%; margin: 0 auto; }
+.ag-sc .ag-flowchart-container [data-opens] { cursor: pointer; }
+.ag-sc .ag-flowchart-container [data-opens]:hover rect:first-of-type { filter: brightness(.94); stroke-width: 3; }
+.ag-sc .ag-flowchart-container [data-opens]:focus { outline: none; }
+.ag-sc .ag-flowchart-container [data-opens]:focus-visible rect:first-of-type { stroke: #4871b7; stroke-width: 6; }
+/* On a phone the drawing keeps a readable size and is moved sideways inside its own box */
+@media (max-width: 767.98px) {
+  .ag-sc .ag-flowchart-container svg { width: 46rem; max-width: none; }
+}
+
+/* Map by cancer. Hidden words for screen readers must stay inside the scrolling box, or the page scrolls sideways */
+.ag-sc .table-responsive { position: relative; }
+.ag-sc-map th[scope='col'] { background: #e3d5e9; font-size: .9rem; vertical-align: bottom; }
+.ag-sc-map td { text-align: center; }
+.ag-sc-map { background: #ffffff; }
+.ag-sc-map-rows { margin: 0; padding: 0; list-style: none; }
+.ag-sc-map-rows li { padding: .75rem 0; border-bottom: 1px solid #e9ecef; }
+.ag-sc-map-rows h3 { margin-bottom: .25rem; font-size: 1rem; }
+.ag-sc-map-rows blockquote { margin: 0 0 .25rem; padding-left: .75rem; border-left: 3px solid #e3d5e9; font-size: .9rem; }
+
+/* Window */
+.ag-sc-window { width: min(800px, calc(100vw - 2rem)); max-height: calc(100vh - 2rem); padding: 0; border: 0; box-shadow: 0 .2rem .4rem #00000055; }
+.ag-sc-window::backdrop { background: #22112299; }
+.ag-sc-window__head, .ag-sc-window__foot { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem; }
+.ag-sc-window__head { border-bottom: 1px solid #dee2e6; }
+.ag-sc-window__head h2 { margin: 0; font-size: 1.2rem; }
+.ag-sc-window__foot { justify-content: flex-end; border-top: 1px solid #dee2e6; }
+.ag-sc-window__body { max-height: 65vh; padding: 1rem; overflow: auto; }
+.ag-sc-window summary { min-height: 2.5rem; font-weight: 600; cursor: pointer; }
+
+@media (max-width: 991.98px) {
+  .ag-sc .ag-sidebar { flex-basis: 30%; padding: 1rem; }
+}
+@media (max-width: 767.98px) {
+  .ag-sc .ag-content-wrap { flex-direction: column; }
+  .ag-sc .ag-sidebar { flex-basis: auto; }
+  .ag-sc .ag-sidebar li { margin: 0; }
+  .ag-sc .ag-sidebar a { padding: .6rem 0; }
+  .ag-flowchart-button { width: 100%; margin-left: 0; }
+  .ag-flowchart-button .btn { min-height: 2.5rem; flex: 1; display: flex; align-items: center; justify-content: center; }
+  .ag-sc .ag-site-nav .nav-item { flex: 1 0 33%; }
+  .ag-sc .ag-site-nav .nav-link { font-size: .9rem; }
+  .ag-sc .ag-site-nav .nav-link.active::after { display: none; }
+  .ag-sc .ag-sidebar { position: static; }
+  .ag-sc-links a { display: block; width: 100%; padding: .5rem 0; }
+  /* The map by cancer as one card for each cancer */
+  .ag-sc-map thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .ag-sc-map tr, .ag-sc-map th, .ag-sc-map td { display: block; }
+  .ag-sc-map tr { margin-bottom: 1rem; }
+  .ag-sc-map td { display: flex; justify-content: space-between; gap: 1rem; text-align: left; }
+  .ag-sc-map td::before { content: attr(data-label); }
+}
+@media print {
+  .ag-sc-window, .ag-sc .ag-sidebar { display: none; }
+  .ag-sc .ag-flowchart-container { box-shadow: none; }
+  .ag-sc .ag-flowchart-container svg { width: 100%; }
+  .ag-sc-table { overflow: visible; }
+}

@@ -1,0 +1,6 @@
+{
+ "comment": "Passages of the Word file that the check could not find in the PDF, each looked up on the page. 'blocks': block id to reason.",
+ "blocks": {
+  "b013": "Page 3. The PDF's text layer writes the letters 'ti' of this paragraph's font as 'Z' (collaboraZvely, CoordinaZng). The words are the same."
+ }
+}

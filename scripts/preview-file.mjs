@@ -1,0 +1,47 @@
+// The whole test site as one file that opens by double-click: preview/ARIA-supportive-care.html.
+// The repository is private, so there is no website; this is how people look at the pages.
+import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
+import { build } from 'vite'
+
+const work = '.cache/preview'
+const out = 'preview'
+
+process.env.VITE_FILES = './'
+await build({
+  logLevel: 'warn',
+  base: './',
+  build: {
+    outDir: work,
+    emptyOutDir: true,
+    assetsInlineLimit: 100_000_000,
+    cssCodeSplit: false,
+    modulePreload: false,
+    chunkSizeWarningLimit: 100_000,
+    rollupOptions: { output: { inlineDynamicImports: true } }
+  }
+})
+
+const data = (file, type) => `data:${type};base64,${readFileSync(file).toString('base64')}`
+const assets = readdirSync(`${work}/assets`)
+const only = (ending) => {
+  const found = assets.filter((f) => f.endsWith(ending))
+  if (found.length !== 1) throw new Error(`Expected one ${ending} file, found ${found.length}`)
+  return readFileSync(`${work}/assets/${found[0]}`, 'utf8')
+}
+
+const css = only('.css').replace(/url\((['"]?)[^)'"]*?(OpenSans-aria-\d+\.woff2)\1\)/g, (_, q, file) => `url(${data(`public/fonts/${file}`, 'font/woff2')})`)
+const js = only('.js').replace(/<\/(script)/gi, '<\\/$1')
+let html = readFileSync(`${work}/index.html`, 'utf8')
+  .replace(/<script[^>]*type="module"[^>]*><\/script>/, '')
+  .replace(/<link rel="stylesheet"[^>]*>/, () => `<style>${css}</style>`)
+  .replace(/<link rel="icon"[^>]*>/, () => `<link rel="icon" type="image/png" href="${data('public/favicon.ico', 'image/png')}">`)
+html = html.replace('</body>', () => `<script type="module">${js}</script>\n</body>`)
+
+const left = html.match(/(?:src|href)="\.?\/assets\/[^"]+"/)
+if (left) throw new Error(`The file still needs ${left[0]}`)
+
+mkdirSync(`${out}/cpr`, { recursive: true })
+writeFileSync(`${out}/ARIA-supportive-care.html`, html)
+for (const pdf of readdirSync('public/cpr')) copyFileSync(`public/cpr/${pdf}`, `${out}/cpr/${pdf}`)
+rmSync(work, { recursive: true, force: true })
+console.log(`${out}/ARIA-supportive-care.html written (${Math.round(html.length / 1024)} kB)`)

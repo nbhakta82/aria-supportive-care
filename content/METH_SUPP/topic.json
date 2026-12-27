@@ -1,0 +1,63 @@
+{
+ "comment": "The recipe of this topic: which parts of the CPR go to which tab and section. The words themselves come from sources/METH_SUPP/cpr.json and are never typed here. 'from' is a heading path of the CPR; a trailing / means only the words before the first subheading. Every part of the CPR must be used once, here or under 'about' or 'leftOut' (with a reason).",
+ "key": "METH_SUPP",
+ "slug": "methotrexate-related-nephrotoxicity",
+ "name": "Methotrexate-related nephrotoxicity",
+ "itemCode": null,
+ "stage": "pathway",
+ "review": {
+  "level": "global",
+  "note": "Content and context review complete (CPR 1.6). Pages built from the CPR; the pages themselves are not yet reviewed."
+ },
+ "pagesVersion": "0.1.0",
+ "reviewed": false,
+ "tabs": [
+  {
+   "code": "SUPP15",
+   "label": "Background",
+   "sections": [{"code": "OVERVIEW", "label": "Background and Definition(s)", "from": ["Background and Definition(s)"]}]
+  },
+  {
+   "code": "SUPP3",
+   "label": "Prevention & Prophylaxis",
+   "sections": [
+    {"code": "INDICATIONS", "label": "Indications for prophylaxis", "from": ["Prevention/Prophylaxis/", "Prevention/Prophylaxis > Indications for Prophylaxis"]},
+    {"code": "BEFORE", "label": "Prior to HDMTX infusion", "from": ["Prevention/Prophylaxis > Prophylaxis Regimens/", "Prevention/Prophylaxis > Prophylaxis Regimens > Prior to HDMTX Infusion"]},
+    {"code": "DURING", "label": "During HDMTX infusion", "from": ["Prevention/Prophylaxis > Prophylaxis Regimens > During HDMTX Infusion"]},
+    {"code": "AFTER", "label": "After HDMTX infusion", "from": ["Prevention/Prophylaxis > Prophylaxis Regimens > After HDMTX Infusion"]}
+   ]
+  },
+  {
+   "code": "SUPP2",
+   "label": "Diagnosis",
+   "sections": [
+    {"code": "DELAYED", "label": "Delayed methotrexate clearance", "from": ["Diagnosis/", "Diagnosis > Delayed Methotrexate Clearance"]},
+    {"code": "AKI", "label": "Acute kidney injury", "from": ["Diagnosis > Acute Kidney Injury"]}
+   ]
+  },
+  {
+   "code": "SUPP7",
+   "label": "Management",
+   "sections": [
+    {"code": "PRINCIPLES", "label": "General principles", "from": ["Management/", "Management > General Principles"]},
+    {"code": "GLUCARPIDASE", "label": "Glucarpidase", "from": ["Management > Glucarpidase"]},
+    {"code": "FOLINIC", "label": "Folinic acid rescue", "from": ["Management > Folinic acid Rescue"]},
+    {"code": "EXTRACORPOREAL", "label": "Extracorporeal treatments", "from": ["Management > Extracorporeal Treatments (Renal Replacement Therapy or Dialysis)"]}
+   ]
+  },
+  {
+   "code": "SUPP5",
+   "label": "Monitoring & Assessment",
+   "sections": [{"code": "MONITORING", "label": "Monitoring and Assessment", "from": ["Monitoring and Assessment"]}]
+  },
+  {
+   "code": "SUPP6",
+   "label": "Resources",
+   "sections": [{"code": "RESOURCES", "label": "Patient and Family Education", "from": ["Resources"]}]
+  }
+ ],
+ "about": {
+  "from": ["Preface", "Tall Man Lettering", "Abbreviations List", "Methodology", "How to use this Document", "Appendix I. Methodology", "A Word About the Global Partners"]
+ },
+ "leftOut": []
+}

@@ -1,0 +1,16 @@
+{
+  "comment": "The facts that differ between projects. 'checks': commands that must pass. 'preview': address of a preview; empty because the project is private and has no website (the preview file is an artifact of each pull request). 'visibility': private or public, as the lead decided. 'assistants': whose AI assistant has a GitHub account of its own; the tools then use that account.",
+  "project": "ARIA supportive care pages",
+  "repo": "nbhakta82/aria-supportive-care",
+  "lead": "nbhakta82",
+  "lead_name": "Nickhill",
+  "visibility": "private",
+  "assistants": {},
+  "checks": [
+    ["npm", "run", "check:content"],
+    ["npm", "test"],
+    ["npm", "run", "build"],
+    ["npm", "run", "build:lib"]
+  ],
+  "preview": ""
+}

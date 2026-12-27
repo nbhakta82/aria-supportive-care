@@ -1,0 +1,400 @@
+{
+ "comment": "The Care Book list of ARIA Guide: headings and order as read on the live site, 26 December 2026. \"onAria\" (clickable there) is inferred from the topics with a published CPR in the Library and the names seen in blue; the ARIA team should confirm it.",
+ "asOf": "26 December 2026",
+ "columns": [
+  [
+   {
+    "title": "Emergencies",
+    "lists": [
+     {
+      "title": "",
+      "items": [
+       {
+        "name": "Anaphylaxis",
+        "slug": "anaphylaxis",
+        "onAria": false
+       },
+       {
+        "name": "Disseminated intravascular coagulation",
+        "slug": "disseminated-intravascular-coagulation",
+        "onAria": true
+       },
+       {
+        "name": "Extravasation",
+        "slug": "extravasation",
+        "onAria": false
+       },
+       {
+        "name": "Fever and neutropenia",
+        "slug": "fever-and-neutropenia",
+        "onAria": true
+       },
+       {
+        "name": "Hyperleukocytosis",
+        "slug": "hyperleukocytosis",
+        "onAria": false
+       },
+       {
+        "name": "Increased intracranial pressure",
+        "slug": "increased-intracranial-pressure",
+        "onAria": false
+       },
+       {
+        "name": "Mediastinal mass",
+        "slug": "mediastinal-mass",
+        "onAria": false
+       },
+       {
+        "name": "Pancreatitis",
+        "slug": "pancreatitis",
+        "onAria": true
+       },
+       {
+        "name": "Seizures",
+        "slug": "seizures",
+        "onAria": false
+       },
+       {
+        "name": "Sepsis",
+        "slug": "sepsis",
+        "onAria": false
+       },
+       {
+        "name": "Spinal cord compression",
+        "slug": "spinal-cord-compression",
+        "onAria": false
+       },
+       {
+        "name": "Stroke",
+        "slug": "stroke",
+        "onAria": false
+       },
+       {
+        "name": "Tumor lysis syndrome",
+        "slug": "tumor-lysis-syndrome",
+        "onAria": true
+       },
+       {
+        "name": "Typhlitis",
+        "slug": "typhlitis",
+        "onAria": false
+       },
+       {
+        "name": "Veno-Occlusive Disease",
+        "slug": "veno-occlusive-disease",
+        "onAria": true
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Infection Related",
+    "lists": [
+     {
+      "title": "",
+      "items": [
+       {
+        "name": "Bacterial prophylaxis",
+        "slug": "bacterial-prophylaxis",
+        "onAria": false
+       },
+       {
+        "name": "Candidiasis",
+        "slug": "candidiasis",
+        "onAria": false
+       },
+       {
+        "name": "Catheter-related infection",
+        "slug": "catheter-related-infection",
+        "onAria": true
+       },
+       {
+        "name": "Clostridium difficile infection",
+        "slug": "clostridium-difficile-infection",
+        "onAria": false
+       },
+       {
+        "name": "Culture-positive bloodstream infections",
+        "slug": "culture-positive-bloodstream-infections",
+        "onAria": false
+       },
+       {
+        "name": "Fungal prophylaxis",
+        "slug": "fungal-prophylaxis",
+        "onAria": false
+       },
+       {
+        "name": "HIV infection",
+        "slug": "hiv-infection",
+        "onAria": false
+       },
+       {
+        "name": "Herpes simplex virus infection",
+        "slug": "herpes-simplex-virus-infection",
+        "onAria": false
+       },
+       {
+        "name": "Immunizations",
+        "slug": "immunizations",
+        "onAria": false
+       },
+       {
+        "name": "Parasitic infections",
+        "slug": "parasitic-infections",
+        "onAria": false
+       },
+       {
+        "name": "Pneumocystis Pneumonia (PJP or PCP)",
+        "slug": "pneumocystis-pneumonia-pjp-or-pcp",
+        "onAria": true
+       },
+       {
+        "name": "Respiratory viral infection",
+        "slug": "respiratory-viral-infection",
+        "onAria": false
+       },
+       {
+        "name": "Tuberculosis",
+        "slug": "tuberculosis",
+        "onAria": false
+       },
+       {
+        "name": "Varicella virus infection",
+        "slug": "varicella-virus-infection",
+        "onAria": false
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "title": "Treatment or Disease Related",
+    "lists": [
+     {
+      "title": "General",
+      "items": [
+       {
+        "name": "Hypertension",
+        "slug": "hypertension",
+        "onAria": false
+       },
+       {
+        "name": "Methotrexate-related nephrotoxicity",
+        "slug": "methotrexate-related-nephrotoxicity",
+        "onAria": true
+       },
+       {
+        "name": "Nutrition",
+        "slug": "nutrition",
+        "onAria": false
+       },
+       {
+        "name": "Pain",
+        "slug": "pain",
+        "onAria": true
+       },
+       {
+        "name": "Peripheral neuropathy",
+        "slug": "peripheral-neuropathy",
+        "onAria": false
+       },
+       {
+        "name": "Radiation therapy complications",
+        "slug": "radiation-therapy-complications",
+        "onAria": false
+       }
+      ]
+     },
+     {
+      "title": "Gastrointestinal",
+      "items": [
+       {
+        "name": "Chemotherapy-induced nausea and vomiting(CINV)",
+        "slug": "chemotherapy-induced-nausea-and-vomiting-cinv",
+        "onAria": true
+       },
+       {
+        "name": "Constipation",
+        "slug": "constipation",
+        "onAria": false
+       },
+       {
+        "name": "Diarrhea",
+        "slug": "diarrhea",
+        "onAria": false
+       },
+       {
+        "name": "Drug-induced liver injury",
+        "slug": "drug-induced-liver-injury",
+        "onAria": false
+       },
+       {
+        "name": "Mucositis",
+        "slug": "mucositis",
+        "onAria": true
+       }
+      ]
+     },
+     {
+      "title": "Hematological",
+      "items": [
+       {
+        "name": "Anemia",
+        "slug": "anemia",
+        "onAria": false
+       },
+       {
+        "name": "Blood product transfusions",
+        "slug": "blood-product-transfusions",
+        "onAria": false
+       },
+       {
+        "name": "Thrombocytopenia",
+        "slug": "thrombocytopenia",
+        "onAria": false
+       },
+       {
+        "name": "Thromboembolic events",
+        "slug": "thromboembolic-events",
+        "onAria": false
+       }
+      ]
+     },
+     {
+      "title": "Ear, Nose, and Throat",
+      "items": [
+       {
+        "name": "Oral care",
+        "slug": "oral-care",
+        "onAria": false
+       },
+       {
+        "name": "Ototoxicity",
+        "slug": "ototoxicity",
+        "onAria": false
+       }
+      ]
+     },
+     {
+      "title": "Renal/Genitourinary",
+      "items": [
+       {
+        "name": "Drug-induced nephrotoxicity",
+        "slug": "drug-induced-nephrotoxicity",
+        "onAria": false
+       },
+       {
+        "name": "Hemorrhagic cystitis",
+        "slug": "hemorrhagic-cystitis",
+        "onAria": false
+       }
+      ]
+     },
+     {
+      "title": "Neurological",
+      "items": [
+       {
+        "name": "Drug-induced encephalopathy",
+        "slug": "drug-induced-encephalopathy",
+        "onAria": false
+       },
+       {
+        "name": "Posterior fossa syndrome",
+        "slug": "posterior-fossa-syndrome",
+        "onAria": false
+       },
+       {
+        "name": "Posterior reversible encephalopathy syndrome (PRES)",
+        "slug": "posterior-reversible-encephalopathy-syndrome-pres",
+        "onAria": false
+       }
+      ]
+     },
+     {
+      "title": "Endocrine",
+      "items": [
+       {
+        "name": "Drug-induced hyperglycemia",
+        "slug": "drug-induced-hyperglycemia",
+        "onAria": false
+       },
+       {
+        "name": "Fertility preservation",
+        "slug": "fertility-preservation",
+        "onAria": false
+       },
+       {
+        "name": "Hormone replacement therapy",
+        "slug": "hormone-replacement-therapy",
+        "onAria": false
+       },
+       {
+        "name": "Indications for stress-dose hormones",
+        "slug": "indications-for-stress-dose-hormones",
+        "onAria": false
+       },
+       {
+        "name": "Syndrome of Inappropriate Anti-diuretic hormone (SIADH)",
+        "slug": "syndrome-of-inappropriate-anti-diuretic-hormone-siadh",
+        "onAria": false
+       }
+      ]
+     },
+     {
+      "title": "Cardiovascular",
+      "items": [
+       {
+        "name": "Cardiomyopathy",
+        "slug": "cardiomyopathy",
+        "onAria": false
+       },
+       {
+        "name": "Pericardial effusion",
+        "slug": "pericardial-effusion",
+        "onAria": false
+       }
+      ]
+     },
+     {
+      "title": "Respiratory",
+      "items": [
+       {
+        "name": "Pleural effusion",
+        "slug": "pleural-effusion",
+        "onAria": false
+       }
+      ]
+     },
+     {
+      "title": "Skin",
+      "items": [
+       {
+        "name": "Skin complications",
+        "slug": "skin-complications",
+        "onAria": false
+       },
+       {
+        "name": "Wound complications",
+        "slug": "wound-complications",
+        "onAria": false
+       }
+      ]
+     },
+     {
+      "title": "Musculoskeletal",
+      "items": [
+       {
+        "name": "Osteonecrosis",
+        "slug": "osteonecrosis",
+        "onAria": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "_id": "SUPPORTIVE_CARE_RESOURCES",
+ "supportive_care_resources_val": [
+  {
+   "itemCode": "METH_SUPP",
+   "resources": [
+    {
+     "subMenu": "SUPP6",
+     "sidebarCategory": "Patient and Family Education",
+     "sidebarCategoryCode": "RESOURCES",
+     "section": "Patient and Family Education",
+     "sectiondetails": [
+      {
+       "sNo": 1,
+       "blockId": "b214",
+       "page": 19,
+       "displayType": "PARAGRAPH",
+       "description": "**Patient Education (Links to Together)**",
+       "heading": 2
+      },
+      {
+       "sNo": 2,
+       "blockId": "b215",
+       "page": 19,
+       "displayType": "PARAGRAPH",
+       "description": "The [Together by St. Jude™](https://together.stjude.org/en-us) online resource, produced by St. Jude Children’s Research Hospital, provides families with trustworthy information about childhood cancer. Links provided are relevant to the specific recommendations for methotrexate-related nephrotoxicity."
+      },
+      {
+       "sNo": 3,
+       "blockId": "b216",
+       "page": 19,
+       "displayType": "PARAGRAPH",
+       "description": "[**Methotrexate**](https://together.stjude.org/en-us/treatment-tests-procedures/medicines-list/methotrexate.html)"
+      },
+      {
+       "sNo": 4,
+       "blockId": "b217",
+       "page": 19,
+       "displayType": "PARAGRAPH",
+       "description": "[**Folinic acid**](https://together.stjude.org/en-us/treatment-tests-procedures/medicines-list/leucovorin.html)"
+      },
+      {
+       "sNo": 5,
+       "blockId": "b218",
+       "page": 19,
+       "displayType": "PARAGRAPH",
+       "description": "[**Therapeutic Drug Monitoring**](https://together.stjude.org/en-us/medical-care/medication-management/therapeutic-drug-monitoring.html)"
+      },
+      {
+       "sNo": 6,
+       "blockId": "b219",
+       "page": 19,
+       "displayType": "PARAGRAPH",
+       "description": "**Additional Resources**",
+       "heading": 2
+      },
+      {
+       "sNo": 7,
+       "blockId": "b220",
+       "page": 19,
+       "displayType": "PARAGRAPH",
+       "description": "[**MTXPK tool**](https://mtxpk.org)"
+      },
+      {
+       "sNo": 8,
+       "blockId": "b221",
+       "page": 19,
+       "displayType": "PARAGRAPH",
+       "description": "[**High Dose MTX Exposure Prediction Tool**](https://www.stjude.org/research/why-st-jude/shared-resources/pharmacokinetics-shared-resource/high-dose-mtx-exposure-prediction.html)"
+      }
+     ]
+    },
+    {
+     "subMenu": "SUPP6",
+     "sidebarCategory": "References",
+     "sidebarCategoryCode": "REFERENCES",
+     "section": "References",
+     "sectiondetails": [
+      {
+       "sNo": 1,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "US Food and Drug Administration, Institute for Safe Medication Practices. FDA and ISMP Lists of Look-Alike Drug Names with Recommended Tall Man Letters. 2023. https://home.ecri.org/blogs/ismp-resources/look-alike-drug-names-with-recommended-tall-man-mixed-case-letters",
+       "level": "N/A"
+      },
+      {
+       "sNo": 2,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Ramsey LB, Balis FM, O'Brien MM, et al. Consensus guideline for use of glucarpidase in patients with high-dose methotrexate induced acute kidney injury and delayed methotrexate clearance. Oncologist. Jan 2018;23(1):52-61. doi:10.1634/theoncologist.2017-0243",
+       "level": "Level 4"
+      },
+      {
+       "sNo": 3,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Children’s Oncology Group. A Phase 3 Randomized Trial of Inotuzumab Ozogamicin (NSC#: 772518) for Newly Diagnosed High-Risk B-ALL; Risk-Adapted Post-Induction Therapy for High-Risk B-ALL, Mixed Phenotype Acute Leukemia, and Disseminated B-LLy. ClinicalTrials.gov identifier: NCT03959085. Updated April 22, 2024. Accessed May 30, 2024. https://clinicaltrials.gov/study/NCT03959085",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 4,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Children’s Oncology Group. A Randomized Trial of the European and American Osteosarcoma Study Group to Optimize Treatment Strategies for Resectable Osteosarcoma Based on Histological Response to Pre-Operative Chemotherapy. Accessed May 30, 2024.",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 5,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Children’s Cancer and Leukaemia Group. UK Acute Lymphoblastic Leukaemia (UKALL) 2019 Interim Guidelines. Version 1.1 ed2019. p. 1-106.",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 6,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Khera S, Mahajan D, Barbind K, Dhingra S. Impact of pre-hydration duration on high-dose methotrexate induced nephrotoxicity in childhood acute lymphoblastic leukaemia in resource constraint centers: a randomized crossover study. Cancer Chemother Pharmacol. Apr 2023;91(4):331-336. doi:10.1007/s00280-023-04525-8",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 7,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "St. Jude Children’s Research Hospital. Methotrexate Guidelines. 2022.",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 8,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Watts CS, Sciasci JN, Pauley JL, et al. Prophylactic trimethoprim-sulfamethoxazole does not affect pharmacokinetics or pharmacodynamics of methotrexate. J Pediatr Hematol Oncol. Aug 2016;38(6):449-452. doi:10.1097/MPH.0000000000000606",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 9,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Perkins RS, Davis A, Campagne O, Owens TS, Stewart CF. CNS penetration of methotrexate and its metabolite 7-hydroxymethotrexate in mice bearing orthotopic Group 3 medulloblastoma tumors and model-based simulations for children. Drug Metab Pharmacokinet. Feb 2023;48:100471. doi:10.1016/j.dmpk.2022.100471",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 10,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Borsi JD, Moe PJ. A comparative study on the pharmacokinetics of methotrexate in a dose range of 0.5 g to 33.6 g/m2 in children with acute lymphoblastic leukemia. Cancer. Jul 1 1987;60(1):5-13. doi:10.1002/1097-0142(19870701)60:1<5::aid-cncr2820600103>3.0.co;2-d",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 11,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Lippens RJ, Winograd B. Methotrexate concentration levels in the cerebrospinal fluid during high-dose methotrexate infusions: an unreliable prediction. Pediatr Hematol Oncol. 1988;5(2):115-24. doi:10.3109/08880018809031261",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 12,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Khera S, Kapoor R, Pramanik SK. Solitary serum methotrexate level 36 hours post high-dose methotrexate: A safe, efficacious, and cost-effective strategy to monitor methotrexate toxicities in childhood leukemia in resource-limited centers. Pediatr Blood Cancer. 2020;67(7):e28387. doi:10.1002/pbc.28387",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 13,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Vaishnavi K, Bansal D, Trehan A, Jain R, Attri SV. Improving the safety of high-dose methotrexate for children with hematologic cancers in settings without access to MTX levels using extended hydration and additional leucovorin. Pediatr Blood Cancer. 2018;65(12):e27241. doi:10.1002/pbc.27241",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 14,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Widemann BC, Sung E, Anderson L, et al. Pharmacokinetics and metabolism of the methotrexate metabolite 2, 4-diamino-N(10)-methylpteroic acid. J Pharmacol Exp Ther. Sep 2000;294(3):894-901.",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 15,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Barzilai-Birenboim S, Arad-Cohen N, Bardi E, et al. Successful re-exposure to high-dose methotrexate after severely delayed methotrexate elimination and renal toxicity in children with acute lymphoblastic leukemia. Haematologica. Aug 1 2026;111(8):2598-2608. doi:10.3324/haematol.2025.300277",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 16,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Taylor ZL, Mizuno T, Punt NC, et al. MTXPK.org: a clinical decision support tool evaluating high-dose methotrexate pharmacokinetics to inform post-infusion care and use of glucarpidase. Clin Pharmacol Ther. Sep 2020;108(3):635-643. doi:10.1002/cpt.1957",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 17,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Taylor ZL, Miller TP, Poweleit EA, et al. Clinical covariates that improve the description of high dose methotrexate pharmacokinetics in a diverse population to inform MTXPK.org. Clin Transl Sci. Nov 2023;16(11):2130-2143. doi:10.1111/cts.13600",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 18,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Scott JR, Zhou Y, Cheng C, et al. Comparable efficacy with varying dosages of glucarpidase in pediatric oncology patients. Pediatr Blood Cancer. Sep 2015;62(9):1518-22. doi:10.1002/pbc.25395",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 19,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Heuschkel S, Kretschmann T, Teipel R, et al. Half-dose glucarpidase as efficient rescue for toxic methotrexate levels in patients with acute kidney injury. Cancer Chemother Pharmacol. Jan 2022;89(1):41-48. doi:10.1007/s00280-021-04361-8",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 20,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Schaff LR, Lobbous M, Carlow D, et al. Routine use of low-dose glucarpidase following high-dose methotrexate in adult patients with CNS lymphoma: an open-label, multi-center phase I study. BMC Cancer. Jan 13 2022;22(1):60. doi:10.1186/s12885-021-09164-x",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 21,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Wahlestedt M, Hansson K, Bill A, Isaksson A, Heldrup J, Pronk CJ. Glucarpidase efficacy in mitigating methotrexate toxicity is unaffected by concurrent administration of folinic acid. Cancer Chemother Pharmacol. May 8 2026;96(1)doi:10.1007/s00280-026-04880-2",
+       "level": "Level 5 (Not a CPG)"
+      },
+      {
+       "sNo": 22,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Ghannoum M, Roberts DM, Goldfarb DS, et al. Extracorporeal treatment for methotrexate poisoning: systematic review and recommendations from the EXTRIP workgroup. Clin J Am Soc Nephrol. Apr 2022;17(4):602-622. doi:10.2215/CJN.08030621",
+       "level": "Level 1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

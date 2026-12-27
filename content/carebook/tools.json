@@ -1,0 +1,29 @@
+{
+ "comment": "Calculators and links shown under Tools and resources. ARIA's care tools need an ARIA sign-in. Every address was checked on 26 December 2026.",
+ "groups": [
+  {
+   "title": "Calculators on ARIA Guide",
+   "note": "These open the live ARIA Guide and need a sign-in.",
+   "items": [
+    {"name": "Anti-infective dosing tool", "url": "https://aria.stjude.org/care-tools/anti-infective-dosing-tool", "about": "Used with fever and neutropenia."},
+    {"name": "Emetogenicity risk assessment", "url": "https://aria.stjude.org/care-tools/emetogenicity-risk-assessment", "about": "Used with chemotherapy-induced nausea and vomiting."},
+    {"name": "Maintenance fluids calculation", "url": "https://aria.stjude.org/care-tools/maintenance-fluids-calculations", "about": "Used with tumor lysis syndrome."}
+   ]
+  },
+  {
+   "title": "High-dose methotrexate",
+   "items": [
+    {"name": "MTXPK", "url": "https://mtxpk.org/", "about": "Concentration over time for one patient; identifies delayed elimination."},
+    {"name": "High Dose MTX Exposure Prediction", "url": "https://www.stjude.org/research/why-st-jude/shared-resources/pharmacokinetics-shared-resource/high-dose-mtx-exposure-prediction.html", "about": "Expected plasma concentrations for a regimen."}
+   ]
+  },
+  {
+   "title": "For families (Together by St. Jude)",
+   "items": [
+    {"name": "Methotrexate", "url": "https://together.stjude.org/en-us/treatment-tests-procedures/medicines-list/methotrexate.html"},
+    {"name": "Leucovorin (folinic acid)", "url": "https://together.stjude.org/en-us/treatment-tests-procedures/medicines-list/leucovorin.html"},
+    {"name": "Therapeutic drug monitoring", "url": "https://together.stjude.org/en-us/medical-care/medication-management/therapeutic-drug-monitoring.html"}
+   ]
+  }
+ ]
+}

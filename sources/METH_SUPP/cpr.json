@@ -1,0 +1,2195 @@
+{
+ "meta": {
+  "title": "Methotrexate-Related Nephrotoxicity in Children with Cancer",
+  "version": "1.6",
+  "updated": "October 2026"
+ },
+ "blocks": [
+  {
+   "kind": "h1",
+   "text": "Preface",
+   "section": "Preface",
+   "id": "b001",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "**Comprehensive Management Guidelines for Childhood Cancer; Developing a Global Platform for Resource Adapted Child Cancer Treatment and Care.** The Adapted Resource and Implementation Application (ARIA) Guide collaboration between St. Jude Global and the International Society of Paediatric Oncology (SIOP) began in early 2020 and arose from a shared goal to close the global child cancer survival gap by providing trustworthy, safe, and effective guidance for the management of cancer in children, wherever they may live. The ARIA Guide addresses this need by developing practical and comprehensive childhood cancer management guidelines hosted on a free, intuitive web portal at: ARIAguide.org.",
+   "section": "Preface",
+   "id": "b002",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "In partnership with the leadership of the Paediatric Radiation Oncology Society (PROS), Childhood Cancer International (CCI), and the International Society of Paediatric Surgical Oncology (IPSO), the ARIA Guide team also works with representatives from many international collaborative groups to develop detailed resource-adapted management guidelines for all major childhood cancers.",
+   "section": "Preface",
+   "id": "b003",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "Each guideline aims to support healthcare teams in safely providing palliative care, supportive care, and survivorship care. With the shared interest of St. Jude, SIOP, CCI, IPSO, and PROS in closing the global childhood cancer survival gap and to meet the goals of the WHO (World Health Organization) Global Initiative for Childhood Cancer, the ARIA Guide collaboration represents a major global commitment to support the decision making and cancer care of healthcare providers worldwide.",
+   "section": "Preface",
+   "id": "b004",
+   "page": 2
+  },
+  {
+   "kind": "h2",
+   "text": "About the ARIA Guide: Adapted Resource and Implementation Application",
+   "section": "Preface",
+   "id": "b005",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "The ARIA Guide is both a global evidence-based guideline collaboration and a web-based clinical tool. Using an innovative methodology, each CPR integrates the available evidence-base with structured expert consensus to address knowledge gaps. When used appropriately, the ARIA Guide provides the best available supportive care for any child with cancer.",
+   "section": "Preface",
+   "id": "b006",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "The intent of this guideline is to decrease mortality, increase survival, and enhance the quality of life for children, adolescents, and young adults diagnosed with cancer, wherever they may live.",
+   "section": "Preface",
+   "id": "b007",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "**Equity Statement**",
+   "section": "Preface",
+   "id": "b008",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "This work implicitly considers the impact of recommended interventions on equity and human rights as treatment recommendations are developed to ensure that every child has a relevant treatment option based on local available resources available. All recommendations are feasible, equitable, accessible and will be made freely available to any qualified health-care provider who meets the [terms of use and medical disclaimer](https://aria.stjude.org/terms-of-use) as disclosed on the ARIA Guide web portal.",
+   "section": "Preface",
+   "id": "b009",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "**A Message from the ARIA Guide Co-Directors**",
+   "section": "Preface",
+   "id": "b010",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "This supportive care guideline directs the management of methotrexate-related nephrotoxicity in children across all resource settings. It was developed by a globally representative panel of healthcare professionals with relevant subject matter expertise and multidisciplinary perspectives. Where possible, contributors include representatives from collaborative groups that have published relevant clinical practice guidelines.",
+   "section": "Preface",
+   "id": "b011",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "The ARIA Guide CPR development follows the processes and procedures established by the ARIA Guide Coordinating Center and the ARIA Guide Steering Committee, who represent the global partners: St. Jude Children’s Research Hospital, the International Society of Paediatric Oncology (SIOP), the Paediatric Radiation Oncology Society (PROS), Childhood Cancer International (CCI), and the International Society of Paediatric Surgical Oncology (IPSO). Details regarding the ARIA Guide methodology are available in the Methodology section of this document and Appendix I.",
+   "section": "Preface",
+   "id": "b012",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "This guideline was collaboratively developed by the ARIA Guide Coordinating Center, ARIA Guide Supportive Care team, and CPR‑specific panel collaborated under the guidance of the ARIA Guide Steering Committee.",
+   "section": "Preface",
+   "id": "b013"
+  },
+  {
+   "kind": "p",
+   "text": "On behalf of the ARIA Guide Steering Committee and ARIA Guide Coordinating Center, we wish to acknowledge and thank all who participated in this global effort to benefit children around the world.",
+   "section": "Preface",
+   "id": "b014",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "**Nickhill Bhakta (USA) Michael Sullivan (Australia)**",
+   "section": "Preface",
+   "id": "b015",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "ARIA Guide Co-Director ARIA Guide Co-Director",
+   "section": "Preface",
+   "id": "b016",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "St. Jude Global Representative International Society of Paediatric Oncology",
+   "section": "Preface",
+   "id": "b017",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "(SIOP) Representative",
+   "section": "Preface",
+   "id": "b018",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "**The ARIA Guide Supportive Care Team**",
+   "section": "Preface",
+   "id": "b019",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "Sheena Mukkada, Liz Sniderman, Ambuj Kumar, Tea Reljic, Lauren Wiest, and Gina Bright",
+   "section": "Preface",
+   "id": "b020",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "**How to Get Involved**",
+   "section": "Preface",
+   "id": "b021",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "To be a part of the ARIA Guide mission and assist with content development and review, please contact your regional SIOP structures or your organization’s management structure. Visit us at: [ARIAguide.org](https://aria.stjude.org/)",
+   "section": "Preface",
+   "id": "b022",
+   "page": 3
+  },
+  {
+   "kind": "h1",
+   "text": "Tall Man Lettering",
+   "section": "Tall Man Lettering",
+   "id": "b023",
+   "page": 7
+  },
+  {
+   "kind": "p",
+   "text": "This clinical practice recommendations document has incorporated the use of mixed-case lettering to distinguish look-alike medication names for safety purposes.^[1]^",
+   "section": "Tall Man Lettering",
+   "id": "b024",
+   "page": 8
+  },
+  {
+   "kind": "h1",
+   "text": "Abbreviations List",
+   "section": "Abbreviations List",
+   "id": "b025",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "AKI Acute kidney injury",
+   "section": "Abbreviations List",
+   "id": "b026",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "ALL Acute lymphoblastic leukemia",
+   "section": "Abbreviations List",
+   "id": "b027",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "BSA Body surface area",
+   "section": "Abbreviations List",
+   "id": "b028",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "DAMPA 2,4-diamino-N10-methylpteroic Acid (methotrexate metabolite)",
+   "section": "Abbreviations List",
+   "id": "b029",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "g Gram(s)",
+   "section": "Abbreviations List",
+   "id": "b030",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "GFR Glomerular filtration rate",
+   "section": "Abbreviations List",
+   "id": "b031",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "HDMTX High-dose methotrexate",
+   "section": "Abbreviations List",
+   "id": "b032",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "HPLC High-performance liquid chromatography",
+   "section": "Abbreviations List",
+   "id": "b033",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "IV Intravenously",
+   "section": "Abbreviations List",
+   "id": "b034",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "kg Kilograms",
+   "section": "Abbreviations List",
+   "id": "b035",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "mEq Milliequivalents",
+   "section": "Abbreviations List",
+   "id": "b036",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "mg Milligram(s)",
+   "section": "Abbreviations List",
+   "id": "b037",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "µM Micromolar",
+   "section": "Abbreviations List",
+   "id": "b038",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "µmol Micromole(s)",
+   "section": "Abbreviations List",
+   "id": "b039",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "MTX Methotrexate",
+   "section": "Abbreviations List",
+   "id": "b040",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "NSAIDs Non-steroidal anti-inflammatory drugs",
+   "section": "Abbreviations List",
+   "id": "b041",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "pH Power of hydrogen",
+   "section": "Abbreviations List",
+   "id": "b042",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "PK Pharmacokinetics",
+   "section": "Abbreviations List",
+   "id": "b043",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "PPI Proton pump inhibitor",
+   "section": "Abbreviations List",
+   "id": "b044",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "sCr Serum creatinine clearance",
+   "section": "Abbreviations List",
+   "id": "b045",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "TKI Tyrosine kinase inhibitor",
+   "section": "Abbreviations List",
+   "id": "b046",
+   "page": 8
+  },
+  {
+   "kind": "h1",
+   "text": "Methodology",
+   "section": "Methodology",
+   "id": "b047",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "The recommendations developed and provided through each ARIA Guide CPR are a result of the unique ARIA Guide methodology: a rigorous evidence-based and consensus-based multi-faceted process. This process involves a core multidisciplinary, CPR-specific panel and a larger Global Reviewer Group. These experts represent all World Health Organization regions and World Bank country income classifications.",
+   "section": "Methodology",
+   "id": "b048",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "The ARIA Guide methodology centers on iterative reviews of content developed—followed by global context review—to verify safety and appropriately adapted recommendations.",
+   "section": "Methodology",
+   "id": "b049",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "The methodology for creating ARIA Guide supportive care guidelines involves:",
+   "section": "Methodology",
+   "id": "b050",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "**Systematic search and critical appraisal of existing guidelines:** Includes conducting a systematic search for clinical practice guidelines using consistent search terms, study selection by a trained global reviewer group, and critical appraisal using AGREE II.",
+   "section": "Methodology",
+   "id": "b051",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "**Content review:** Subject matter experts on the topic of interest review topic for accuracy, comprehensiveness, clarity, and applicability.",
+   "section": "Methodology",
+   "id": "b052",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "**Consensus for Adoption/Adaptation:** A panel of clinicians from variably resourced and geographically diverse settings review recommendations for feasibility and determine adaptations necessary to facilitate implementation. Review for over adaptation and safety is incorporated into content and context review. This symbol next to a recommendation indicates that it has been adapted:",
+   "adapted": true,
+   "section": "Methodology",
+   "id": "b053",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "**Dissemination:** As a final step, recommendations are provided through the free ARIA Guide web portal and shared across community platforms.",
+   "section": "Methodology",
+   "id": "b054",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "See Appendix I for hierarchy of clinical practice guidelines and methodology details.",
+   "section": "Methodology",
+   "id": "b055",
+   "page": 9
+  },
+  {
+   "kind": "h1",
+   "text": "How to use this Document",
+   "section": "How to use this Document",
+   "id": "b056",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "In this document, there are three (3) levels of recommendations:",
+   "section": "How to use this Document",
+   "id": "b057",
+   "page": 9
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Evidence-based guideline-derived recommendations: Recommendations adopted/adapted from a clinical practice guideline with a systematic review and a structured and explicit link between evidence and recommendations.",
+   "ordered": true,
+   "section": "How to use this Document",
+   "id": "b058",
+   "page": 9
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Evidence-informed recommendations: Recommendations based on evidence from primary studies and derived using consensus by a panel of content experts.",
+   "ordered": true,
+   "section": "How to use this Document",
+   "id": "b059",
+   "page": 9
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Good practice statements: Recommendations based on consensus of content experts in absence of definitive evidence from the literature.",
+   "ordered": true,
+   "section": "How to use this Document",
+   "id": "b060",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "Evidence-based and evidence-informed recommendations (Levels 1 and 2) are accompanied by references; please refer to the References list and Appendix I (Hierarchy of Clinical Practice Guidelines) for more information. Recommendations without an accompanying reference should be considered good practice statements.",
+   "section": "How to use this Document",
+   "id": "b061",
+   "page": 9
+  },
+  {
+   "kind": "h1",
+   "text": "Background and Definition(s)",
+   "section": "Background and Definition(s)",
+   "id": "b062",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "Severe and life-threatening toxicities can occur with prolonged exposure to high concentrations of methotrexate (MTX). To prevent nephrotoxicity and delays in renal elimination, high-dose methotrexate (HDMTX; doses >500 mg/m^2^ infused over 2-36 hours)^[2]^ requires supportive care interventions.",
+   "section": "Background and Definition(s)",
+   "id": "b063",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "This guideline covers the prevention, diagnosis, and management of nephrotoxicity in patients receiving high-dose methotrexate. Recommendations for other methotrexate-related toxicities can be found in the ARIA Guide Clinical Recommendations for mucositis, nausea and vomiting, and future topics (myelosuppression [anemia and thrombocytopenia], dermatologic toxicity, hepatotoxicity, and neurotoxicity).",
+   "section": "Background and Definition(s)",
+   "id": "b064",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "**HDMTX-induced acute kidney injury (AKI)** occurs during or shortly after the end of the infusion. It is commonly defined by >50% increase in serum creatinine (sCr).",
+   "section": "Background and Definition(s)",
+   "id": "b065",
+   "page": 10
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "This has been seen in 0.5%-1% of children receiving 5 g/m^2^ for acute lymphoblastic leukemia treatment, and 1.8% of children receiving 12 g/m^2^ for osteosarcoma treatment.^[2]^",
+   "section": "Background and Definition(s)",
+   "id": "b066",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "Additional potential indicators of HDMTX-induced AKI include:",
+   "section": "Background and Definition(s)",
+   "id": "b067",
+   "page": 10
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Decreased urine output or anuresis",
+   "section": "Background and Definition(s)",
+   "id": "b068",
+   "page": 10
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "MTX concentration of >120 µM at 24 hours after the start of infusion.",
+   "section": "Background and Definition(s)",
+   "id": "b069",
+   "page": 10
+  },
+  {
+   "kind": "h1",
+   "text": "Prevention/Prophylaxis",
+   "section": "Prevention/Prophylaxis",
+   "id": "b070",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "The following are general recommendations based on multiple childhood cancer consortium protocols. **When available, follow disease-specific treatment protocol guidelines over these recommendations.**",
+   "section": "Prevention/Prophylaxis",
+   "id": "b071",
+   "page": 10
+  },
+  {
+   "kind": "h2",
+   "text": "Indications for Prophylaxis",
+   "section": "Prevention/Prophylaxis",
+   "id": "b072",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "Use supportive care measures to prevent AKI in all patients receiving HDMTX.^[2]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b073",
+   "page": 10
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "These measures include urine alkalinization and monitoring of urine pH, hyperhydration (see Table 1), serial monitoring of renal function, serial monitoring of methotrexate concentrations, and adequate folinic acid rescue.^[2]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b074",
+   "page": 10
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consult with an experienced oncologist, nephrologist, or clinical pharmacist familiar with managing patients treated with HDMTX infusion for patients with prior HDMTX-induced AKI or GFR <75 mL/min/1.73 m^2^ (measured or estimated).^[2]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b075",
+   "page": 10
+  },
+  {
+   "kind": "h2",
+   "text": "Prophylaxis Regimens",
+   "section": "Prevention/Prophylaxis",
+   "id": "b076",
+   "page": 10
+  },
+  {
+   "kind": "h3",
+   "text": "Prior to HDMTX Infusion",
+   "section": "Prevention/Prophylaxis",
+   "id": "b077",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "Perform the following baseline assessments prior to HDMTX to ensure the patient is clinically well:",
+   "section": "Prevention/Prophylaxis",
+   "id": "b078",
+   "page": 10
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Physical examination for mucositis, jaundice, pleural effusions",
+   "section": "Prevention/Prophylaxis",
+   "id": "b079",
+   "page": 10
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Laboratory assessments: full blood count, renal function, and liver function",
+   "section": "Prevention/Prophylaxis",
+   "id": "b080",
+   "page": 10
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Review medications to ensure no interacting medications are used (eg, non-steroidal anti-inflammatories, proton pump inhibitors).",
+   "section": "Prevention/Prophylaxis",
+   "id": "b081",
+   "page": 10
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Ensure central venous access is available (or two peripheral lines, when possible).",
+   "section": "Prevention/Prophylaxis",
+   "id": "b082",
+   "page": 10
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Ensure the following facilities are available prior to administering HDMTX:",
+   "section": "Prevention/Prophylaxis",
+   "id": "b083",
+   "page": 11
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Well-trained staff for chemotherapy administration and monitoring",
+   "section": "Prevention/Prophylaxis",
+   "id": "b084",
+   "page": 11
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "An inpatient bed",
+   "section": "Prevention/Prophylaxis",
+   "id": "b085",
+   "page": 11
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "MTX concentration monitoring",
+   "section": "Prevention/Prophylaxis",
+   "id": "b086",
+   "page": 11
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "IV infusion pumps",
+   "section": "Prevention/Prophylaxis",
+   "id": "b087",
+   "page": 11
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Folinic acid",
+   "section": "Prevention/Prophylaxis",
+   "id": "b088",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "Use IV hydration and alkalinization to achieve urine pH ≥7 and specific gravity ≤1.010 prior to the start of the MTX infusion.^[2]^ See Table 1 for recommendations on pre-HDMTX hydration.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b089",
+   "page": 11
+  },
+  {
+   "kind": "caption",
+   "text": "Table 1. Pre-HDMTX Hydration",
+   "section": "Prevention/Prophylaxis",
+   "id": "b090",
+   "page": 11
+  },
+  {
+   "kind": "table",
+   "rows": [
+    [
+     {
+      "text": "Timing^[3,4,5,6]^"
+     },
+     {
+      "text": "Start fluids at least 4-6 hours prior to HDMTX administration.\nHydration exceeding 6 hours has not shown to be of additional benefit^[6]^"
+     }
+    ],
+    [
+     {
+      "text": "Rate"
+     },
+     {
+      "text": "125 mL/m^2^/hour^[3,4,5]^\n(200 mL/m^2^/hour has been recommended for doses of MTX ≥12 g/m^2^)^[4]^"
+     }
+    ],
+    [
+     {
+      "text": "Fluid^[3,4,5]^"
+     },
+     {
+      "text": "Dextrose (in 5% water) + 40-60 mEq/L alkalinizing agent + 10-20 mEq potassium chloride/L\nAlkalinizing agents: sodium bicarbonate or sodium acetate\nRinger’s lactate may be used if a bicarbonate/acetate-containing solution is unavailable.^[3]^"
+     }
+    ],
+    [
+     {
+      "text": "Rapid hydration options^[3]^"
+     },
+     {
+      "text": "750 mL/m^2^ over 1 hour\nAn acetate or bicarbonate bolus (0.5-1 mEq/kg over 15 minutes) may be used to raise the urine pH.\nA sodium chloride 0.9% bolus may be used to facilitate hydration."
+     }
+    ]
+   ],
+   "section": "Prevention/Prophylaxis",
+   "id": "b091",
+   "page": 11
+  },
+  {
+   "kind": "foot",
+   "text": "Abbreviations: HDMTX, high-dose methotrexate; kg, kilogram; L, liter; m^2^, meters squared; mEq, milliequivalents; mL, milliliters",
+   "section": "Prevention/Prophylaxis",
+   "id": "b092",
+   "page": 11
+  },
+  {
+   "kind": "foot",
+   "text": "References:",
+   "section": "Prevention/Prophylaxis",
+   "id": "b093",
+   "page": 11
+  },
+  {
+   "kind": "foot",
+   "text": "3. Children’s Oncology Group. A Phase 3 Randomized Trial of Inotuzumab Ozogamicin (NSC#: 772518) for Newly Diagnosed High-Risk B-ALL; Risk-Adapted Post-Induction Therapy for High-Risk B-ALL, Mixed Phenotype Acute Leukemia, and Disseminated B-LLy. ClinicalTrials.gov identifier: NCT03959085. Updated April 22, 2024. Accessed May 30, 2024. https://clinicaltrials.gov/study/NCT03959085^[3]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b094",
+   "page": 11
+  },
+  {
+   "kind": "foot",
+   "text": "4. Children’s Oncology Group. A Randomized Trial of the European and American Osteosarcoma Study Group to Optimize Treatment Strategies for Resectable Osteosarcoma Based on Histological Response to Pre-Operative Chemotherapy. Accessed May 30, 2024.^[4]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b095",
+   "page": 11
+  },
+  {
+   "kind": "foot",
+   "text": "5. Children’s Cancer and Leukaemia Group. UK Acute Lymphoblastic Leukaemia (UKALL) 2019 Interim Guidelines. Version 1.1. August 2019. p. 1-106.^[5]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b096",
+   "page": 11
+  },
+  {
+   "kind": "foot",
+   "text": "6. Khera S, Mahajan D, Barbind K, Dhingra S. Impact of pre-hydration duration on high-dose methotrexate induced nephrotoxicity in childhood acute lymphoblastic leukaemia in resource constraint centers: a randomized crossover study. Cancer Chemother Pharmacol. 2023;91(4):331-336. doi:10.1007/s00280-023-04525-8^[6]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b097",
+   "page": 11
+  },
+  {
+   "kind": "h3",
+   "text": "During HDMTX Infusion",
+   "section": "Prevention/Prophylaxis",
+   "id": "b098",
+   "page": 11
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Maintain urine pH ≥7 and specific gravity ≤1.010.^[2]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b099",
+   "page": 11
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Maintain continuous IV hyperhydration at ≥2.5-3 L/m^2^/24 hours without interruption.^[2]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b100",
+   "page": 11
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Avoid medications with a potential for a drug-drug interaction with MTX.^[2]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b101",
+   "page": 11
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consult pharmacist (if available) and use clinical judgment if the use of drugs with MTX interactions is medically necessary.^[2]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b102",
+   "page": 11
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider IV medication incompatibilities that may cause precipitation in the line",
+   "section": "Prevention/Prophylaxis",
+   "id": "b103",
+   "page": 11
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Common interactions to avoid^[7]^:",
+   "section": "Prevention/Prophylaxis",
+   "id": "b104",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Nephrotoxins (eg, amphotericin, acyclovir, IV contrast, and NSAIDS)",
+   "section": "Prevention/Prophylaxis",
+   "id": "b105",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Penicillin or penicillin derivatives",
+   "section": "Prevention/Prophylaxis",
+   "id": "b106",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Tyrosine kinase inhibitors may decrease the excretion of MTX.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b107",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "The decision to hold TKIs until MTX clears should be as per the treatment protocol. Consider monitoring additional MTX concentrations if resumed before the concentration is <0.15 µM.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b108",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "PPIs (eg, omeprazole and pantoprazole)",
+   "section": "Prevention/Prophylaxis",
+   "id": "b109",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Azole antifungals (eg, fluconazole, and particularly voriconazole and posaconazole)",
+   "section": "Prevention/Prophylaxis",
+   "id": "b110",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Sulfamethoxazole/trimethoprim (Septra®/Bactrim®) is often held during HDMTX administration; some studies have shown no difference in clearance with concurrent administration.^[8]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b111",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Follow the treatment protocol instructions regarding timing of intrathecal MTX during HDMTX infusions.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b112",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "To achieve the highest CSF concentration of MTX, the optimal timepoint for administering intrathecal MTX is during hours 12-26 of a 24-hour HDMTX infusion.^[9,10,11]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b113",
+   "page": 12
+  },
+  {
+   "kind": "h3",
+   "text": "After HDMTX Infusion",
+   "section": "Prevention/Prophylaxis",
+   "id": "b114",
+   "page": 12
+  },
+  {
+   "kind": "p",
+   "text": "The following interventions are recommended after HDMTX infusion^[2]^:",
+   "section": "Prevention/Prophylaxis",
+   "id": "b115",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Maintain urine pH ≥7 until MTX concentration is undetectable or below protocol cut-off (≤0.1-0.2 µM).",
+   "section": "Prevention/Prophylaxis",
+   "id": "b116",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Maintain continuous IV hyperhydration at ≥2.5 L/m2/24 hours without interruption until MTX concentration is undetectable or below protocol cut-off (≤0.1-0.2 µM).",
+   "section": "Prevention/Prophylaxis",
+   "id": "b117",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Monitor serum creatinine (compare serum creatinine to baseline).",
+   "section": "Prevention/Prophylaxis",
+   "id": "b118",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Monitor plasma MTX concentration, if available, at least from the end of the MTX infusion until MTX concentrations are below threshold according to treatment protocols (commonly <0.1-0.2 µM).",
+   "adapted": true,
+   "section": "Prevention/Prophylaxis",
+   "id": "b119",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "If **serial** plasma MTX concentration monitoring is not possible:",
+   "section": "Prevention/Prophylaxis",
+   "id": "b120",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Monitor at least once at 36 hours after the start of a 24 hour infusion^[12]^ or at 24 hours after the start of an infusion ≤6 hours.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b121",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "If plasma MTX concentration monitoring is **not available at all**:",
+   "adapted": true,
+   "section": "Prevention/Prophylaxis",
+   "id": "b122",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Monitor serum creatinine closely and ensure adequate hyperhydration, urine pH, and use of folinic acid.^[13]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b123",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use folinic acid rescue according to treatment protocol (based on the prescribed dose and duration of HDMTX infusion)",
+   "section": "Prevention/Prophylaxis",
+   "id": "b124",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Do not delay folinic acid rescue beyond 42-48 hours from the start of the HDMTX infusion, even if the HDMTX infusion does not finish at the planned time.^[2]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b125",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Do not administer folinic acid prior to the prescribed starting time.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b126",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use route of administration (IV or oral) that ensures patient will receive full dose at required time points.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b127",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Doses up to 25 mg may be given orally. Doses above 25 mg are not adequately absorbed in the oral route and must be given intravenously.^[14]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b128",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "The folinic acid dose must be increased in proportion to the MTX concentration when MTX clearance is delayed due to HDMTX-induced AKI.^[2]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b129",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Ensure infusions finish within the prescribed length.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b130",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Infusions should not be delayed beyond prescribed length for desired pharmacokinetic effect. Any leftover medication should be discarded.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b131",
+   "page": 13
+  },
+  {
+   "kind": "h1",
+   "text": "Diagnosis",
+   "section": "Diagnosis",
+   "id": "b132",
+   "page": 13
+  },
+  {
+   "kind": "h2",
+   "text": "Delayed Methotrexate Clearance",
+   "section": "Diagnosis",
+   "id": "b133",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "The diagnosis of delayed MTX clearance is dependent on measuring MTX levels, and the diagnosis of AKI is dependent on measuring creatinine. However, intervention should not depend only on the diagnosis of delayed MTX clearance or AKI; clinical judgment should be used for additional supportive care interventions, especially when a MTX level is not available.",
+   "section": "Diagnosis",
+   "id": "b134",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "See Table 2 for delayed methotrexate clearance definitions based on dose and timepoint.",
+   "section": "Diagnosis",
+   "id": "b135",
+   "page": 13
+  },
+  {
+   "kind": "caption",
+   "text": "Table 2. Delayed Methotrexate Clearance, Based on Dose and Timepoint",
+   "section": "Diagnosis",
+   "id": "b136",
+   "page": 13
+  },
+  {
+   "kind": "table",
+   "rows": [
+    [
+     {
+      "text": "**Dose and Infusion Time**"
+     },
+     {
+      "text": "**Timepoint (After Infusion Start Time)**"
+     },
+     {
+      "text": "**Methotrexate Level (µmol/L = µM)**"
+     }
+    ],
+    [
+     {
+      "text": "≤1 g/m^2^ over 36-42 hours"
+     },
+     {
+      "text": "24 hours"
+     },
+     {
+      "text": ">120 or serum creatinine >1.5 x baseline"
+     }
+    ],
+    [
+     {
+      "text": "≤1 g/m^2^ over 36-42 hours",
+      "merged": true
+     },
+     {
+      "text": "48 hours"
+     },
+     {
+      "text": ">5"
+     }
+    ],
+    [
+     {
+      "text": "1-8 g/m^2^ over 24 hours"
+     },
+     {
+      "text": "24 hours"
+     },
+     {
+      "text": ">120 or serum creatinine >1.5 x baseline"
+     }
+    ],
+    [
+     {
+      "text": "1-8 g/m^2^ over 24 hours",
+      "merged": true
+     },
+     {
+      "text": "36 hours"
+     },
+     {
+      "text": ">20-30^[15]^"
+     }
+    ],
+    [
+     {
+      "text": "1-8 g/m^2^ over 24 hours",
+      "merged": true
+     },
+     {
+      "text": "42 hours"
+     },
+     {
+      "text": ">10"
+     }
+    ],
+    [
+     {
+      "text": "1-8 g/m^2^ over 24 hours",
+      "merged": true
+     },
+     {
+      "text": "48 hours"
+     },
+     {
+      "text": ">5"
+     }
+    ],
+    [
+     {
+      "text": "8-12 g/m^2^ over ≤6 hours"
+     },
+     {
+      "text": "24 hours"
+     },
+     {
+      "text": ">50"
+     }
+    ],
+    [
+     {
+      "text": "8-12 g/m^2^ over ≤6 hours",
+      "merged": true
+     },
+     {
+      "text": "36 hours"
+     },
+     {
+      "text": ">20-30^[15]^"
+     }
+    ],
+    [
+     {
+      "text": "8-12 g/m^2^ over ≤6 hours",
+      "merged": true
+     },
+     {
+      "text": "42 hours"
+     },
+     {
+      "text": ">10"
+     }
+    ],
+    [
+     {
+      "text": "8-12 g/m^2^ over ≤6 hours",
+      "merged": true
+     },
+     {
+      "text": "48 hours"
+     },
+     {
+      "text": ">5"
+     }
+    ]
+   ],
+   "section": "Diagnosis",
+   "id": "b137",
+   "page": 13
+  },
+  {
+   "kind": "foot",
+   "text": "Abbreviations: g, gram(s); L, liter; m^2^, meters squared; µM, micromolar; µmol, micromole(s).",
+   "section": "Diagnosis",
+   "id": "b138",
+   "page": 13
+  },
+  {
+   "kind": "foot",
+   "text": "References: Ramsey LB, Balis FM, O'Brien MM, et al. Consensus Guideline for Use of Glucarpidase in Patients with High-Dose Methotrexate Induced Acute Kidney Injury and Delayed Methotrexate Clearance. Oncologist. Jan 2018;23(1):52-61. doi:10.1634/theoncologist.2017-0243",
+   "section": "Diagnosis",
+   "id": "b139",
+   "page": 13
+  },
+  {
+   "kind": "foot",
+   "text": "15. Barzilai-Birenboim S, Arad-Cohen N, Bardi E, et al. Successful re-exposure to high-dose methotrexate after severely delayed methotrexate elimination and renal toxicity in children with acute lymphoblastic leukemia. Haematologica. Published online February 5, 2026. doi:10.3324/haematol.2025.300277^[15]^",
+   "section": "Diagnosis",
+   "id": "b140",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "If **serial** plasma MTX concentration monitoring is not possible:",
+   "section": "Diagnosis",
+   "id": "b141",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Monitor at least once at 36 hours after the start of a 24-hour infusion^[12]^ or at 24 hours after the start of an infusion ≤6 hours.",
+   "adapted": true,
+   "section": "Diagnosis",
+   "id": "b142",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "If plasma MTX concentration monitoring is **not available at all**:",
+   "section": "Diagnosis",
+   "id": "b143",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Monitor serum creatinine closely and ensure adequate hyperhydration, urine pH, and use of folinic acid (folinic acid).^[13]^",
+   "section": "Diagnosis",
+   "id": "b144",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Advocate for MTX level monitoring to be made available with relevant institutional leadership",
+   "section": "Diagnosis",
+   "id": "b145",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "**Note: Specific criteria for delayed clearance may vary somewhat by disease, MTX dose, MTX infusion rate, and other clinical factors. When available, use parameters from disease-specific treatment protocol guidelines.**",
+   "section": "Diagnosis",
+   "id": "b146",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "A HDMTX exposure prediction tool may be used to simulate the predicted plasma concentration expected for various HDMTX regimens.",
+   "section": "Diagnosis",
+   "id": "b147",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "The MTXPK tool ([https://mtxpk.org/](https://mtxpk.org/)) uses an appropriate pharmacokinetic model for the dose of methotrexate to display the concentration vs time curve for an individual patient overlaid upon the population-predicted curve for that dose, using the age, sex, height, and weight of the patient, the dose and infusion time, at least one methotrexate plasma concentration measurement and one creatinine measurement. This tool has been validated in many populations.^[16,17]^",
+   "section": "Diagnosis",
+   "id": "b148",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "The High Dose MTX Exposure Prediction resource ([https://mtx.stjude.org/](https://mtx.stjude.org/)) simulates the plasma concentrations (median, 25th-75th percentiles, and 1st-99th percentiles) expected for patients with observed MTX PK parameters derived from St. Jude Children’s Research Hospital ALL and osteosarcoma studies.",
+   "section": "Diagnosis",
+   "id": "b149",
+   "page": 14
+  },
+  {
+   "kind": "h2",
+   "text": "Acute Kidney Injury",
+   "section": "Diagnosis",
+   "id": "b150",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Document normal and stable renal function prior to administering HDMTX, and monitor serum creatinine before and at the end of HDMTX infusion.^[2]^",
+   "section": "Diagnosis",
+   "id": "b151",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "An increase in serum creatinine >50% within 24-36 hours of pre-HDMTX baseline value may predict AKI, however, the creatinine rise may lag behind the time of renal insult.^[2]^",
+   "section": "Diagnosis",
+   "id": "b152",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Serum creatinine levels measured to two decimal points are preferred.",
+   "adapted": true,
+   "section": "Diagnosis",
+   "id": "b153",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Elevated plasma MTX concentration may indicate AKI earlier than a rise in serum creatinine.^[2]^",
+   "section": "Diagnosis",
+   "id": "b154",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use clinical judgment in instances where small changes in creatinine value result in increases >50% from baseline, such as in infants.",
+   "section": "Diagnosis",
+   "id": "b155",
+   "page": 14
+  },
+  {
+   "kind": "h1",
+   "text": "Management",
+   "section": "Management",
+   "id": "b156",
+   "page": 14
+  },
+  {
+   "kind": "h2",
+   "text": "General Principles",
+   "adapted": true,
+   "section": "Management",
+   "id": "b157",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "The flowchart in Figure 1 can help guide decision-making for MTX-related nephrotoxicity based on clinical status and resource availability.",
+   "section": "Management",
+   "id": "b158",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "If available, refer to disease-specific and protocol-specific guidelines for management of hydration, folinic acid dosing, alkalinization, and MTX level monitoring.",
+   "section": "Management",
+   "id": "b159",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "**Figure 1. Management of Methotrexate-Related Nephrotoxicity**",
+   "section": "Management",
+   "id": "b160",
+   "page": 15
+  },
+  {
+   "kind": "foot",
+   "text": "Abbreviations: MTX, methotrexate; SCr, serum creatinine; SD, standard deviations",
+   "section": "Management",
+   "id": "b161",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "*Use >25% increase in SCr if recommended by treatment protocol.",
+   "section": "Management",
+   "id": "b162",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "**Note:** Continue increased fluids until the plasma MTX concentration is below the threshold prescribed by the treatment protocol (if levels are available) or until serum creatinine has returned to baseline.",
+   "section": "Management",
+   "id": "b163",
+   "page": 15
+  },
+  {
+   "kind": "h2",
+   "text": "Glucarpidase",
+   "section": "Management",
+   "id": "b164",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "**Note**: Glucarpidase availability is limited globally and may be very high cost. In cases of HDMTX-induced nephrotoxicity and/or delayed elimination when glucarpidase is not available, follow other guideline-based recommendations for folinic acid (calcium or sodium folinate), IV fluids, and renal replacement therapy, as appropriate based on clinical judgment.",
+   "section": "Management",
+   "id": "b165",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "Use glucarpidase for patients with HDMTX-induced AKI and delayed MTX elimination based on Table 3. The [MTXPK.org](https://mtxpk.org) tool can also be used to identify delayed elimination.^[2]^ See Table 3 for indications for the use of glucarpidase.",
+   "section": "Management",
+   "id": "b166",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Administer glucarpidase not later than 48-60 hours (optimal) from the start of the HDMTX infusion.^[2]^",
+   "section": "Management",
+   "id": "b167",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Dosing for glucarpidase is 50 units/kg given as a bolus injection over 5 minutes, but lower doses have comparable efficacy in both pediatric and adult patients with HDMTX-related AKI. Doses as low as 10 units/kg have been trialed.^[18,19,20]^",
+   "section": "Management",
+   "id": "b168",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "Do not repeat administration of glucarpidase within 48 hours of the first dose.^[2]^",
+   "section": "Management",
+   "id": "b169",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Continue folinic acid administration concurrently with glucarpidase administration.^[21]^",
+   "section": "Management",
+   "id": "b170",
+   "page": 16
+  },
+  {
+   "kind": "caption",
+   "text": "Table 3. Indications for the Use of Glucarpidase",
+   "section": "Management",
+   "id": "b171",
+   "page": 16
+  },
+  {
+   "kind": "table",
+   "rows": [
+    [
+     {
+      "text": "**MTX Dose**"
+     },
+     {
+      "text": "**Infusion Duration**"
+     },
+     {
+      "text": "**MTX Concentration**\n**(µmol/L = µM)**"
+     },
+     {
+      "text": "**Timepoint**\n**(from Start of Infusion)**"
+     }
+    ],
+    [
+     {
+      "text": "1-8 g/m^2^"
+     },
+     {
+      "text": "24 hours"
+     },
+     {
+      "text": ">30"
+     },
+     {
+      "text": "36 hours"
+     }
+    ],
+    [
+     {
+      "text": "1-8 g/m^2^",
+      "merged": true
+     },
+     {
+      "text": "24 hours",
+      "merged": true
+     },
+     {
+      "text": ">10"
+     },
+     {
+      "text": "42 hours"
+     }
+    ],
+    [
+     {
+      "text": "1-8 g/m^2^",
+      "merged": true
+     },
+     {
+      "text": "24 hours",
+      "merged": true
+     },
+     {
+      "text": ">5 and increased serum creatinine from baseline"
+     },
+     {
+      "text": "48 hours"
+     }
+    ],
+    [
+     {
+      "text": "1-8 g/m^2^",
+      "merged": true
+     },
+     {
+      "text": "36-42 hours"
+     },
+     {
+      "text": ">5 and increased serum creatinine from baseline"
+     },
+     {
+      "text": "48 hours"
+     }
+    ],
+    [
+     {
+      "text": "8-12 g/m^2^"
+     },
+     {
+      "text": "≤6 hours"
+     },
+     {
+      "text": ">50"
+     },
+     {
+      "text": "24 hours"
+     }
+    ],
+    [
+     {
+      "text": "8-12 g/m^2^",
+      "merged": true
+     },
+     {
+      "text": "≤6 hours",
+      "merged": true
+     },
+     {
+      "text": ">30"
+     },
+     {
+      "text": "36 hours"
+     }
+    ],
+    [
+     {
+      "text": "8-12 g/m^2^",
+      "merged": true
+     },
+     {
+      "text": "≤6 hours",
+      "merged": true
+     },
+     {
+      "text": ">10"
+     },
+     {
+      "text": "42 hours"
+     }
+    ],
+    [
+     {
+      "text": "8-12 g/m^2^",
+      "merged": true
+     },
+     {
+      "text": "≤6 hours",
+      "merged": true
+     },
+     {
+      "text": ">5 and increased serum creatinine from baseline"
+     },
+     {
+      "text": "48 hours"
+     }
+    ]
+   ],
+   "section": "Management",
+   "id": "b172",
+   "page": 16
+  },
+  {
+   "kind": "foot",
+   "text": "Abbreviations: g, gram(s); L, liter; m^2^, meters squared; µM, micromolar; µmol, micromole(s).",
+   "section": "Management",
+   "id": "b173",
+   "page": 16
+  },
+  {
+   "kind": "foot",
+   "text": "Reference: Ramsey LB, Balis FM, O'Brien MM, et al. Consensus Guideline for Use of Glucarpidase in Patients with High-Dose Methotrexate Induced Acute Kidney Injury and Delayed Methotrexate Clearance. Oncologist. Jan 2018;23(1):52-61. doi:10.1634/theoncologist.2017-0243",
+   "section": "Management",
+   "id": "b174",
+   "page": 16
+  },
+  {
+   "kind": "h2",
+   "text": "Folinic acid Rescue",
+   "section": "Management",
+   "id": "b175",
+   "page": 16
+  },
+  {
+   "kind": "p",
+   "text": "Use folinic acid (calcium or sodium folinate) rescue until glucarpidase can be given for HDMTX-induced AKI.^[2]^",
+   "section": "Management",
+   "id": "b176",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "LEVOfolinate/LEVOleucovorin is an alternative formulation which contains the purely biologically active levo-isomeric form of racemic folinic acid. LEVOfolinate can be used at one-half the dose of folinic acid (eg, LEVOfolinate 7.5 mg = folinic acid 15 mg).",
+   "section": "Management",
+   "id": "b177",
+   "page": 17
+  },
+  {
+   "kind": "p",
+   "text": "Continue folinic acid rescue until the plasma MTX concentration is below the threshold prescribed by the treatment protocol or as directed by the protocol if MTX concentrations are not available.^[2]^",
+   "section": "Management",
+   "id": "b178",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Administer folinic acid without interruption after administration of glucarpidase.^[21]^",
+   "section": "Management",
+   "id": "b179",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use the folinic acid rescue dosing recommended by the treatment protocol. See the ARIA Guide Acute Lymphoblastic Leukemia or Osteosarcoma Adapted Management Guideline, or other treatment guideline being used.",
+   "section": "Management",
+   "id": "b180",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Administer folinic acid doses of >200-500 mg (or 50 x the patient’s body surface area) over 1-2 hours.^[2]^",
+   "section": "Management",
+   "id": "b181",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "DAMPA, the MTX metabolite created after administration of glucarpidase, interferes with MTX immunoassay measurements for at least 48 hours.^[14]^",
+   "section": "Management",
+   "id": "b182",
+   "page": 17
+  },
+  {
+   "kind": "h2",
+   "text": "Extracorporeal Treatments (Renal Replacement Therapy or Dialysis)",
+   "section": "Management",
+   "id": "b183",
+   "page": 17
+  },
+  {
+   "kind": "p",
+   "text": "In patients with severe methotrexate toxicity, do not routinely use extracorporeal treatments if glucarpidase is available^[22]^:",
+   "section": "Management",
+   "id": "b184",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not use instead of administering glucarpidase.",
+   "section": "Management",
+   "id": "b185",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Not recommended when glucarpidase is administered.",
+   "section": "Management",
+   "id": "b186",
+   "page": 17
+  },
+  {
+   "kind": "p",
+   "text": "Extracorporeal treatments may be beneficial in very limited and rare circumstances when a large methotrexate burden is present in plasma, if glucarpidase is not available. Such exceptional situations include^[22]^:",
+   "section": "Management",
+   "id": "b187",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "A short time (6-12 hours) after methotrexate administration",
+   "section": "Management",
+   "id": "b188",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "An exposure likely to cause toxicity (such as an accidental overdose or bolus dose)",
+   "section": "Management",
+   "id": "b189",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Pregnancy",
+   "section": "Management",
+   "id": "b190",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Administration of HDMTX to the wrong patient",
+   "section": "Management",
+   "id": "b191",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Acute folinic acid shortages",
+   "section": "Management",
+   "id": "b192",
+   "page": 17
+  },
+  {
+   "kind": "p",
+   "text": "Use intermittent high-efficiency hemodialysis, where available, if extracorporeal treatment is required, with a target methotrexate concentration of <0.1-0.2 µmol/L (µM).^[22]^",
+   "section": "Management",
+   "id": "b193",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "When extracorporeal treatments are used, multiple treatments are likely to be required to achieve target levels.",
+   "section": "Management",
+   "id": "b194",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consult with a nephrologist for multi-disciplinary planning to determine if and when extracorporeal treatment is indicated, including assessment of renal function parameters such as urea and serum creatinine.",
+   "section": "Management",
+   "id": "b195",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Centers without on-site high-efficiency dialysis capacity should establish referral or escalation pathways in advance to facilitate timely transfer if required.",
+   "adapted": true,
+   "section": "Management",
+   "id": "b196",
+   "page": 17
+  },
+  {
+   "kind": "p",
+   "text": "Use folinic acid immediately following extracorporeal treatment as the extracorporeal treatment removes the folinic acid from the circulation. A methotrexate rebound is expected due to MTX redistribution.^[22]^",
+   "section": "Management",
+   "id": "b197",
+   "page": 17
+  },
+  {
+   "kind": "h1",
+   "text": "Monitoring and Assessment",
+   "section": "Monitoring and Assessment",
+   "id": "b198",
+   "page": 18
+  },
+  {
+   "kind": "p",
+   "text": "Monitor plasma MTX levels, and creatinine at the following timepoints (see Table 4), if possible.^[2]^",
+   "section": "Monitoring and Assessment",
+   "id": "b199",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "If plasma MTX levels are **not possible to measure at multiple timepoints**, consider choosing one timepoint:",
+   "adapted": true,
+   "section": "Monitoring and Assessment",
+   "id": "b200",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Monitor at least once at 36 hours after the start of a 24-hour infusion^[12]^ or at 24 hours after the start of an infusion ≤6 hours.",
+   "section": "Monitoring and Assessment",
+   "id": "b201",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "If plasma MTX concentration monitoring **is not available at all**:",
+   "adapted": true,
+   "section": "Monitoring and Assessment",
+   "id": "b202",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Monitor serum creatinine closely and ensure adequate hyperhydration, urine pH, and use of folinic acid (folinic acid).^[13]^",
+   "section": "Monitoring and Assessment",
+   "id": "b203",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Advocate for MTX level monitoring to be made available with relevant institutional leadership",
+   "section": "Monitoring and Assessment",
+   "id": "b204",
+   "page": 18
+  },
+  {
+   "kind": "caption",
+   "text": "Table 4. Plasma Methotrexate Level Monitoring Timepoints",
+   "section": "Monitoring and Assessment",
+   "id": "b205",
+   "page": 18
+  },
+  {
+   "kind": "table",
+   "rows": [
+    [
+     {
+      "text": "**Dose**"
+     },
+     {
+      "text": "**Infusion Duration**"
+     },
+     {
+      "text": "**MTX Monitoring Time (from Start of Infusion)**"
+     }
+    ],
+    [
+     {
+      "text": "1-5 g/m^2^"
+     },
+     {
+      "text": "24-36 hours"
+     },
+     {
+      "text": "24 hours\n36 hours (*occasionally monitored in ALL patients)\n42 hours\n48 hours"
+     }
+    ],
+    [
+     {
+      "text": "8-12 g/m^2^"
+     },
+     {
+      "text": "4 hours"
+     },
+     {
+      "text": "24 hours\n48 hours\n72 hours"
+     }
+    ],
+    [
+     {
+      "text": "1-8 g/m^2^"
+     },
+     {
+      "text": "2-6 hours"
+     },
+     {
+      "text": "24 hours\n48 hours\n72 hours"
+     }
+    ]
+   ],
+   "section": "Monitoring and Assessment",
+   "id": "b206",
+   "page": 18
+  },
+  {
+   "kind": "foot",
+   "text": "Abbreviations: ALL, acute lymphoblastic leukemia; g, gram(s); L, liter; m^2^, meters squared.",
+   "section": "Monitoring and Assessment",
+   "id": "b207",
+   "page": 18
+  },
+  {
+   "kind": "foot",
+   "text": "Reference: Ramsey LB, Balis FM, O'Brien MM, et al. Consensus Guideline for Use of Glucarpidase in Patients with High-Dose Methotrexate Induced Acute Kidney Injury and Delayed Methotrexate Clearance. Oncologist. Jan 2018;23(1):52-61. doi:10.1634/theoncologist.2017-0243",
+   "section": "Monitoring and Assessment",
+   "id": "b208",
+   "page": 18
+  },
+  {
+   "kind": "p",
+   "text": "Draw plasma MTX concentration from a different lumen than the HDMTX infusion when drawn during or shortly after the end of the infusion, when possible.^[2]^",
+   "section": "Monitoring and Assessment",
+   "id": "b209",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Repeat measurement with a new blood sample if the plasma MTX concentration is unexpectedly elevated but the serum creatinine is normal.",
+   "section": "Monitoring and Assessment",
+   "id": "b210",
+   "page": 18
+  },
+  {
+   "kind": "p",
+   "text": "Following glucarpidase administration, MTX immunoassay serum concentration will be inaccurate due to the presence of the metabolite and should be interpreted with caution. If available, HPLC plasma concentration should be used for 48 hours following glucarpidase administration.^[2]^",
+   "section": "Monitoring and Assessment",
+   "id": "b211",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Continue monitoring of MTX concentration and continue administration of folinic acid for >48 hours after glucarpidase administration, as MTX concentrations may begin to increase again approximately 48 hours after glucarpidase administration.^[22]^",
+   "section": "Monitoring and Assessment",
+   "id": "b212",
+   "page": 18
+  },
+  {
+   "kind": "h1",
+   "text": "Resources",
+   "section": "Resources",
+   "id": "b213",
+   "page": 19
+  },
+  {
+   "kind": "h2",
+   "text": "Patient Education (Links to Together)",
+   "section": "Resources",
+   "id": "b214",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "The [Together by St. Jude™](https://together.stjude.org/en-us) online resource, produced by St. Jude Children’s Research Hospital, provides families with trustworthy information about childhood cancer. Links provided are relevant to the specific recommendations for methotrexate-related nephrotoxicity.",
+   "section": "Resources",
+   "id": "b215",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "[**Methotrexate**](https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/methotrexate.html)",
+   "section": "Resources",
+   "id": "b216",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "[**Folinic acid**](https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/leucovorin.html)",
+   "section": "Resources",
+   "id": "b217",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "[**Therapeutic Drug Monitoring**](https://together.stjude.org/en-us/diagnosis-treatment/medication-management/therapeutic-drug-monitoring.html)",
+   "section": "Resources",
+   "id": "b218",
+   "page": 19
+  },
+  {
+   "kind": "h2",
+   "text": "Additional Resources",
+   "section": "Resources",
+   "id": "b219",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "[**MTXPK tool**](https://mtxpk.org)",
+   "section": "Resources",
+   "id": "b220",
+   "page": 19
+  },
+  {
+   "kind": "p",
+   "text": "[**High Dose MTX Exposure Prediction Tool**](http://mtx.stjude.org/)",
+   "section": "Resources",
+   "id": "b221",
+   "page": 19
+  },
+  {
+   "kind": "h1",
+   "text": "Appendix I. Methodology",
+   "section": "Appendix I. Methodology",
+   "id": "b222",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "The formal methodology manuscript is currently in progress. Finalized content will be added here upon the completion, review, and publishing of this methodology manuscript.",
+   "section": "Appendix I. Methodology",
+   "id": "b223",
+   "page": 23
+  },
+  {
+   "kind": "p",
+   "text": "Recommendations in this guideline were extracted from existing clinical practice guidelines (CPG) following the hierarchy below (see Figure). The level of CPG for each recommendation is noted in the reference list.",
+   "section": "Appendix I. Methodology",
+   "id": "b224",
+   "page": 23
+  },
+  {
+   "kind": "caption",
+   "text": "Hierarchy of Clinical Practice Guidelines",
+   "section": "Appendix I. Methodology",
+   "id": "b225",
+   "page": 23
+  },
+  {
+   "kind": "h1",
+   "text": "A Word About the Global Partners",
+   "section": "A Word About the Global Partners",
+   "id": "b226",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "Since its founding in 1962, **St. Jude Children’s Research Hospital** has been committed to finding cures and saving children with cancer and other life-threatening diseases through research and treatment. Discoveries made by St. Jude are freely shared with the global scientific community. Today, more than 80 percent of children with cancer live in low- and middle-income countries. In parallel with **St. Jude Global** (an initiative focused on supporting global pediatric oncology and hematology outreach), the Department of **Global Pediatric Medicine** unites doctors and scientists with expertise in international medicine, epidemiology, health economics, and health policy. These professionals work together to help speed progress against childhood cancer, blood disorders, and other life-threatening diseases. Our goal is to give children with cancer access to quality care no matter where they live.",
+   "section": "A Word About the Global Partners",
+   "id": "b227",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "The **Société Internationale d’Oncologie Pédiatrique/International Society of Paediatric Oncology (SIOP)** was formed on November 6, 1969, as a small group of specialists at the Institute Gustave-Roussy (IGR) in Villejuif, Paris, whose mission it was to advance the study and care of children with cancer in underdeveloped nations and societies. SIOP has transformed itself into a truly global, multifaceted organization and is the only global multidisciplinary society entirely devoted to pediatric and adolescent cancer. The society has members worldwide, including doctors, nurses, other healthcare professionals, scientists, and researchers. Our members are dedicated to increasing knowledge about all aspects of childhood cancer.",
+   "section": "A Word About the Global Partners",
+   "id": "b228",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "The success of a 2003 SIOP congress gave rise to the **Paediatric Radiation Oncology Society (PROS)**. As pediatric radiation oncologists met regularly at the annual SIOP meetings, a formal proposal was made to form an independent pediatric radiation oncology society. Accordingly, at the 2005 SIOP meeting in Vancouver, Canada, a motion was carried on 19 September 2005 to proceed with the formation of the new organization. PROS was officially created in Lyon on 1 March 2006, when the official statutes were submitted to the Préfecture du Rhône.",
+   "section": "A Word About the Global Partners",
+   "id": "b229",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "**Childhood Cancer International (CCI)** was founded in 1994 as an umbrella organization of childhood cancer grassroots and national parent organizations. Today, CCI is the largest patient support organization for childhood cancer. It is a global, parent-driven non-profit that represents more than 170 parent organizations, childhood cancer survivor associations, childhood cancer support groups, and cancer societies in more 90 countries across 5 continents.",
+   "section": "A Word About the Global Partners",
+   "id": "b230",
+   "page": 24
+  },
+  {
+   "kind": "p",
+   "text": "The **International Society of Paediatric Surgical Oncology (IPSO)** is an international society of surgeons, who specialize in the surgical care of children with cancer. IPSO is a truly global organization, with an expanding membership in all parts of the world. At the last count, 50 countries were represented. Membership is open to all surgeons who have a demonstrable commitment to pediatric surgical oncology. The society is always keen to attract new members.",
+   "section": "A Word About the Global Partners",
+   "id": "b231",
+   "page": 24
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "US Food and Drug Administration, Institute for Safe Medication Practices. FDA and ISMP Lists of Look-Alike Drug Names with Recommended Tall Man Letters. 2023. https://home.ecri.org/blogs/ismp-resources/look-alike-drug-names-with-recommended-tall-man-mixed-case-letters",
+   "level": "N/A"
+  },
+  {
+   "n": 2,
+   "text": "Ramsey LB, Balis FM, O'Brien MM, et al. Consensus guideline for use of glucarpidase in patients with high-dose methotrexate induced acute kidney injury and delayed methotrexate clearance. Oncologist. Jan 2018;23(1):52-61. doi:10.1634/theoncologist.2017-0243",
+   "level": "Level 4"
+  },
+  {
+   "n": 3,
+   "text": "Children’s Oncology Group. A Phase 3 Randomized Trial of Inotuzumab Ozogamicin (NSC#: 772518) for Newly Diagnosed High-Risk B-ALL; Risk-Adapted Post-Induction Therapy for High-Risk B-ALL, Mixed Phenotype Acute Leukemia, and Disseminated B-LLy. ClinicalTrials.gov identifier: NCT03959085. Updated April 22, 2024. Accessed May 30, 2024. https://clinicaltrials.gov/study/NCT03959085",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 4,
+   "text": "Children’s Oncology Group. A Randomized Trial of the European and American Osteosarcoma Study Group to Optimize Treatment Strategies for Resectable Osteosarcoma Based on Histological Response to Pre-Operative Chemotherapy. Accessed May 30, 2024.",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 5,
+   "text": "Children’s Cancer and Leukaemia Group. UK Acute Lymphoblastic Leukaemia (UKALL) 2019 Interim Guidelines. Version 1.1 ed2019. p. 1-106.",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 6,
+   "text": "Khera S, Mahajan D, Barbind K, Dhingra S. Impact of pre-hydration duration on high-dose methotrexate induced nephrotoxicity in childhood acute lymphoblastic leukaemia in resource constraint centers: a randomized crossover study. Cancer Chemother Pharmacol. Apr 2023;91(4):331-336. doi:10.1007/s00280-023-04525-8",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 7,
+   "text": "St. Jude Children’s Research Hospital. Methotrexate Guidelines. 2022.",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 8,
+   "text": "Watts CS, Sciasci JN, Pauley JL, et al. Prophylactic trimethoprim-sulfamethoxazole does not affect pharmacokinetics or pharmacodynamics of methotrexate. J Pediatr Hematol Oncol. Aug 2016;38(6):449-452. doi:10.1097/MPH.0000000000000606",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 9,
+   "text": "Perkins RS, Davis A, Campagne O, Owens TS, Stewart CF. CNS penetration of methotrexate and its metabolite 7-hydroxymethotrexate in mice bearing orthotopic Group 3 medulloblastoma tumors and model-based simulations for children. Drug Metab Pharmacokinet. Feb 2023;48:100471. doi:10.1016/j.dmpk.2022.100471",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 10,
+   "text": "Borsi JD, Moe PJ. A comparative study on the pharmacokinetics of methotrexate in a dose range of 0.5 g to 33.6 g/m2 in children with acute lymphoblastic leukemia. Cancer. Jul 1 1987;60(1):5-13. doi:10.1002/1097-0142(19870701)60:1<5::aid-cncr2820600103>3.0.co;2-d",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 11,
+   "text": "Lippens RJ, Winograd B. Methotrexate concentration levels in the cerebrospinal fluid during high-dose methotrexate infusions: an unreliable prediction. Pediatr Hematol Oncol. 1988;5(2):115-24. doi:10.3109/08880018809031261",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 12,
+   "text": "Khera S, Kapoor R, Pramanik SK. Solitary serum methotrexate level 36 hours post high-dose methotrexate: A safe, efficacious, and cost-effective strategy to monitor methotrexate toxicities in childhood leukemia in resource-limited centers. Pediatr Blood Cancer. 2020;67(7):e28387. doi:10.1002/pbc.28387",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 13,
+   "text": "Vaishnavi K, Bansal D, Trehan A, Jain R, Attri SV. Improving the safety of high-dose methotrexate for children with hematologic cancers in settings without access to MTX levels using extended hydration and additional leucovorin. Pediatr Blood Cancer. 2018;65(12):e27241. doi:10.1002/pbc.27241",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 14,
+   "text": "Widemann BC, Sung E, Anderson L, et al. Pharmacokinetics and metabolism of the methotrexate metabolite 2, 4-diamino-N(10)-methylpteroic acid. J Pharmacol Exp Ther. Sep 2000;294(3):894-901.",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 15,
+   "text": "Barzilai-Birenboim S, Arad-Cohen N, Bardi E, et al. Successful re-exposure to high-dose methotrexate after severely delayed methotrexate elimination and renal toxicity in children with acute lymphoblastic leukemia. Haematologica. Aug 1 2026;111(8):2598-2608. doi:10.3324/haematol.2025.300277",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 16,
+   "text": "Taylor ZL, Mizuno T, Punt NC, et al. MTXPK.org: a clinical decision support tool evaluating high-dose methotrexate pharmacokinetics to inform post-infusion care and use of glucarpidase. Clin Pharmacol Ther. Sep 2020;108(3):635-643. doi:10.1002/cpt.1957",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 17,
+   "text": "Taylor ZL, Miller TP, Poweleit EA, et al. Clinical covariates that improve the description of high dose methotrexate pharmacokinetics in a diverse population to inform MTXPK.org. Clin Transl Sci. Nov 2023;16(11):2130-2143. doi:10.1111/cts.13600",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 18,
+   "text": "Scott JR, Zhou Y, Cheng C, et al. Comparable efficacy with varying dosages of glucarpidase in pediatric oncology patients. Pediatr Blood Cancer. Sep 2015;62(9):1518-22. doi:10.1002/pbc.25395",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 19,
+   "text": "Heuschkel S, Kretschmann T, Teipel R, et al. Half-dose glucarpidase as efficient rescue for toxic methotrexate levels in patients with acute kidney injury. Cancer Chemother Pharmacol. Jan 2022;89(1):41-48. doi:10.1007/s00280-021-04361-8",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 20,
+   "text": "Schaff LR, Lobbous M, Carlow D, et al. Routine use of low-dose glucarpidase following high-dose methotrexate in adult patients with CNS lymphoma: an open-label, multi-center phase I study. BMC Cancer. Jan 13 2022;22(1):60. doi:10.1186/s12885-021-09164-x",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 21,
+   "text": "Wahlestedt M, Hansson K, Bill A, Isaksson A, Heldrup J, Pronk CJ. Glucarpidase efficacy in mitigating methotrexate toxicity is unaffected by concurrent administration of folinic acid. Cancer Chemother Pharmacol. May 8 2026;96(1)doi:10.1007/s00280-026-04880-2",
+   "level": "Level 5 (Not a CPG)"
+  },
+  {
+   "n": 22,
+   "text": "Ghannoum M, Roberts DM, Goldfarb DS, et al. Extracorporeal treatment for methotrexate poisoning: systematic review and recommendations from the EXTRIP workgroup. Clin J Am Soc Nephrol. Apr 2022;17(4):602-622. doi:10.2215/CJN.08030621",
+   "level": "Level 1"
+  }
+ ],
+ "figureBoxes": [
+  "Administer glucarpidase within 60 hours / Increase fluid rate to 200 mL/m^2^/hour / Continue to monitor MTX and SCr",
+  "Yes",
+  "Is plasma MTX measured?",
+  "Is MTX >2 SD higher than expected AND SCr >50% ?*",
+  "Is SCr >50% ?*",
+  "Nos",
+  "No",
+  "Is hemodialysis or peritoneal dialysis available?",
+  "Hemodialysis or peritoneal dialysis",
+  "Continue to monitor MTX levels (if available) and SCr every 24 hours, usual folinic acid rescue and fluid rate (125 mL/m^2^/hour)",
+  "Is glucarpidase available?",
+  "Folinic acid rescue / Increase fluid rate to 200 mL/m^2^/hour",
+  "Is the patient anuric?",
+  "Folinic acid rescue / Reduce fluid rate, consult with nephrologist"
+ ]
+}
