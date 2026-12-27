@@ -6,6 +6,7 @@
 | [Vue Router](https://github.com/vuejs/router) | 4.5.0 | MIT | From ARIA |
 | [Bootstrap](https://github.com/twbs/bootstrap) | 5.3.3 | MIT | From ARIA |
 | [Font Awesome Free](https://fontawesome.com) | 5.15.4 | Icons CC BY 4.0, fonts SIL OFL 1.1, code MIT | From ARIA |
+| St. Jude Sans (`public/fonts/sjs-*`) | 1.008 | © MCKL, licensed to St. Jude. **Not covered by this repository; no reuse.** Included on the approval of the ARIA director | Test site only; inside ARIA, ARIA supplies it |
 | Open Sans, adjusted | | SIL OFL 1.1, in `public/fonts/OFL.txt` | No, test site only |
 | python-docx, PyMuPDF (pipeline only) | 1.2.0, 1.26.5 | MIT; AGPL-3.0 | No |
 

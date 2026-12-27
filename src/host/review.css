@@ -4,7 +4,7 @@
  *   .s-tabs = .nav-tabs   .s-steps = .ag-site-nav   .s-band = .ag-menu__title   .s-dark = .ag-sidebar
  *   .s-table = .table     .s-card = .card           .s-bar = .card-header       .s-list = .ag-widget ul
  *
- * Type follows ARIA's scale and nothing in between: 2rem page title, 1.6rem topic title, 1.4rem h2, 1.2rem h3,
+ * Type follows ARIA's scale and nothing in between: page title and h2 as ARIA's own rule, 1.6rem topic title, 1.2rem h3,
  * 1rem text, .9rem secondary text and tables, .8rem tags and notes. Weights: 400 text, 600 headings and bold, 800 bands.
  */
 .ag-dis { --s-primary: #712d91; --s-dark: #491367; --s-lilac: #e3d5e9; --s-lilac-soft: #f6f1f8; --s-link: #456db2; --s-info: #4871b7; --s-info-soft: #dfe8f5;
@@ -15,7 +15,7 @@
 /* ARIA styles bare <section> and <article> tags (3rem gaps, a yellow bar, a float). They are used here for meaning only. */
 .ag-dis :where(section, article) { float: none; width: auto; margin-bottom: 0; padding: 0; border: 0; background: none; }
 .ag-dis p.s-small, .ag-dis .s-note p, .ag-dis td p { line-height: 1.5; }
-.ag-dis h1 { color: #343a40; font-size: 2rem; font-weight: 600; margin: 0 0 1rem; line-height: 1.2; }
+.ag-dis h1 { color: #343a40; font-weight: 600; margin: 0 0 1rem; line-height: 1.2; }
 .ag-dis h2 { font-size: calc(1.275rem + .3vw); font-weight: 600; margin: 0 0 .75rem; }
 @media (min-width: 1200px) { .ag-dis h2 { font-size: 1.5rem; } }
 .ag-dis b, .ag-dis strong { font-weight: 600; }

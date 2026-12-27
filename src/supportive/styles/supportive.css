@@ -1,9 +1,8 @@
 /*
  * Styles of the supportive care pages, all inside .ag-sc. Colors, text sizes and weights are ARIA's
  * (.github/aria-look.json, RULES.md R4; tests/design.test.js). Measures follow ARIA 6.3.0's Care Book.
+ * Page titles (h1) and h2 have no size here: ARIA's own rule applies (2rem and 1.5rem from 1200px, smaller below, h2 1.4rem in print).
  */
-.ag-sc h1 { font-size: 2rem; }
-.ag-sc h2 { font-size: 1.4rem; }
 .ag-sc h3 { font-size: 1.2rem; }
 .ag-sc section { margin-bottom: 1.5rem; }
 .ag-sc-small { color: #5c636a; font-size: .9rem; }
