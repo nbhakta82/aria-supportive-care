@@ -16,7 +16,6 @@ Rule R4: the look is ARIA's. Every difference on purpose stands here. A differen
 | 10 | Table footnotes without reference lists; no reference numbers | The same: reference lists under tables are under Resources instead | | As ARIA |
 | 11 | Grey topic names very pale | A darker grey | reading | Contrast |
 | 12 | Narrow screens: pathway scaled down | The same, with a "read as text" link | reading | Small text on a phone |
-| 13 | St. Jude Sans | Open Sans stands in (the same letter widths). A copy in St. Jude Sans can be built on a computer that has the font files: `ARIA_FONTS=<folder> npm run preview:file` | test | The licensed font is not in the repository or a release. Inside ARIA the pages use ARIA's font |
 | 14 | Partner logos in the footer, account, notifications | Names only; "not part of the prototype" | test | |
 | 15 | "Select a Disease" opens treatment plans | Opens the supportive care map of that cancer | test | Treatment pages are elsewhere |
 | 16 | Updated badge in a lighter green | A darker green | reading | White text needs the contrast |
