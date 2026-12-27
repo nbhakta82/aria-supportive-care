@@ -289,8 +289,8 @@
     "Measure lactate, if rapidly available. Consider oxygen. Consult a qualified provider promptly."
    ],
    "source": "p.19: \"Follow a sepsis management bundle for children with septic shock or other sepsis-associated organ dysfunction within the first hour of management, including\"; \"Obtain IV/intraosseous access\"; \"In children presenting with septic shock without existing vascular access, and in whom IV access cannot be promptly obtained, intraosseous access should be established within the first 5 minutes\"; \"Measure lactate levels\"; \"Consider administering oxygen.\"; \"Consult a qualified provider or clinician promptly for treatment recommendations.\"; \"Initiate treatment for sepsis and septic shock immediately. Do not delay therapy while waiting for laboratory results\"; \"Measure blood lactate levels, if possible\"",
-   "x": 605,
-   "w": 318,
+   "x": 599,
+   "w": 330,
    "under": [
     "NODE_DECISION_Shock or organ dysfunction"
    ],
@@ -332,8 +332,8 @@
     "All settings: balanced or buffered crystalloids or sodium chloride 0.9%, as available; no artificial colloids. Consider vasopressors with or early during fluids if hemodynamically unstable or further fluid is not appropriate."
    ],
    "source": "p.19: \"Start fluid resuscitation\"; p.20, For Healthcare Systems with ICU Availability: \"Administer up to 40-60 mL/kg in bolus fluid (10-20 mL/kg per bolus) over the first hour of initial resuscitation.\"; \"Reassess hemodynamic status after every fluid bolus\"; \"discontinue if shock resolves\"; \"Discontinue if signs of fluid overload develop (eg, pulmonary edema, crackles on auscultation, new/worsening hepatomegaly).\"; \"Consider using a lower volume of fluid resuscitation (5-10 mL/kg boluses) in patients with serious lung injury, myocardial dysfunction, absence of hypotension or serious hypovolemia, or in hematopoietic cell transplant (HCT) patients who are at high risk for pulmonary complications or hepatic sinusoidal obstruction syndrome (SOS).\"; p.21: \"Use either balanced or buffered crystalloids (eg, Ringer’s lactate or similar) or sodium chloride 0.9%, as available\"; \"Do not use artificial colloids (eg, hydroxyethyl starch) in patients with sepsis or septic shock.\" p.21: \"Use either balanced or buffered crystalloids (eg, Ringer’s lactate or similar) or sodium chloride 0.9%, as available\"; \"Do not use artificial colloids\"; p.20: \"Consider administering vasopressors simultaneously or early during initial fluid resuscitation in patients with sepsis or septic shock who are hemodynamically unstable or when further fluid administration is not appropriate.\"; \"HCT) patients who are at high risk for pulmonary complications or hepatic sinusoidal obstruction syndrome (SOS)\"",
-   "x": 605,
-   "w": 318,
+   "x": 599,
+   "w": 330,
    "under": [
     "NODE_RESUSCITATION_First Hour Bundle",
     "NODE_ADAPT_Transfer"
@@ -404,8 +404,8 @@
     "Suspected myocardial dysfunction or low cardiac output: low-dose epinephrine may be used (eg, 0.02-0.05 µg/kg/min)."
    ],
    "source": "p.22: \"Initiate vasoactive therapy as soon as possible in children with septic shock who show persistent signs of hypoperfusion despite adequate fluid resuscitation.\"; \"Use epinephrine or norepinephrine as the first-line vasoactive infusion in children with septic shock where available, rather than dopamine.\"; p.23: \"Administer vasoactive drugs available using the lowest effective concentration if administering via peripheral access (when central venous access is not immediately available), or via the intraosseous route.\" p.22: \"Initiate low-dose epinephrine (eg, 0.02-0.05 µg/kg/min) when myocardial dysfunction or low cardiac output is suspected\"",
-   "x": 605,
-   "w": 318,
+   "x": 599,
+   "w": 330,
    "under": [
     "NODE_DECISION_Persistent hypoperfusion"
    ],

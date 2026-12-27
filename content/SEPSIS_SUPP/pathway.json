@@ -293,9 +293,9 @@
   {
    "id": "NODE_RESUSCITATION_First Hour Bundle",
    "kind": "section",
-   "x": 605,
+   "x": 599,
    "y": 974.0,
-   "w": 318,
+   "w": 330,
    "h": 60,
    "lines": [
     "First Hour: Start Immediately"
@@ -337,9 +337,9 @@
   {
    "id": "NODE_FLUIDS_Fluid Resuscitation",
    "kind": "section",
-   "x": 605,
+   "x": 599,
    "y": 1190.0,
-   "w": 318,
+   "w": 330,
    "h": 60,
    "lines": [
     "Fluid Resuscitation"
@@ -348,8 +348,8 @@
     "With ICU: up to 40-60 mL/kg (10-20 mL/kg per bolus)",
     "over the first hour.",
     "",
-    "Reassess after every bolus; discontinue if shock",
-    "resolves or signs of fluid overload develop.",
+    "Reassess after every bolus; discontinue if shock resolves",
+    "or signs of fluid overload develop.",
     "",
     "Consider 5-10 mL/kg boluses: serious lung injury,",
     "myocardial dysfunction, no hypotension or serious",
@@ -357,8 +357,8 @@
     "complications or SOS.",
     "",
     "All settings: balanced or buffered crystalloids or sodium",
-    "chloride 0.9%, as available; no artificial colloids.",
-    "Consider vasopressors with or early during fluids if",
+    "chloride 0.9%, as available; no artificial colloids. Consider",
+    "vasopressors with or early during fluids if",
     "hemodynamically unstable or further fluid is not",
     "appropriate."
    ],
@@ -423,9 +423,9 @@
   {
    "id": "NODE_VASOACTIVE_Vasoactive Agents",
    "kind": "section",
-   "x": 605,
+   "x": 599,
    "y": 1766.0,
-   "w": 318,
+   "w": 330,
    "h": 60,
    "lines": [
     "Vasoactive Agents"
@@ -434,9 +434,9 @@
     "As soon as possible. First line: epinephrine or",
     "norepinephrine, where available.",
     "",
-    "Suspected myocardial dysfunction or low cardiac",
-    "output: low-dose epinephrine may be used (eg,",
-    "0.02-0.05 µg/kg/min)."
+    "Suspected myocardial dysfunction or low cardiac output:",
+    "low-dose epinephrine may be used (eg, 0.02-0.05",
+    "µg/kg/min)."
    ],
    "bodyH": 96,
    "opens": "VASOACTIVE",
@@ -804,15 +804,15 @@
    "to": "NODE_ADAPT_Transfer",
    "points": [
     [
-     923,
+     929,
      1004.0
     ],
     [
-     935.0,
+     938.0,
      1004.0
     ],
     [
-     935.0,
+     938.0,
      1029.0
     ],
     [
@@ -842,15 +842,15 @@
    "to": "NODE_ADAPT_No ICU",
    "points": [
     [
-     923,
+     929,
      1220.0
     ],
     [
-     935.0,
+     938.0,
      1220.0
     ],
     [
-     935.0,
+     938.0,
      1269.0
     ],
     [
@@ -917,15 +917,15 @@
    "to": "NODE_ADAPT_Dopamine",
    "points": [
     [
-     923,
+     929,
      1796.0
     ],
     [
-     935.0,
+     938.0,
      1796.0
     ],
     [
-     935.0,
+     938.0,
      1844.0
     ],
     [
