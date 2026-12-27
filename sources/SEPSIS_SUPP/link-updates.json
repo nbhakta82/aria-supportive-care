@@ -1,0 +1,15 @@
+{
+ "comment": "Addresses printed in the CPR that have moved. The pages link to the current address; the words stay as in the CPR. Checked by status only, 27 December 2026. The topic leads should update the next CPR version.",
+ "moved": {
+  "https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/levofloxacin.html": "https://together.stjude.org/en-us/treatment-tests-procedures/medicines-list/levofloxacin.html",
+  "https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/dopamine.html": "https://together.stjude.org/en-us/treatment-tests-procedures/medicines-list/dopamine.html",
+  "https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/intravenous-immune-globulin-ivig.html": "https://together.stjude.org/en-us/treatment-tests-procedures/medicines-list/intravenous-immune-globulin-ivig.html",
+  "https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/hydrocortisone.html": "https://together.stjude.org/en-us/treatment-tests-procedures/medicines-list/hydrocortisone.html",
+  "https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/l-glutamine.html": "https://together.stjude.org/en-us/treatment-tests-procedures/medicines-list/l-glutamine.html",
+  "https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/ceftazidime.html": "https://together.stjude.org/en-us/treatment-tests-procedures/medicines-list/ceftazidime.html",
+  "https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/amphotericin-b.html": "https://together.stjude.org/en-us/treatment-tests-procedures/medicines-list/amphotericin-b.html",
+  "https://together.stjude.org/en-us/diagnosis-treatment/medicines-list/cefepime.html": "https://together.stjude.org/en-us/treatment-tests-procedures/medicines-list/cefepime.html",
+  "https://together.stjude.org/en-us/care-support/clinical-nutrition/parenteral-nutrition.html": "https://together.stjude.org/en-us/medical-care/clinical-nutrition/parenteral-nutrition.html",
+  "https://together.stjude.org/en-us/patient-education-resources/medicines-pharmacy/mt-rnr1-and-aminoglycosides.html": "https://together.stjude.org/en-us/treatment-tests-procedures/tests/pharmacogenetics/mt-rnr1-and-aminoglycosides.html"
+ }
+}

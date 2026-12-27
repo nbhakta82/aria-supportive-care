@@ -1,0 +1,132 @@
+{
+ "_id": "SUPPORTIVE_CARE_RESOURCES",
+ "supportive_care_resources_val": [
+  {
+   "itemCode": "PANC_SUPP",
+   "resources": [
+    {
+     "subMenu": "SUPP6",
+     "sidebarCategory": "Patient and Family Education",
+     "sidebarCategoryCode": "RESOURCES",
+     "section": "Patient and Family Education",
+     "sectiondetails": [
+      {
+       "sNo": 1,
+       "blockId": "b268",
+       "page": 22,
+       "displayType": "PARAGRAPH",
+       "description": "**Patient Education (Links to Together)**",
+       "heading": 2
+      },
+      {
+       "sNo": 2,
+       "blockId": "b269",
+       "page": 22,
+       "displayType": "PARAGRAPH",
+       "description": "The [Together by St. Jude™](https://together.stjude.org/en-us) online resource, produced by St. Jude Children’s Research Hospital, provides families with trustworthy information about childhood cancer. Links provided are relevant to the specific recommendations for pancreatitis."
+      },
+      {
+       "sNo": 3,
+       "blockId": "b270",
+       "page": 22,
+       "displayType": "PARAGRAPH",
+       "description": "[**Opioids**](https://together.stjude.org/en-us/medical-care/pain-management/opioids.html)"
+      },
+      {
+       "sNo": 4,
+       "blockId": "b271",
+       "page": 22,
+       "displayType": "PARAGRAPH",
+       "description": "[**Parenteral Nutrition**](https://together.stjude.org/en-us/medical-care/clinical-nutrition/parenteral-nutrition.html)"
+      },
+      {
+       "sNo": 5,
+       "blockId": "b272",
+       "page": 22,
+       "displayType": "PARAGRAPH",
+       "description": "[**Types of Feeding Tubes and Devices**](https://together.stjude.org/en-us/medical-care/clinical-nutrition/types-of-tubes-and-devices.html)"
+      }
+     ]
+    },
+    {
+     "subMenu": "SUPP6",
+     "sidebarCategory": "References",
+     "sidebarCategoryCode": "REFERENCES",
+     "section": "References",
+     "sectiondetails": [
+      {
+       "sNo": 1,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "US Food and Drug Administration, Institute for Safe Medication Practices. FDA and ISMP Lists of Look-Alike Drug Names with Recommended Tall Man Letters. 2023. https://home.ecri.org/blogs/ismp-resources/look-alike-drug-names-with-recommended-tall-man-mixed-case-letters",
+       "level": "N/A"
+      },
+      {
+       "sNo": 2,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Parniczky A, Abu-El-Haija M, Husain S, et al. EPC/HPSG evidence-based guidelines for the management of pediatric pancreatitis. Pancreatology. Mar 2018;18(2):146-160. doi:10.1016/j.pan.2018.01.001",
+       "level": "Level 2"
+      },
+      {
+       "sNo": 3,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Trout AT, Anupindi SA, Freeman AJ, et al. North American Society for Pediatric Gastroenterology, Hepatology and Nutrition and the Society for Pediatric Radiology joint position paper on noninvasive imaging of pediatric pancreatitis: literature summary and recommendations. J Pediatr Gastroenterol Nutr. Jan 1 2021;72(1):151-167. doi:10.1097/MPG.0000000000002964",
+       "level": "Level 2"
+      },
+      {
+       "sNo": 4,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Abu-El-Haija M, Kumar S, Quiros JA, et al. Management of acute pancreatitis in the pediatric population: a clinical report from the North American Society for Pediatric Gastroenterology, Hepatology and Nutrition Pancreas Committee. J Pediatr Gastroenterol Nutr. Jan 2018;66(1):159-176. doi:10.1097/MPG.0000000000001715",
+       "level": "Level 2"
+      },
+      {
+       "sNo": 5,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Freeman AJ, Maqbool A, Bellin MD, et al. Medical management of chronic pancreatitis in children: a position paper by the North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition Pancreas Committee. J Pediatr Gastroenterol Nutr. Feb 1 2021;72(2):324-340. doi:10.1097/MPG.0000000000003001",
+       "level": "Level 2"
+      },
+      {
+       "sNo": 6,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Abu-El-Haija M, Uc A, Werlin SL, et al. Nutritional considerations in pediatric pancreatitis: a position paper from the NASPGHAN Pancreas Committee and ESPGHAN Cystic Fibrosis/Pancreas Working Group. J Pediatr Gastroenterol Nutr. Jul 2018;67(1):131-143. doi:10.1097/MPG.0000000000002023",
+       "level": "Level 2"
+      },
+      {
+       "sNo": 7,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Baron TH, DiMaio CJ, Wang AY, Morgan KA. American Gastroenterological Association clinical practice update: management of pancreatic necrosis. Gastroenterology. Jan 2020;158(1):67-75 e1. doi:10.1053/j.gastro.2019.07.064",
+       "level": "Level 5"
+      },
+      {
+       "sNo": 8,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Moppett J. A study looking at treatment for children and young adults with newly diagnosed acute lymphoblastic leukaemia (AllTogether-1) Cancer Research UK trial number: CRUK/18/007. Reviewed November 7, 2024. Accessed December 2, 2024. [https://www.cancerresearchuk.org/about-cancer/find-a-clinical-trial/a-study-looking-at-treatment-children-young-adults-with-newly-diagnosed-acute-lymphoblatic-leukaemia-alltogether1](https://www.cancerresearchuk.org/about-cancer/find-a-clinical-trial/a-study-looking-at-treatment-children-young-adults-with-newly-diagnosed-acute-lymphoblatic-leukaemia-alltogether1)",
+       "level": "Level 5"
+      },
+      {
+       "sNo": 9,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "Children’s Oncology Group. A Phase 3 Trial Investigating Blinatumomab (IND# 117467, NSC# 765986) in Combination with Chemotherapy in Patients with Newly Diagnosed Standard Risk or Down syndrome B-Lymphoblastic Leukemia (B-ALL) and the Treatment of Patients with Localized B-Lymphoblastic Lymphoma (B-LLy). 2024.",
+       "level": "Level 5"
+      },
+      {
+       "sNo": 10,
+       "displayType": "ORDEREDLIST",
+       "bulletHierarchy": "1",
+       "description": "St. Jude Children’s Research Hospital. Total Therapy XVII for newly diagnosed patients with acute lymphoblastic leukemia and lymphoma. ClinicalTrials.gov identifier: NCI-2017-00582. Updated November 26, 2024. Accessed December 2, 2024. [https://clinicaltrials.gov/ct2/show/NCT03117751](https://clinicaltrials.gov/ct2/show/NCT03117751).",
+       "level": "Level 5"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

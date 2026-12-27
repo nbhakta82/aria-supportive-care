@@ -1,0 +1,254 @@
+{
+ "comment": "The recipe of this topic: which parts of the CPR go to which tab and section. See docs/ADD-A-TOPIC.md.",
+ "key": "SEPSIS_SUPP",
+ "slug": "sepsis",
+ "name": "Sepsis",
+ "itemCode": null,
+ "stage": "pathway",
+ "sectionLinks": {"Infection Management section": "ANTIMICROBIALS"},
+ "start": {"section": "RESUSCITATION", "label": "the first hour"},
+ "review": {
+  "level": "global",
+  "note": "Pages built from the CPR; the pages themselves are not yet reviewed. The lead asked for the pathway on 27 December 2026. The CPR describes global context review as part of its method, but the files do not say when it was completed for this version: to be confirmed."
+ },
+ "pagesVersion": "0.1.0",
+ "reviewed": false,
+ "tabs": [
+  {
+   "code": "SUPP15",
+   "label": "Background",
+   "sections": [
+    {
+     "code": "OVERVIEW",
+     "label": "Background and Definition(s)",
+     "from": [
+      "Background and Definition(s)"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SUPP2",
+   "label": "Diagnosis",
+   "sections": [
+    {
+     "code": "RECOGNITION",
+     "label": "Early Recognition and Initial Assessment",
+     "from": [
+      "Diagnosis > Early Recognition and Initial Assessment"
+     ]
+    },
+    {
+     "code": "INFECTION",
+     "label": "Diagnosis of Infection",
+     "from": [
+      "Diagnosis > Diagnosis of Infection"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SUPP4",
+   "label": "Initial Management",
+   "sections": [
+    {
+     "code": "RESUSCITATION",
+     "label": "Initial Resuscitation and Management",
+     "from": [
+      "Initial Management > Initial Resuscitation and Management/"
+     ]
+    },
+    {
+     "code": "FLUIDS",
+     "label": "Fluid Resuscitation",
+     "from": [
+      "Initial Management > Initial Resuscitation and Management > Fluid Resuscitation"
+     ]
+    },
+    {
+     "code": "VASOACTIVE",
+     "label": "Vasoactive Agents",
+     "from": [
+      "Initial Management > Initial Resuscitation and Management > Vasoactive Agents"
+     ]
+    },
+    {
+     "code": "ANTIMICROBIALS",
+     "label": "Initiation of Antimicrobials",
+     "from": [
+      "Initial Management > Infection Management/",
+      "Initial Management > Infection Management > Initiation of Antimicrobials"
+     ]
+    },
+    {
+     "code": "SELECTION",
+     "label": "Selection of Antimicrobials",
+     "from": [
+      "Initial Management > Infection Management > Selection of Antimicrobials"
+     ]
+    },
+    {
+     "code": "SOURCE",
+     "label": "Source Control",
+     "from": [
+      "Initial Management > Infection Management > Source Control"
+     ]
+    },
+    {
+     "code": "DEESCALATION",
+     "label": "De-Escalating Antimicrobial Therapy",
+     "from": [
+      "Initial Management > Infection Management > De-Escalating Antimicrobial Therapy"
+     ]
+    },
+    {
+     "code": "INTERDISCIPLINARY",
+     "label": "Interdisciplinary Evaluation and Collaborative Decision-Making",
+     "from": [
+      "Initial Management > Interdisciplinary Evaluation and Collaborative Decision-Making"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SUPP7",
+   "label": "Ongoing Management",
+   "sections": [
+    {
+     "code": "OXYGENATION",
+     "label": "Oxygenation and Ventilation",
+     "from": [
+      "Ongoing Management > Oxygenation and Ventilation"
+     ]
+    },
+    {
+     "code": "CORTICOSTEROIDS",
+     "label": "Corticosteroids",
+     "from": [
+      "Ongoing Management > Corticosteroids"
+     ]
+    },
+    {
+     "code": "TEMPERATURE",
+     "label": "Body Temperature",
+     "from": [
+      "Ongoing Management > Body Temperature"
+     ]
+    },
+    {
+     "code": "BLOOD",
+     "label": "Blood Product Support",
+     "from": [
+      "Ongoing Management > Blood Product Support/",
+      "Ongoing Management > Blood Product Support > Packed Red Blood Cells (pRBCs)",
+      "Ongoing Management > Blood Product Support > Platelet Transfusion",
+      "Ongoing Management > Blood Product Support > Fresh Frozen Plasma (FFP)"
+     ]
+    },
+    {
+     "code": "RENAL",
+     "label": "Plasma Exchange and Renal Replacement",
+     "from": [
+      "Ongoing Management > Blood Product Support > Plasma Exchange and Renal Replacement"
+     ]
+    },
+    {
+     "code": "IVIG",
+     "label": "IV Immune Globulin (IVIG)",
+     "from": [
+      "Ongoing Management > Blood Product Support > IV Immune Globulin (IVIG)"
+     ]
+    },
+    {
+     "code": "GLUCOSE",
+     "label": "Glucose Control",
+     "from": [
+      "Ongoing Management > Endocrine and Metabolic/",
+      "Ongoing Management > Endocrine and Metabolic > Glucose Control"
+     ]
+    },
+    {
+     "code": "THYROID",
+     "label": "Thyroid Function",
+     "from": [
+      "Ongoing Management > Endocrine and Metabolic > Thyroid Function"
+     ]
+    },
+    {
+     "code": "NUTRITION",
+     "label": "Nutrition",
+     "from": [
+      "Ongoing Management > Endocrine and Metabolic > Nutrition"
+     ]
+    },
+    {
+     "code": "GIPROPHYLAXIS",
+     "label": "GI Prophylaxis",
+     "from": [
+      "Ongoing Management > Endocrine and Metabolic > GI Prophylaxis"
+     ]
+    },
+    {
+     "code": "DVT",
+     "label": "Deep Vein Thrombosis (DVT) Prophylaxis",
+     "from": [
+      "Ongoing Management > Deep Vein Thrombosis (DVT) Prophylaxis"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SUPP5",
+   "label": "Monitoring & Assessment",
+   "sections": [
+    {
+     "code": "CLINICAL",
+     "label": "Clinical Assessment",
+     "from": [
+      "Monitoring and Assessment > Clinical Assessment"
+     ]
+    },
+    {
+     "code": "LABORATORY",
+     "label": "Laboratory Studies",
+     "from": [
+      "Monitoring and Assessment > Laboratory Studies"
+     ]
+    },
+    {
+     "code": "SYSTEMS",
+     "label": "Organ Dysfunction Scoring; Institutional Systems and Processes",
+     "from": [
+      "Monitoring and Assessment > Organ Dysfunction Scoring",
+      "Monitoring and Assessment > Institutional Systems and Processes"
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SUPP6",
+   "label": "Resources",
+   "sections": [
+    {
+     "code": "RESOURCES",
+     "label": "Patient and Family Education",
+     "from": [
+      "Resources"
+     ]
+    }
+   ]
+  }
+ ],
+ "about": {
+  "from": [
+   "Preface",
+   "Tall Man Lettering",
+   "List of Abbreviations",
+   "Methodology",
+   "How to use this Document",
+   "Appendix I. Methodology",
+   "A Word About the Global Partners"
+  ]
+ },
+ "leftOut": []
+}

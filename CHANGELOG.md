@@ -1,5 +1,15 @@
 # Changes
 
+## 0.2.0, December 2026
+
+- **Two new topics with pathway and text: pancreatitis (CPR 1.6, September 2026) and sepsis (CPR 1.6, June 2026).** Drafts, not reviewed by a clinician. 42 new questions for experts.
+- What a reader is told differently: until now these two topics had no page here. Everything on them is new and comes from the two guidelines.
+- **Pathways on a phone** are a readable list of the boxes, each saying which answer it falls under; the whole drawing is one tap away. The text under a card opens it too, coming back returns to the box, and the section marks the words the box rests on.
+- **Finding the way with many topics:** ready topics stand first and marked, "Other topics" on every topic page, questions for experts grouped by topic, a table of topics in the README.
+- The CPR reader knows two more Word templates, keeps every bullet level, and takes the "adapted" symbol from where the PDF prints it.
+- Boxes of new pathways are measured and placed by a program (`pipeline/layout.py`).
+- Tests and the browser click-through find every topic by themselves.
+
 ## 0.1.4, December 2026
 
 - Headings: the landing banner's title has the weight of the survivorship one; a topic's title shrinks on phones as ARIA's does; the heading of a section is smaller than the topic's title above it. Nothing changes in the content.

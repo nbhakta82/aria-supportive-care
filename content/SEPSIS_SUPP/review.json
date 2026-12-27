@@ -1,0 +1,77 @@
+{
+ "comment": "Notes \"Under review\" on the pages; the numbers are those of src/host/review-form.json.",
+ "points": [
+  {
+   "number": 30,
+   "sections": [
+    "ANTIMICROBIALS"
+   ],
+   "pathway": true,
+   "note": "It is not fully clear whether the one-hour target for antibiotics also holds without shock."
+  },
+  {
+   "number": 31,
+   "sections": [
+    "FLUIDS"
+   ],
+   "pathway": true,
+   "note": "Without an ICU: unclear whether significant hypovolemia with normal blood pressure calls for a bolus."
+  },
+  {
+   "number": 43,
+   "sections": [
+    "RESUSCITATION"
+   ],
+   "pathway": true,
+   "note": "The guideline does not say whether the whole first-hour bundle is meant for suspected sepsis without organ dysfunction."
+  },
+  {
+   "number": 32,
+   "sections": [
+    "VASOACTIVE"
+   ],
+   "pathway": true,
+   "note": "No fluid volume is fixed as the point to start vasoactive agents."
+  },
+  {
+   "number": 34,
+   "sections": [
+    "CORTICOSTEROIDS"
+   ],
+   "pathway": true,
+   "note": "\"Recent\" steroid exposure is not defined, and refractory shock without steroid exposure is not covered."
+  },
+  {
+   "number": 38,
+   "sections": [
+    "DEESCALATION"
+   ],
+   "pathway": true,
+   "note": "Neutrophil recovery is not among the conditions for stopping antibiotics."
+  },
+  {
+   "number": 33,
+   "sections": [
+    "VASOACTIVE"
+   ],
+   "pathway": false,
+   "note": "Only one dose, for low-dose epinephrine, is given."
+  },
+  {
+   "number": 36,
+   "sections": [
+    "RECOGNITION"
+   ],
+   "pathway": false,
+   "note": "The sentence comparing ear and armpit temperatures needs checking."
+  },
+  {
+   "number": 40,
+   "sections": [
+    "IVIG"
+   ],
+   "pathway": false,
+   "note": "Only one of the two dose schemes for toxic shock syndrome says which body weight to use."
+  }
+ ]
+}

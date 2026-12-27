@@ -1,0 +1,859 @@
+{
+ "meta": {
+  "topic": "Sepsis and septic shock",
+  "status": "DRAFT - not clinically reviewed. Open questions for the experts are in src/host/review-form.json.",
+  "sourceOfTruth": "Sepsis and Septic Shock in Children with Cancer, Clinical Practice Recommendations, Version 1.6, June 2026 (sources/SEPSIS_SUPP/cpr.pdf). Page numbers are PDF pages.",
+  "rootId": "Sepsis_Jun2026",
+  "title": "Sepsis and septic shock clinical pathway",
+  "description": "For children with cancer and suspected sepsis or septic shock: recognition; the first-hour bundle with blood cultures, antibiotics and fluids side by side; vasoactive agents for persistent hypoperfusion; what to do without an ICU or critical care; then reassessment of antimicrobials, monitoring and ongoing management."
+ },
+ "width": 1222,
+ "rows": [
+  [
+   "NODE_INFECTION_Blood Cultures",
+   "NODE_ANTIMICROBIALS_Antibiotics",
+   "NODE_CLINICAL_Monitoring"
+  ],
+  [
+   "NODE_SELECTION_Selection of Antimicrobials",
+   "NODE_SOURCE_Source Control"
+  ]
+ ],
+ "nodes": [
+  {
+   "id": "NODE_OVERVIEW_Sepsis and Septic Shock",
+   "kind": "title",
+   "opens": "OVERVIEW",
+   "title": [
+    "Sepsis and Septic Shock"
+   ],
+   "source": "p.1 title: \"Sepsis and Septic Shock in Children with Cancer\"",
+   "x": 15,
+   "y": 70,
+   "w": 250
+  },
+  {
+   "id": "NODE_RECOGNITION_Early Recognition",
+   "kind": "section",
+   "opens": "RECOGNITION",
+   "title": [
+    "Early Recognition"
+   ],
+   "text": [
+    "Severe infection may occur without a documented fever, or with hypothermia (<36°C).",
+    "",
+    "Screen systematically in acute illness (eg, fever and neutropenia); early signs of infection may precede overt organ dysfunction.",
+    "",
+    "Sepsis: life-threatening organ dysfunction caused by a dysregulated host response to infection.",
+    "",
+    "Assess intravascular volume status, fluid responsiveness and fluid tolerance from the first (zero-minute) evaluation, and reassess frequently.",
+    "",
+    "Fever and neutropenia: see also the ARIA recommendations for Fever and Neutropenia.",
+    "",
+    "Septic shock: poor perfusion or hypotension (often late). Also lactate, if measurable, still elevated despite adequate volume resuscitation."
+   ],
+   "source": "p.16: \"Suspect and promptly recognize sepsis in children with cancer presenting with acute illness (eg, fever and neutropenia), suspected or confirmed infection, and life-threatening organ dysfunction\"; \"Hypotension (often a late and ominous sign in children)\"; p.17: \"Suspect and promptly recognize septic shock in patients presenting with the following clinical features\"; \"Signs of poor perfusion (shock)\"; \"Elevated serum lactate level despite adequate volume resuscitation (if lactate measurement is available).\" p.16: \"Severe infection may occur in children even without a documented fever, or with hypothermia.\" p.15: \"Use a systematic screening process to support the early recognition and treatment of sepsis\"; p.14: \"early signs of infection may precede overt organ dysfunction\"; \"life-threatening organ dysfunction caused by a dysregulated host response to infection.\"; p.20: \"Begin assessment of intravascular volume status, fluid responsiveness, and fluid tolerance at the initial (zero-minute) evaluation and reassess frequently.\"; p.16: \"Hypothermia (temperature <36°C)\"; p.17: \"For more information on fever and neutropenia, refer to the ARIA Guide Clinical Practice Recommendations for Fever and Neutropenia.\"",
+   "x": 317,
+   "w": 340,
+   "middle": "NODE_OVERVIEW_Sepsis and Septic Shock"
+  },
+  {
+   "id": "NODE_DECISION_Sepsis suspected",
+   "kind": "decision",
+   "title": [
+    "Sepsis or",
+    "septic shock",
+    "suspected?"
+   ],
+   "source": "Entry question, not guideline wording. Basis, p.16: \"Suspect and promptly recognize sepsis in children with cancer presenting with acute illness\"; p.17: \"Suspect and promptly recognize septic shock in patients presenting with the following clinical features\"",
+   "cx": 830,
+   "middle": "NODE_OVERVIEW_Sepsis and Septic Shock"
+  },
+  {
+   "id": "NODE_NOTE_Not suspected",
+   "kind": "note",
+   "text": [
+    "Continue systematic screening.",
+    "",
+    "Fever and neutropenia: see its recommendations too."
+   ],
+   "source": "The answer is not guideline wording. Basis, p.15: \"Use a systematic screening process to support the early recognition and treatment of sepsis, septic shock, and sepsis-associated organ dysfunction in children with cancer presenting with acute illness\"; p.17: \"For more information on fever and neutropenia, refer to the ARIA Guide Clinical Practice Recommendations for Fever and Neutropenia.\"",
+   "x": 955,
+   "w": 200,
+   "middle": "NODE_DECISION_Sepsis suspected"
+  },
+  {
+   "id": "NODE_NOTE_At suspicion",
+   "kind": "note",
+   "align": "center",
+   "text": [
+    "At suspicion: start all that apply, together"
+   ],
+   "w": 260,
+   "cx": 830,
+   "under": [
+    "NODE_RECOGNITION_Early Recognition",
+    "NODE_DECISION_Sepsis suspected"
+   ],
+   "gap": 50,
+   "source": "An arrangement, not guideline wording. p.23: \"Administer antibiotics as soon as possible in children with cancer with suspected sepsis or septic shock.\"; p.17: \"Obtain blood cultures in all children with suspected sepsis or septic shock\"; p.35: \"in all children with suspected or confirmed sepsis\""
+  },
+  {
+   "id": "NODE_INFECTION_Blood Cultures",
+   "kind": "section",
+   "opens": "INFECTION",
+   "title": [
+    "Blood Cultures"
+   ],
+   "text": [
+    "In all children, before antimicrobials whenever possible, without delaying them.",
+    "",
+    "Consider two sets, when possible."
+   ],
+   "source": "p.19: \"Collect blood cultures\"; p.17: \"Obtain blood cultures in all children with suspected sepsis or septic shock\"; \"Obtain blood cultures prior to initiation of antimicrobial therapy whenever possible without delaying antimicrobial administration beyond recommended timeframes.\"; \"Consider obtaining two sets of blood cultures, when possible, to improve diagnostic yield\" p.17: \"Consider obtaining two sets of blood cultures, when possible, to improve diagnostic yield\"",
+   "x": 15,
+   "w": 256,
+   "under": [
+    "NODE_NOTE_At suspicion"
+   ],
+   "gap": 44
+  },
+  {
+   "id": "NODE_ANTIMICROBIALS_Antibiotics",
+   "kind": "section",
+   "opens": "ANTIMICROBIALS",
+   "title": [
+    "Antibiotics"
+   ],
+   "text": [
+    "Empiric broad-spectrum, as soon as possible, ideally within one hour of recognition.",
+    "",
+    "Without shock: also as soon as possible."
+   ],
+   "source": "p.19: \"Administer appropriate antibiotics\"; p.23: \"Start empiric broad-spectrum antibiotics as soon as possible, ideally within one hour of recognition of sepsis or septic shock.\"; \"In patients with suspected sepsis without shock:\"; \"Start antibiotic treatment as soon as possible.\"; \"Although general pediatric guidelines may recommend up to 3 hours for antibiotic administration, antibiotics should be started as soon as possible in children with cancer.\"",
+   "x": 283,
+   "w": 272,
+   "under": [
+    "NODE_NOTE_At suspicion"
+   ],
+   "gap": 44
+  },
+  {
+   "id": "NODE_CLINICAL_Monitoring",
+   "kind": "section",
+   "opens": "CLINICAL",
+   "title": [
+    "Monitoring"
+   ],
+   "text": [
+    "Vital signs, urine output, mental status.",
+    "",
+    "Shock or vasoactive infusions: continuous ECG monitoring."
+   ],
+   "source": "p.35: \"Monitor the following clinical parameters in all children with suspected or confirmed sepsis, with escalation of monitoring intensity based on illness severity (septic shock)\"; \"Temperature, heart rate, respiratory rate, pulse oximetry, blood pressure (non-invasive initially; invasive if indicated), urine output, and mental status.\"; \"Continuous electrocardiographic monitoring is recommended for children with septic shock or those receiving vasoactive infusions\"",
+   "x": 605,
+   "w": 186,
+   "under": [
+    "NODE_NOTE_At suspicion"
+   ],
+   "gap": 44
+  },
+  {
+   "id": "NODE_CORTICOSTEROIDS_Stress-Dose Hydrocortisone",
+   "kind": "section",
+   "opens": "CORTICOSTEROIDS",
+   "title": [
+    "Hydrocortisone"
+   ],
+   "text": [
+    "Recent or ongoing steroids in cancer treatment: consider early stress-dose, before fluid-refractory shock or vasoactive support.",
+    "",
+    "Commonly 50-100 mg/m²/day divided every 6 hours, not above institutional maximums or typical stress-dose ranges.",
+    "",
+    "Septic shock on hydrocortisone: monitor sodium and glucose, assess for neuromuscular weakness."
+   ],
+   "source": "p.29: \"Monitor sodium and glucose levels and assess for neuromuscular weakness in children with septic shock receiving hydrocortisone.\"; \"Consider early administration of stress-dose hydrocortisone in children with cancer who have recent or ongoing steroid exposure as part of their treatment\"; \"When indicated, hydrocortisone should be administered prior to the onset of fluid-refractory septic shock or the initiation of inotropes or vasoactive support, rather than delayed until shock becomes refractory.\"; \"A commonly used stress-dose regimen is hydrocortisone 50-100 mg/m²/day divided every 6 hours (not to exceed institutional maximums or typical stress-dose ranges).\" p.29: \"not to exceed institutional maximums or typical stress-dose ranges\"",
+   "x": 845,
+   "w": 362,
+   "under": [
+    "NODE_NOTE_At suspicion"
+   ],
+   "gap": 44
+  },
+  {
+   "id": "NODE_SELECTION_Selection of Antimicrobials",
+   "kind": "section",
+   "opens": "SELECTION",
+   "title": [
+    "Selection of",
+    "Antimicrobials"
+   ],
+   "text": [
+    "By local protocols and resistance patterns.",
+    "",
+    "Chemotherapy- or HCT-associated neutropenia, typically: antipseudomonal beta-lactam, fourth-generation cephalosporin or carbapenem."
+   ],
+   "source": "p.24: \"initiate empiric broad-spectrum antibiotic treatment with one or more antimicrobials that provide adequate coverage for the most likely causative pathogens, guided by established local protocols and resistance patterns.\"; \"Consult an infectious disease specialist, when available, for guidance in all patients with sepsis.\" p.24: \"Typically, an antipseudomonal beta-lactam, or a fourth-generation cephalosporin, or a carbapenem is used in the treatment of sepsis in patients with chemotherapy- or HCT-associated neutropenia.\"",
+   "x": 329,
+   "w": 226,
+   "under": [
+    "NODE_INFECTION_Blood Cultures",
+    "NODE_ANTIMICROBIALS_Antibiotics"
+   ],
+   "gap": 40,
+   "h": 66
+  },
+  {
+   "id": "NODE_SOURCE_Source Control",
+   "kind": "section",
+   "opens": "SOURCE",
+   "title": [
+    "Source Control"
+   ],
+   "text": [
+    "Confirmed source device: if instability or signs of sepsis persist despite adequate therapy, remove after alternative access.",
+    "",
+    "Confirmed catheter infection: S. aureus or Candida, always remove early; tunnel or pocket infection, remove; Gram-negative catheter-related bloodstream infection, remove within 48-72 hours."
+   ],
+   "source": "p.25: \"Implement interventions for timely control of the infection source\"; \"Remove intravascular access devices that are confirmed to be the source for sepsis or septic shock after alternative vascular access has been established, if instability or signs of sepsis persist despite adequate therapy.\"; \"Early removal is always recommended for confirmed infection with S. aureus or Candida spp.\" p.25: \"Remove the catheter in patients with tunnel and pocket infections.\"; \"Remove the catheter within 48-72 hours for catheter-related bloodstream infections involving Gram-negative bacteria.\"",
+   "x": 15,
+   "w": 296,
+   "under": [
+    "NODE_INFECTION_Blood Cultures",
+    "NODE_ANTIMICROBIALS_Antibiotics"
+   ],
+   "gap": 40,
+   "h": 66
+  },
+  {
+   "id": "NODE_DEESCALATION_Reassess Antimicrobials",
+   "kind": "section",
+   "opens": "DEESCALATION",
+   "title": [
+    "Reassess Antimicrobials"
+   ],
+   "text": [
+    "Within 48 hours of initiation and daily thereafter: continue, narrow or discontinue. Consider host risk factors (eg, neutropenia, prior antimicrobial exposure, comorbidities).",
+    "",
+    "Culture-negative sepsis: consider narrowing, shortening (eg, 5-7 days) or discontinuing antibacterials, in discussion with infectious disease or microbiology experts, when available, if all: no bacterial pathogen after appropriate cultures; shock and/or organ dysfunction resolved with clinical improvement; no ongoing concern for uncontrolled source."
+   ],
+   "source": "p.26: \"Reassess antimicrobial therapy within 48 hours of initiation and daily thereafter in children with sepsis, septic shock, or sepsis-associated organ dysfunction to determine the need for continuation, narrowing, or discontinuation of therapy.\"; \"Consider narrowing antimicrobial coverage, shortening duration (eg, 5-7 days), or discontinuing empiric antibacterial therapy in children with culture-negative sepsis\"; \"provided all of the following conditions are present\"; \"No bacterial pathogen was identified after appropriate cultures.\"; \"Clinical improvement with resolution of shock and/or organ dysfunction.\"; \"No ongoing concerns for uncontrolled source of infection.\" p.26: \"in discussion with infectious disease or microbiology experts (when available)\"; \"Host risk factors (eg, neutropenia, prior antimicrobial exposure, comorbidities)\"",
+   "x": 15,
+   "w": 540,
+   "under": [
+    "NODE_SELECTION_Selection of Antimicrobials",
+    "NODE_SOURCE_Source Control"
+   ],
+   "gap": 44
+  },
+  {
+   "id": "NODE_DECISION_Shock or organ dysfunction",
+   "kind": "decision",
+   "title": [
+    "Septic shock or",
+    "other sepsis-associated",
+    "organ dysfunction?"
+   ],
+   "cx": 830,
+   "under": [
+    "NODE_CLINICAL_Monitoring",
+    "NODE_CORTICOSTEROIDS_Stress-Dose Hydrocortisone"
+   ],
+   "gap": 44,
+   "source": "The question is not guideline wording; it is the group the bundle is for. p.19: \"Follow a sepsis management bundle for children with septic shock or other sepsis-associated organ dysfunction within the first hour of management\""
+  },
+  {
+   "id": "NODE_NOTE_Reassess frequently",
+   "kind": "note",
+   "align": "center",
+   "text": [
+    "Reassess frequently."
+   ],
+   "x": 990,
+   "w": 150,
+   "middle": "NODE_DECISION_Shock or organ dysfunction",
+   "source": "p.20: \"reassess frequently.\""
+  },
+  {
+   "id": "NODE_RESUSCITATION_First Hour Bundle",
+   "kind": "section",
+   "opens": "RESUSCITATION",
+   "title": [
+    "First Hour: Start Immediately"
+   ],
+   "text": [
+    "Do not wait for laboratory results.",
+    "",
+    "IV/intraosseous access. In shock without access, if IV cannot be promptly obtained: intraosseous within the first 5 minutes.",
+    "",
+    "Measure lactate, if rapidly available. Consider oxygen. Consult a qualified provider promptly."
+   ],
+   "source": "p.19: \"Follow a sepsis management bundle for children with septic shock or other sepsis-associated organ dysfunction within the first hour of management, including\"; \"Obtain IV/intraosseous access\"; \"In children presenting with septic shock without existing vascular access, and in whom IV access cannot be promptly obtained, intraosseous access should be established within the first 5 minutes\"; \"Measure lactate levels\"; \"Consider administering oxygen.\"; \"Consult a qualified provider or clinician promptly for treatment recommendations.\"; \"Initiate treatment for sepsis and septic shock immediately. Do not delay therapy while waiting for laboratory results\"; \"Measure blood lactate levels, if possible\"",
+   "x": 605,
+   "w": 318,
+   "under": [
+    "NODE_DECISION_Shock or organ dysfunction"
+   ],
+   "gap": 56
+  },
+  {
+   "id": "NODE_ADAPT_Transfer",
+   "kind": "adaptation",
+   "heading": [
+    "Critical care services unavailable:"
+   ],
+   "text": [
+    "Consider referral after initial stabilization and starting antimicrobials.",
+    "",
+    "Maintain resuscitation without interruption until the patient is formally received."
+   ],
+   "source": "p.19: \"When critical care services are unavailable, referral to a specialized center capable of managing sepsis or septic shock should be considered after initial stabilization and initiation of antimicrobial therapy.\"; \"Maintain resuscitative measures (such as fluid resuscitation and/or vasoactive infusions) without interruption during interfacility transport until the patient is formally received by the destination unit.\"",
+   "x": 947,
+   "w": 260,
+   "under": [
+    "NODE_DECISION_Shock or organ dysfunction"
+   ],
+   "gap": 56
+  },
+  {
+   "id": "NODE_FLUIDS_Fluid Resuscitation",
+   "kind": "section",
+   "opens": "FLUIDS",
+   "title": [
+    "Fluid Resuscitation"
+   ],
+   "text": [
+    "With ICU: up to 40-60 mL/kg (10-20 mL/kg per bolus) over the first hour.",
+    "",
+    "Reassess after every bolus; discontinue if shock resolves or signs of fluid overload develop.",
+    "",
+    "Consider 5-10 mL/kg boluses: serious lung injury, myocardial dysfunction, no hypotension or serious hypovolemia, or HCT at high risk for pulmonary complications or SOS.",
+    "",
+    "All settings: balanced or buffered crystalloids or sodium chloride 0.9%, as available; no artificial colloids. Consider vasopressors with or early during fluids if hemodynamically unstable or further fluid is not appropriate."
+   ],
+   "source": "p.19: \"Start fluid resuscitation\"; p.20, For Healthcare Systems with ICU Availability: \"Administer up to 40-60 mL/kg in bolus fluid (10-20 mL/kg per bolus) over the first hour of initial resuscitation.\"; \"Reassess hemodynamic status after every fluid bolus\"; \"discontinue if shock resolves\"; \"Discontinue if signs of fluid overload develop (eg, pulmonary edema, crackles on auscultation, new/worsening hepatomegaly).\"; \"Consider using a lower volume of fluid resuscitation (5-10 mL/kg boluses) in patients with serious lung injury, myocardial dysfunction, absence of hypotension or serious hypovolemia, or in hematopoietic cell transplant (HCT) patients who are at high risk for pulmonary complications or hepatic sinusoidal obstruction syndrome (SOS).\"; p.21: \"Use either balanced or buffered crystalloids (eg, Ringer’s lactate or similar) or sodium chloride 0.9%, as available\"; \"Do not use artificial colloids (eg, hydroxyethyl starch) in patients with sepsis or septic shock.\" p.21: \"Use either balanced or buffered crystalloids (eg, Ringer’s lactate or similar) or sodium chloride 0.9%, as available\"; \"Do not use artificial colloids\"; p.20: \"Consider administering vasopressors simultaneously or early during initial fluid resuscitation in patients with sepsis or septic shock who are hemodynamically unstable or when further fluid administration is not appropriate.\"; \"HCT) patients who are at high risk for pulmonary complications or hepatic sinusoidal obstruction syndrome (SOS)\"",
+   "x": 605,
+   "w": 318,
+   "under": [
+    "NODE_RESUSCITATION_First Hour Bundle",
+    "NODE_ADAPT_Transfer"
+   ],
+   "gap": 40
+  },
+  {
+   "id": "NODE_ADAPT_No ICU",
+   "kind": "adaptation",
+   "heading": [
+    "No ICU available:"
+   ],
+   "text": [
+    "Hypotension: up to 40 mL/kg (10-20 mL/kg per bolus) over the first hour.",
+    "",
+    "Reassess after every bolus; discontinue if fluid overload develops or shock resolves.",
+    "",
+    "Neither hypotension nor signs of significant hypovolemia: no boluses; start maintenance fluids."
+   ],
+   "source": "p.20, For Healthcare Systems with No ICU Availability: \"Administer up to 40 mL/kg in bolus fluid (10-20 mL/kg per bolus) over the first hour of resuscitation if hypotension is present.\"; \"Discontinue if signs of fluid overload develop (eg, pulmonary edema, crackles on auscultation, new/worsening hepatomegaly) or if shock resolves.\"; \"Do not administer fluid boluses without hypotension or signs of significant hypovolemia. Instead, start maintenance fluids.\"",
+   "x": 947,
+   "w": 260,
+   "under": [
+    "NODE_RESUSCITATION_First Hour Bundle",
+    "NODE_ADAPT_Transfer"
+   ],
+   "gap": 40
+  },
+  {
+   "id": "NODE_DECISION_Persistent hypoperfusion",
+   "kind": "decision",
+   "title": [
+    "Persistent signs",
+    "of hypoperfusion",
+    "despite adequate",
+    "fluid resuscitation?"
+   ],
+   "source": "p.19: \"Administer vasoactive agents for persistent shock.\"; p.22: \"Initiate vasoactive therapy as soon as possible in children with septic shock who show persistent signs of hypoperfusion despite adequate fluid resuscitation.\"; No, p.20: \"discontinue if shock resolves\"",
+   "cx": 764,
+   "under": [
+    "NODE_FLUIDS_Fluid Resuscitation",
+    "NODE_ADAPT_No ICU"
+   ],
+   "gap": 40
+  },
+  {
+   "id": "NODE_NOTE_Reassess and monitor",
+   "kind": "note",
+   "align": "center",
+   "text": [
+    "Reassess frequently."
+   ],
+   "x": 990,
+   "w": 150,
+   "middle": "NODE_DECISION_Persistent hypoperfusion",
+   "source": "p.20: \"reassess frequently.\""
+  },
+  {
+   "id": "NODE_VASOACTIVE_Vasoactive Agents",
+   "kind": "section",
+   "opens": "VASOACTIVE",
+   "title": [
+    "Vasoactive Agents"
+   ],
+   "text": [
+    "As soon as possible. First line: epinephrine or norepinephrine, where available.",
+    "",
+    "Suspected myocardial dysfunction or low cardiac output: low-dose epinephrine may be used (eg, 0.02-0.05 µg/kg/min)."
+   ],
+   "source": "p.22: \"Initiate vasoactive therapy as soon as possible in children with septic shock who show persistent signs of hypoperfusion despite adequate fluid resuscitation.\"; \"Use epinephrine or norepinephrine as the first-line vasoactive infusion in children with septic shock where available, rather than dopamine.\"; p.23: \"Administer vasoactive drugs available using the lowest effective concentration if administering via peripheral access (when central venous access is not immediately available), or via the intraosseous route.\" p.22: \"Initiate low-dose epinephrine (eg, 0.02-0.05 µg/kg/min) when myocardial dysfunction or low cardiac output is suspected\"",
+   "x": 605,
+   "w": 318,
+   "under": [
+    "NODE_DECISION_Persistent hypoperfusion"
+   ],
+   "gap": 56
+  },
+  {
+   "id": "NODE_ADAPT_Dopamine",
+   "kind": "adaptation",
+   "heading": [
+    "Neither epinephrine nor norepinephrine readily available:"
+   ],
+   "text": [
+    "Dopamine may be considered.",
+    "",
+    "Higher risk of arrhythmias; linked to immune suppression and endocrine effects: consider carefully in immunocompromised children."
+   ],
+   "source": "p.22: \"Dopamine is associated with a higher risk of arrhythmias and has been linked to immune suppression and endocrine effects, including suppression of prolactin and growth hormone secretion.\"; \"These risks should be carefully considered when selecting vasoactive therapy in immunocompromised children.\"; \"Dopamine may be considered, either peripherally or centrally, only when epinephrine or norepinephrine are not readily available.\"; p.22: \"Use epinephrine or norepinephrine as the first-line vasoactive infusion in children with septic shock where available, rather than dopamine.\"; \"Dopamine is associated with a higher risk of arrhythmias\"",
+   "x": 947,
+   "w": 230,
+   "under": [
+    "NODE_DECISION_Persistent hypoperfusion"
+   ],
+   "gap": 56
+  },
+  {
+   "id": "NODE_NOTE_Ongoing management",
+   "kind": "note",
+   "align": "center",
+   "text": [
+    "Ongoing management"
+   ],
+   "x": 205,
+   "w": 160,
+   "under": [
+    "NODE_DEESCALATION_Reassess Antimicrobials"
+   ],
+   "gap": 44,
+   "source": "p.28 heading: \"Ongoing Management\""
+  },
+  {
+   "id": "NODE_OXYGENATION_Oxygenation and Ventilation",
+   "kind": "section",
+   "opens": "OXYGENATION",
+   "title": [
+    "Oxygenation and",
+    "Ventilation"
+   ],
+   "text": [
+    "Ventilation needed or anticipated (mechanical), not feasible or available here: do not delay transport to a higher level of care. Maintain resuscitation without interruption until the patient is formally received."
+   ],
+   "source": "p.28: \"Do not delay transport to a higher level of care for children who need or are anticipated to need mechanical ventilation if it is not feasible or available at the current center.\"; p.19: \"Maintain resuscitative measures (such as fluid resuscitation and/or vasoactive infusions) without interruption during interfacility transport until the patient is formally received by the destination unit.\"; p.28: \"Do not use etomidate during intubation in children with septic shock or other sepsis-associated organ dysfunction\"; \"Do not use inhaled nitric oxide (iNO) routinely in all children with sepsis-related PARDS.\"",
+   "x": 15,
+   "w": 250,
+   "h": 66,
+   "under": [
+    "NODE_NOTE_Ongoing management"
+   ],
+   "gap": 20
+  },
+  {
+   "id": "NODE_BLOOD_Blood Products",
+   "kind": "section",
+   "opens": "BLOOD",
+   "title": [
+    "Blood Products"
+   ],
+   "source": "p.30: \"Avoid transfusing packed red blood cells (pRBCs) in children with septic shock or other sepsis-associated organ dysfunction that has resolved or is hemodynamically stabilized if the hemoglobin concentration is ≥7.0 g/dL.\"; \"Avoid transfusing platelets solely based on platelet count in non-bleeding children with sepsis, septic shock or sepsis-associated organ dysfunction and thrombocytopenia.\"; \"Avoid using prophylactic fresh frozen plasma (FFP) transfusion in children with septic shock or sepsis-related disseminated intravascular coagulation (DIC) in the absence of active bleeding or significant bleeding risk factors.\"",
+   "x": 305,
+   "w": 250,
+   "h": 66,
+   "under": [
+    "NODE_NOTE_Ongoing management"
+   ],
+   "gap": 20
+  },
+  {
+   "id": "NODE_RENAL_PLEX and RRT",
+   "kind": "section",
+   "opens": "RENAL",
+   "title": [
+    "Plasma Exchange and",
+    "Renal Replacement"
+   ],
+   "source": "p.31: \"Do not routinely use plasma exchange (PLEX) in children with septic shock or other sepsis-associated organ dysfunction in the absence of thrombocytopenia-associated multiple organ failure (TAMOF).\"; \"Use renal replacement therapy (RRT) to prevent or treat fluid overload in children with septic shock or other sepsis-associated organ dysfunction who are unresponsive to fluid restriction and diuretic therapy.\"",
+   "x": 15,
+   "w": 250,
+   "h": 66,
+   "under": [
+    "NODE_OXYGENATION_Oxygenation and Ventilation",
+    "NODE_BLOOD_Blood Products"
+   ],
+   "gap": 14
+  },
+  {
+   "id": "NODE_TEMPERATURE_Body Temperature",
+   "kind": "section",
+   "opens": "TEMPERATURE",
+   "title": [
+    "Body Temperature"
+   ],
+   "source": "p.29: \"Consider antipyretic therapy for fever in children with septic shock or other sepsis-associated organ dysfunction presenting with fever.\"; p.30: \"Consider attempting to slowly correct the body temperature of hypothermic patients (core body temperature <36°C).\"",
+   "x": 305,
+   "w": 250,
+   "h": 66,
+   "under": [
+    "NODE_OXYGENATION_Oxygenation and Ventilation",
+    "NODE_BLOOD_Blood Products"
+   ],
+   "gap": 14
+  },
+  {
+   "id": "NODE_THYROID_Thyroid Function",
+   "kind": "section",
+   "opens": "THYROID",
+   "title": [
+    "Thyroid Function"
+   ],
+   "source": "p.32: \"Avoid the routine measurement of thyroid hormone levels in children with sepsis or septic shock.\"; \"Avoid the routine use of levothyroxine in children with septic shock and other sepsis-associated organ dysfunction who demonstrate findings consistent with sick euthyroid syndrome (non-thyroidal illness).\"",
+   "x": 15,
+   "w": 250,
+   "h": 66,
+   "under": [
+    "NODE_RENAL_PLEX and RRT",
+    "NODE_TEMPERATURE_Body Temperature"
+   ],
+   "gap": 14
+  },
+  {
+   "id": "NODE_NUTRITION_Nutrition",
+   "kind": "section",
+   "opens": "NUTRITION",
+   "title": [
+    "Nutrition"
+   ],
+   "source": "p.33: \"Use enteral nutrition as the preferred method of feeding in children with sepsis or septic shock when the gastrointestinal tract is functional.\"; \"Start early enteral nutrition within 48 hours of admission in children with sepsis or septic shock who are adequately resuscitated and have no contraindications to enteral feeding.\"; p.34: \"Do not routinely supplement with glutamine, arginine, selenium, zinc, vitamin D, ascorbic acid, or thiamine\"; \"documented or highly suspected deficit of these micronutrients\"",
+   "x": 305,
+   "w": 250,
+   "h": 66,
+   "under": [
+    "NODE_RENAL_PLEX and RRT",
+    "NODE_TEMPERATURE_Body Temperature"
+   ],
+   "gap": 14
+  },
+  {
+   "id": "NODE_IVIG_IVIG",
+   "kind": "section",
+   "opens": "IVIG",
+   "title": [
+    "IV Immune Globulin"
+   ],
+   "source": "p.31: \"Avoid routine use of IVIG in children with septic shock or other sepsis-associated organ dysfunction solely for the purpose of augmenting passive immunity.\"; \"Consider IVIG administration, if available, in select patients\"",
+   "x": 15,
+   "w": 250,
+   "h": 66,
+   "under": [
+    "NODE_THYROID_Thyroid Function",
+    "NODE_NUTRITION_Nutrition"
+   ],
+   "gap": 14
+  },
+  {
+   "id": "NODE_GIPROPHYLAXIS_GI Prophylaxis",
+   "kind": "section",
+   "opens": "GIPROPHYLAXIS",
+   "title": [
+    "GI Prophylaxis"
+   ],
+   "source": "p.34: \"Avoid the routine use of stress ulcer prophylaxis in critically ill children with septic shock or other sepsis-associated organ dysfunction, except in patients with important risk factors for gastrointestinal bleeding\"",
+   "x": 305,
+   "w": 250,
+   "h": 66,
+   "under": [
+    "NODE_THYROID_Thyroid Function",
+    "NODE_NUTRITION_Nutrition"
+   ],
+   "gap": 14
+  },
+  {
+   "id": "NODE_GLUCOSE_Glucose Control",
+   "kind": "section",
+   "opens": "GLUCOSE",
+   "title": [
+    "Glucose Control"
+   ],
+   "source": "p.32: \"Consider targeting blood glucose levels below 180 mg/dL (10 mmol/L) in children who develop persistent hyperglycemia.\"; \"Avoid the use of insulin therapy to maintain a blood glucose level at or below 140 mg/dL (7.8 mmol/L) in children with sepsis and hyperglycemia.\"",
+   "x": 15,
+   "w": 250,
+   "h": 66,
+   "under": [
+    "NODE_IVIG_IVIG",
+    "NODE_GIPROPHYLAXIS_GI Prophylaxis"
+   ],
+   "gap": 14
+  },
+  {
+   "id": "NODE_DVT_DVT Prophylaxis",
+   "kind": "section",
+   "opens": "DVT",
+   "title": [
+    "Deep Vein Thrombosis",
+    "Prophylaxis"
+   ],
+   "source": "p.34: \"Do not routinely use deep vein thrombosis (DVT) prophylaxis (mechanical or pharmacologic) in critically ill children with septic shock or other sepsis-associated organ dysfunction.\"; \"Consider using prophylaxis in selected populations at higher risk for thromboembolism\"",
+   "x": 305,
+   "w": 250,
+   "h": 66,
+   "under": [
+    "NODE_IVIG_IVIG",
+    "NODE_GIPROPHYLAXIS_GI Prophylaxis"
+   ],
+   "gap": 14
+  },
+  {
+   "id": "NODE_ADAPT_Glucose monitoring",
+   "kind": "adaptation",
+   "heading": [
+    "No reliable, frequent glucose monitoring:"
+   ],
+   "text": [
+    "Consider avoiding insulin therapy."
+   ],
+   "opens": null,
+   "x": 15,
+   "w": 250,
+   "under": [
+    "NODE_GLUCOSE_Glucose Control",
+    "NODE_DVT_DVT Prophylaxis"
+   ],
+   "gap": 24,
+   "source": "p.32: \"In settings where reliable and frequent glucose monitoring cannot be performed, consider avoiding insulin therapy, and instead attempt to treat the underlying illness, optimize nutrition, and reduce iatrogenic hyperglycemia\""
+  },
+  {
+   "id": "NODE_TEXT_Abbreviations",
+   "kind": "text",
+   "text": [
+    "ECG, electrocardiographic; HCT, hematopoietic cell transplant; ICU, intensive care unit; IV, intravenous; SOS, sinusoidal obstruction syndrome."
+   ],
+   "source": "p.20: \"hematopoietic cell transplant (HCT)\"",
+   "x": 15,
+   "w": 1192,
+   "under": [
+    "NODE_ADAPT_Glucose monitoring",
+    "NODE_VASOACTIVE_Vasoactive Agents",
+    "NODE_ADAPT_Dopamine"
+   ],
+   "gap": 20
+  }
+ ],
+ "edges": [
+  {
+   "from": "NODE_OVERVIEW_Sepsis and Septic Shock",
+   "to": "NODE_RECOGNITION_Early Recognition",
+   "out": "right",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_RECOGNITION_Early Recognition",
+   "to": "NODE_DECISION_Sepsis suspected",
+   "out": "right",
+   "into": "left"
+  },
+  {
+   "from": "NODE_DECISION_Sepsis suspected",
+   "to": "NODE_NOTE_Not suspected",
+   "out": "right",
+   "into": "left",
+   "label": "No"
+  },
+  {
+   "from": "NODE_ANTIMICROBIALS_Antibiotics",
+   "to": "NODE_SELECTION_Selection of Antimicrobials",
+   "style": "line"
+  },
+  {
+   "from": "NODE_SOURCE_Source Control",
+   "to": "NODE_SELECTION_Selection of Antimicrobials",
+   "out": "right",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_SELECTION_Selection of Antimicrobials",
+   "to": "NODE_DEESCALATION_Reassess Antimicrobials"
+  },
+  {
+   "from": "NODE_DECISION_Shock or organ dysfunction",
+   "to": "NODE_NOTE_Reassess frequently",
+   "out": "right",
+   "into": "left",
+   "label": "No"
+  },
+  {
+   "from": "NODE_DECISION_Shock or organ dysfunction",
+   "to": "NODE_RESUSCITATION_First Hour Bundle",
+   "label": "Yes",
+   "endX": 830
+  },
+  {
+   "from": "NODE_RESUSCITATION_First Hour Bundle",
+   "to": "NODE_ADAPT_Transfer",
+   "out": "right",
+   "into": "left",
+   "style": "leader"
+  },
+  {
+   "from": "NODE_RESUSCITATION_First Hour Bundle",
+   "to": "NODE_FLUIDS_Fluid Resuscitation",
+   "style": "line"
+  },
+  {
+   "from": "NODE_FLUIDS_Fluid Resuscitation",
+   "to": "NODE_ADAPT_No ICU",
+   "out": "right",
+   "into": "left",
+   "style": "leader"
+  },
+  {
+   "from": "NODE_FLUIDS_Fluid Resuscitation",
+   "to": "NODE_DECISION_Persistent hypoperfusion"
+  },
+  {
+   "from": "NODE_DECISION_Persistent hypoperfusion",
+   "to": "NODE_NOTE_Reassess and monitor",
+   "out": "right",
+   "into": "left",
+   "label": "No"
+  },
+  {
+   "from": "NODE_DECISION_Persistent hypoperfusion",
+   "to": "NODE_VASOACTIVE_Vasoactive Agents",
+   "label": "Yes"
+  },
+  {
+   "from": "NODE_VASOACTIVE_Vasoactive Agents",
+   "to": "NODE_ADAPT_Dopamine",
+   "out": "right",
+   "into": "left",
+   "style": "leader"
+  },
+  {
+   "from": "NODE_NOTE_Ongoing management",
+   "to": "NODE_OXYGENATION_Oxygenation and Ventilation",
+   "out": "bottom",
+   "into": "right",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Ongoing management",
+   "to": "NODE_BLOOD_Blood Products",
+   "out": "bottom",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Ongoing management",
+   "to": "NODE_RENAL_PLEX and RRT",
+   "out": "bottom",
+   "into": "right",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Ongoing management",
+   "to": "NODE_TEMPERATURE_Body Temperature",
+   "out": "bottom",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Ongoing management",
+   "to": "NODE_THYROID_Thyroid Function",
+   "out": "bottom",
+   "into": "right",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Ongoing management",
+   "to": "NODE_NUTRITION_Nutrition",
+   "out": "bottom",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Ongoing management",
+   "to": "NODE_IVIG_IVIG",
+   "out": "bottom",
+   "into": "right",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Ongoing management",
+   "to": "NODE_GIPROPHYLAXIS_GI Prophylaxis",
+   "out": "bottom",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Ongoing management",
+   "to": "NODE_GLUCOSE_Glucose Control",
+   "out": "bottom",
+   "into": "right",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Ongoing management",
+   "to": "NODE_DVT_DVT Prophylaxis",
+   "out": "bottom",
+   "into": "left",
+   "style": "line"
+  },
+  {
+   "from": "NODE_GLUCOSE_Glucose Control",
+   "to": "NODE_ADAPT_Glucose monitoring",
+   "style": "leader"
+  },
+  {
+   "from": "NODE_DECISION_Sepsis suspected",
+   "to": "NODE_NOTE_At suspicion",
+   "label": "Yes"
+  },
+  {
+   "from": "NODE_NOTE_At suspicion",
+   "to": "NODE_INFECTION_Blood Cultures",
+   "before": 20,
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_At suspicion",
+   "to": "NODE_ANTIMICROBIALS_Antibiotics",
+   "before": 20,
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_At suspicion",
+   "to": "NODE_CLINICAL_Monitoring",
+   "before": 20,
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_At suspicion",
+   "to": "NODE_CORTICOSTEROIDS_Stress-Dose Hydrocortisone",
+   "before": 20,
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_At suspicion",
+   "to": "NODE_DECISION_Shock or organ dysfunction"
+  }
+ ]
+}

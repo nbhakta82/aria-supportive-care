@@ -1,0 +1,10 @@
+{
+ "comment": "EndNote record numbers that cannot be matched by author and year. Checked against the numbers printed in the CPR PDF, version 1.6: page 16 (clinical features: 17,18), page 29 (tapering: 42), page 31 (IVIG: 44), page 32 (glucose: 47; euthyroid: 48).",
+ "records": {
+  "1135": 18,
+  "2332": 42,
+  "2338": 44,
+  "2340": 47,
+  "2341": 48
+ }
+}

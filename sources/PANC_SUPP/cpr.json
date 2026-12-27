@@ -1,0 +1,2178 @@
+{
+ "meta": {
+  "title": "Pancreatitis in Children with Cancer",
+  "version": "1.6",
+  "updated": "September 2026"
+ },
+ "blocks": [
+  {
+   "kind": "h1",
+   "text": "Preface",
+   "section": "Preface",
+   "id": "b001",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "**Comprehensive Management Guidelines for Childhood Cancer; Developing a Global Platform for Resource Adapted Child Cancer Treatment and Care.** The Adapted Resource and Implementation Application (ARIA) Guide collaboration between St. Jude Global and the International Society of Paediatric Oncology (SIOP) began in early 2020 and arose from a shared goal to close the global child cancer survival gap by providing trustworthy, safe, and effective guidance for the management of cancer in children, wherever they may live. The ARIA Guide addresses this need by developing practical and comprehensive childhood cancer management guidelines hosted on a free, intuitive web portal at: ARIAguide.org.",
+   "section": "Preface",
+   "id": "b002",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "In partnership with the leadership of the Paediatric Radiation Oncology Society (PROS), Childhood Cancer International (CCI), and the International Society of Paediatric Surgical Oncology (IPSO), the ARIA Guide team also works with representatives from many international collaborative groups to develop detailed resource-adapted management guidelines for all major childhood cancers.",
+   "section": "Preface",
+   "id": "b003",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "Each guideline aims to support healthcare teams in safely providing palliative care, supportive care, and survivorship care. With the shared interest of St. Jude, SIOP, CCI, IPSO, and PROS in closing the global childhood cancer survival gap and to meet the goals of the WHO (World Health Organization) Global Initiative for Childhood Cancer, the ARIA Guide collaboration represents a major global commitment to support the decision making and cancer care of healthcare providers worldwide.",
+   "section": "Preface",
+   "id": "b004",
+   "page": 2
+  },
+  {
+   "kind": "h2",
+   "text": "About the ARIA Guide: Adapted Resource and Implementation Application",
+   "section": "Preface",
+   "id": "b005",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "The ARIA Guide is both a global evidence-based guideline collaboration and a web-based clinical tool. Using an innovative methodology, each CPR integrates the available evidence-base with structured expert consensus to address knowledge gaps. When used appropriately, the ARIA Guide provides the best available supportive care for any child with cancer.",
+   "section": "Preface",
+   "id": "b006",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "The intent of this guideline is to decrease mortality, increase survival, and enhance the quality of life for children, adolescents, and young adults diagnosed with cancer, wherever they may live.",
+   "section": "Preface",
+   "id": "b007",
+   "page": 2
+  },
+  {
+   "kind": "h2",
+   "text": "Equity Statement",
+   "section": "Preface",
+   "id": "b008",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "This work implicitly considers the impact of recommended interventions on equity and human rights as treatment recommendations are developed to ensure that every child has a relevant treatment option based on local available resources available. All recommendations are feasible, equitable, accessible and will be made freely available to any qualified health-care provider who meets the [terms of use and medical disclaimer](https://aria.stjude.org/terms-of-use) as disclosed on the ARIA Guide web portal.",
+   "section": "Preface",
+   "id": "b009",
+   "page": 2
+  },
+  {
+   "kind": "h2",
+   "text": "A Message from the ARIA Guide Co-Directors",
+   "section": "Preface",
+   "id": "b010",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "This supportive care guideline directs the management of pancreatitis in children across all resource settings. It was developed by a globally representative panel of healthcare professionals with relevant subject matter expertise and multidisciplinary perspectives. Where possible, contributors include representatives from collaborative groups that have published relevant clinical practice guidelines.",
+   "section": "Preface",
+   "id": "b011",
+   "page": 2
+  },
+  {
+   "kind": "p",
+   "text": "The ARIA Guide CPR development follows the processes and procedures established by the ARIA Guide Coordinating Center and the ARIA Guide Steering Committee, who represent the global partners: St. Jude Children’s Research Hospital, the International Society of Paediatric Oncology (SIOP), the Paediatric Radiation Oncology Society (PROS), Childhood Cancer International (CCI), and the International Society of Paediatric Surgical Oncology (IPSO). Details regarding the ARIA Guide methodology are available in the Methodology section of this document and Appendix I.",
+   "section": "Preface",
+   "id": "b012",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "This guideline was collaboratively developed by the ARIA Guide Coordinating Center, ARIA Guide Supportive Care team, and CPR‑specific panel collaborated under the guidance of the ARIA Guide Steering Committee.",
+   "section": "Preface",
+   "id": "b013",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "On behalf of the ARIA Guide Steering Committee and ARIA Guide Coordinating Center, we wish to acknowledge and thank all who participated in this global effort to benefit children around the world.",
+   "section": "Preface",
+   "id": "b014",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "**Nickhill Bhakta (USA) Michael Sullivan (Australia)**",
+   "section": "Preface",
+   "id": "b015",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "ARIA Guide Co-Director ARIA Guide Co-Director",
+   "section": "Preface",
+   "id": "b016",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "St. Jude Global Representative International Society of Paediatric Oncology",
+   "section": "Preface",
+   "id": "b017",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "(SIOP) Representative",
+   "section": "Preface",
+   "id": "b018",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "**The ARIA Guide Supportive Care Team**",
+   "section": "Preface",
+   "id": "b019",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "Sheena Mukkada, Liz Sniderman, Ambuj Kumar, Tea Reljic, Lauren Wiest, and Gina Bright",
+   "section": "Preface",
+   "id": "b020",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "**How to Get Involved**",
+   "section": "Preface",
+   "id": "b021",
+   "page": 3
+  },
+  {
+   "kind": "p",
+   "text": "To be a part of the ARIA Guide mission and assist with content development and review, please contact your regional SIOP structures or your organization’s management structure. Visit us at: [ARIAguide.org](https://aria.stjude.org/)",
+   "section": "Preface",
+   "id": "b022",
+   "page": 3
+  },
+  {
+   "kind": "h1",
+   "text": "Tall Man Lettering",
+   "section": "Tall Man Lettering",
+   "id": "b023",
+   "page": 8
+  },
+  {
+   "kind": "p",
+   "text": "This clinical practice recommendations document has incorporated the use of mixed-case lettering to distinguish look-alike drug names for safety purposes.^[1]^",
+   "section": "Tall Man Lettering",
+   "id": "b024",
+   "page": 9
+  },
+  {
+   "kind": "h1",
+   "text": "Abbreviations List",
+   "section": "Abbreviations List",
+   "id": "b025",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "ALP Alkaline phosphatase",
+   "section": "Abbreviations List",
+   "id": "b026",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "ALT Alanine aminotransferase",
+   "section": "Abbreviations List",
+   "id": "b027",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "AP Acute pancreatitis",
+   "section": "Abbreviations List",
+   "id": "b028",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "ARP Acute recurrent pancreatitis",
+   "section": "Abbreviations List",
+   "id": "b029",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "AST Aspartate aminotransferase",
+   "section": "Abbreviations List",
+   "id": "b030",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "CF Cystic fibrosis",
+   "section": "Abbreviations List",
+   "id": "b031",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "CP Chronic pancreatitis",
+   "section": "Abbreviations List",
+   "id": "b032",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "CT Computed tomography",
+   "section": "Abbreviations List",
+   "id": "b033",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "dL Deciliter(s)",
+   "section": "Abbreviations List",
+   "id": "b034",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "ERCP Endoscopic retrograde cholangiopancreatography",
+   "section": "Abbreviations List",
+   "id": "b035",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "EUS Endoscopic ultrasonography",
+   "section": "Abbreviations List",
+   "id": "b036",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "GGT Gamma-glutamyl transferase",
+   "section": "Abbreviations List",
+   "id": "b037",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "H2 Histamine-2",
+   "section": "Abbreviations List",
+   "id": "b038",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "kg Kilogram(s)",
+   "section": "Abbreviations List",
+   "id": "b039",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "L Liter(s)",
+   "section": "Abbreviations List",
+   "id": "b040",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "mg Milligram(s)",
+   "section": "Abbreviations List",
+   "id": "b041",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "mL Milliliter(s)",
+   "section": "Abbreviations List",
+   "id": "b042",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "mmol Millimole(s)",
+   "section": "Abbreviations List",
+   "id": "b043",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "MRCP Magnetic resonance cholangiopancreatography",
+   "section": "Abbreviations List",
+   "id": "b044",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "MRI Magnetic resonance imaging",
+   "section": "Abbreviations List",
+   "id": "b045",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "NG Nasogastric",
+   "section": "Abbreviations List",
+   "id": "b046",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "NJ Nasojejunal",
+   "section": "Abbreviations List",
+   "id": "b047",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "PERT Pancreatic enzyme replacement therapy",
+   "section": "Abbreviations List",
+   "id": "b048",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "PPI Proton pump inhibitor",
+   "section": "Abbreviations List",
+   "id": "b049",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "TPN Total parenteral nutrition",
+   "section": "Abbreviations List",
+   "id": "b050",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "ULN Upper limit of normal",
+   "section": "Abbreviations List",
+   "id": "b051",
+   "page": 9
+  },
+  {
+   "kind": "p",
+   "text": "WON Walled-off necrosis",
+   "section": "Abbreviations List",
+   "id": "b052",
+   "page": 9
+  },
+  {
+   "kind": "h1",
+   "text": "Methodology",
+   "section": "Methodology",
+   "id": "b053",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "The recommendations developed and provided through each ARIA Guide CPR are a result of the unique ARIA Guide methodology: a rigorous evidence-based and consensus-based multi-faceted process. This process involves a core multidisciplinary, CPR-specific panel and a larger Global Reviewer Group. These experts represent all World Health Organization regions and World Bank country income classifications.",
+   "section": "Methodology",
+   "id": "b054",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "The ARIA Guide methodology centers on iterative reviews of content developed—followed by global context review—to verify safety and appropriately adapted recommendations.",
+   "section": "Methodology",
+   "id": "b055",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "The methodology for creating ARIA Guide supportive care guidelines involves:",
+   "section": "Methodology",
+   "id": "b056",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "**Systematic search and critical appraisal of existing guidelines:** Includes conducting a systematic search for clinical practice guidelines using consistent search terms, study selection by a trained global reviewer group, and critical appraisal using AGREE II.",
+   "section": "Methodology",
+   "id": "b057",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "**Content review:** Subject matter experts on the topic of interest review topic for accuracy, comprehensiveness, clarity, and applicability.",
+   "section": "Methodology",
+   "id": "b058",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "**Consensus for Adoption/Adaptation:** A panel of clinicians from variably resourced and geographically diverse settings review recommendations for feasibility and determine adaptations necessary to facilitate implementation. Review for over adaptation and safety is incorporated into content and context review. **This symbol next to a recommendation indicates that it has been adapted:**",
+   "section": "Methodology",
+   "id": "b059",
+   "page": 10,
+   "adapted": true
+  },
+  {
+   "kind": "p",
+   "text": "**Dissemination:** As a final step, recommendations are provided through the free ARIA Guide web portal and shared across community platforms.",
+   "section": "Methodology",
+   "id": "b060",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "See Appendix I for hierarchy of clinical practice guidelines and methodology details.",
+   "section": "Methodology",
+   "id": "b061",
+   "page": 10
+  },
+  {
+   "kind": "h1",
+   "text": "How to use this Document",
+   "section": "How to use this Document",
+   "id": "b062",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "In this document, there are three (3) levels of recommendations:",
+   "section": "How to use this Document",
+   "id": "b063",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "Evidence-based guideline-derived recommendations: Recommendations adopted/adapted from a clinical practice guideline with a systematic review and a structured and explicit link between evidence and recommendations.",
+   "section": "How to use this Document",
+   "id": "b064",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "Evidence-informed recommendations: Recommendations based on evidence from primary studies and derived using consensus by a panel of content experts.",
+   "section": "How to use this Document",
+   "id": "b065",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "Good practice statements: Recommendations based on consensus of content experts in absence of definitive evidence from the literature.",
+   "section": "How to use this Document",
+   "id": "b066",
+   "page": 10
+  },
+  {
+   "kind": "p",
+   "text": "Evidence-based and evidence-informed recommendations (Levels 1 and 2) are accompanied by references; please refer to the reference list and Appendix I (Hierarchy of Clinical Practice Guidelines) for more information. Recommendations without an accompanying reference should be considered good practice statements.",
+   "section": "How to use this Document",
+   "id": "b067",
+   "page": 10
+  },
+  {
+   "kind": "h1",
+   "text": "Background and Definition(s)",
+   "section": "Background and Definition(s)",
+   "id": "b068",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "Pancreatitis refers to inflammation of the pancreas which can be acute or chronic.",
+   "section": "Background and Definition(s)",
+   "id": "b069",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "**Acute pancreatitis (AP)** refers to any episode of pediatric pancreatitis^[2]^ with a sudden onset. The inflammatory component is temporary and reversible.",
+   "section": "Background and Definition(s)",
+   "id": "b070",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "**Acute recurrent pancreatitis (ARP)** is defined by at least 2 acute attacks in a year or more than 3 in the patient’s lifetime without evidence of chronic pancreatitis.^[2]^",
+   "section": "Background and Definition(s)",
+   "id": "b071",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "**Chronic pancreatitis (CP)** is an irreversible inflammatory process, which leads to progressive changes in the pancreatic parenchyma and function.^[2]^",
+   "section": "Background and Definition(s)",
+   "id": "b072",
+   "page": 11
+  },
+  {
+   "kind": "p",
+   "text": "Causes of pediatric pancreatitis are categorized as obstructive (including tumors), genetic, medication related (eg, asparaginase), trauma (including systemic illness and metabolic disease), infectious, and autoimmune.^[3]^",
+   "section": "Background and Definition(s)",
+   "id": "b073",
+   "page": 11
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Pancreatitis in the setting of childhood cancer is most commonly seen in patients with ALL receiving asparaginase.",
+   "section": "Background and Definition(s)",
+   "id": "b074",
+   "page": 11
+  },
+  {
+   "kind": "h1",
+   "text": "Diagnosis",
+   "section": "Diagnosis",
+   "id": "b075",
+   "page": 12
+  },
+  {
+   "kind": "h2",
+   "text": "Acute Pancreatitis (AP)",
+   "section": "Diagnosis",
+   "id": "b076",
+   "page": 12
+  },
+  {
+   "kind": "p",
+   "text": "Use the following criteria to diagnose AP^[2,4]^:",
+   "section": "Diagnosis",
+   "id": "b077",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "At least two of the following symptoms:",
+   "section": "Diagnosis",
+   "id": "b078",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Abdominal pain",
+   "section": "Diagnosis",
+   "id": "b079",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Serum lipase or serum amylase ≥3 times the upper limit of normal (ULN)",
+   "section": "Diagnosis",
+   "id": "b080",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Characteristic findings of AP with imaging",
+   "section": "Diagnosis",
+   "id": "b081",
+   "page": 12
+  },
+  {
+   "kind": "p",
+   "text": "Assess for the following symptoms, which are suggestive of AP^[2]^:",
+   "section": "Diagnosis",
+   "id": "b082",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Diffuse, epigastric, persistent or minimally easing abdominal pain",
+   "section": "Diagnosis",
+   "id": "b083",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Vomiting (may be suggestive of AP)",
+   "section": "Diagnosis",
+   "id": "b084",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Irritability (may be suggestive of AP)",
+   "section": "Diagnosis",
+   "id": "b085",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Abdominal distension (may be suggestive of AP)",
+   "section": "Diagnosis",
+   "id": "b086",
+   "page": 12
+  },
+  {
+   "kind": "h3",
+   "text": "Diagnostic (Laboratory) Studies",
+   "section": "Diagnosis",
+   "id": "b087",
+   "page": 12
+  },
+  {
+   "kind": "p",
+   "text": "Assess the following studies in patients with abdominal pain and suspected pancreatitis^[2]^:",
+   "section": "Diagnosis",
+   "id": "b088",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Serum lipase and amylase; pancreatic specific amylase",
+   "section": "Diagnosis",
+   "id": "b089",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "It is important to measure both lipase and amylase. Lipase levels are elevated earlier compared to amylase levels.",
+   "section": "Diagnosis",
+   "id": "b090",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Liver enzymes (ALT, AST, GGT, ALP) and bilirubin",
+   "section": "Diagnosis",
+   "id": "b091",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Triglycerides",
+   "section": "Diagnosis",
+   "id": "b092",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Calcium",
+   "section": "Diagnosis",
+   "id": "b093",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "CRP and blood cultures, for infectious disease work-up",
+   "section": "Diagnosis",
+   "id": "b094",
+   "page": 12
+  },
+  {
+   "kind": "p",
+   "text": "Consider evaluating for the presence of cystic fibrosis using a sweat chloride measurement, if available.^[2]^",
+   "section": "Diagnosis",
+   "id": "b095",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Genetic testing of patients who have had a second episode of idiopathic AP or a first episode of idiopathic AP and a family history of AP or CP is recommended to explore etiology.^[2]^",
+   "section": "Diagnosis",
+   "id": "b096",
+   "page": 12
+  },
+  {
+   "kind": "h3",
+   "text": "Imaging Studies",
+   "section": "Diagnosis",
+   "id": "b097",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use transabdominal ultrasonography as first-line imaging.^[2,3,4]^",
+   "section": "Diagnosis",
+   "id": "b098",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use abdominal CT or MRI with contrast in patients with clinical deterioration, complicated cases, or suspected pancreatic necrosis.",
+   "section": "Diagnosis",
+   "id": "b099",
+   "page": 12
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider magnetic resonance cholangiopancreatography (MRCP) for suspected pancreatic ductal leak or injury or suspected biliary tract abnormalities.^[2]^",
+   "section": "Diagnosis",
+   "id": "b100",
+   "page": 12
+  },
+  {
+   "kind": "p",
+   "text": "Esophagogastroduodenoscopy is not recommended as a standard diagnostic tool. Indication for use should be determined on a case-by-case basis.^[4]^",
+   "section": "Diagnosis",
+   "id": "b101",
+   "page": 12
+  },
+  {
+   "kind": "p",
+   "text": "Do not use endoscopic ultrasonography (EUS) for diagnostic purposes.^[2]^ EUS can be used in children when autoimmune or biliary pancreatitis is suspected or when treating local complications like pseudocysts or walled-off necrosis (WON).",
+   "section": "Diagnosis",
+   "id": "b102",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "Endoscopic retrograde cholangiopancreatography (ERCP) is not recommended for diagnostic purposes.^[2]^",
+   "section": "Diagnosis",
+   "id": "b103",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "Use the following imaging studies to assess fluid collections^[3]^:",
+   "section": "Diagnosis",
+   "id": "b104",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use ultrasonography to determine the resolution or progression of fluid collections.",
+   "section": "Diagnosis",
+   "id": "b105",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use CT or MRI to characterize the degree of collections prior to intervention.",
+   "section": "Diagnosis",
+   "id": "b106",
+   "page": 13
+  },
+  {
+   "kind": "h2",
+   "text": "Acute Recurrent Pancreatitis (ARP)",
+   "section": "Diagnosis",
+   "id": "b107",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "Use the following criteria to diagnose ARP^[2]^:",
+   "section": "Diagnosis",
+   "id": "b108",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "At least 2 acute attacks in the patient’s lifetime without any evidence of CP.^[2]^",
+   "section": "Diagnosis",
+   "id": "b109",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Pain completely resolves for ≥1 month between episodes of AP.^[2]^",
+   "section": "Diagnosis",
+   "id": "b110",
+   "page": 13
+  },
+  {
+   "kind": "caption",
+   "text": "OR",
+   "section": "Diagnosis",
+   "id": "b111",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Complete normalization of serum pancreatic enzyme levels (amylase and lipase) before the subsequent episode of AP is diagnosed, along with complete resolution of pain symptoms, **irrespective of a specific time interval between AP episodes.**^[2]^",
+   "section": "Diagnosis",
+   "id": "b112",
+   "page": 13
+  },
+  {
+   "kind": "h3",
+   "text": "Imaging Studies:",
+   "section": "Diagnosis",
+   "id": "b113",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use MRI to identify structural or obstructive causes of ARP.^[3]^",
+   "section": "Diagnosis",
+   "id": "b114",
+   "page": 13
+  },
+  {
+   "kind": "h2",
+   "text": "Chronic Pancreatitis (CP)",
+   "section": "Diagnosis",
+   "id": "b115",
+   "page": 13
+  },
+  {
+   "kind": "p",
+   "text": "Diagnose CP based on characteristic histological and morphological findings with decreased pancreatic function (endocrine or exocrine function).^[2,5]^",
+   "section": "Diagnosis",
+   "id": "b116",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "The condition is considered ongoing and persisting without signs of resolution.",
+   "section": "Diagnosis",
+   "id": "b117",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Chronic pancreatitis is not defined by the length of time signs and symptoms have been present.",
+   "section": "Diagnosis",
+   "id": "b118",
+   "page": 13
+  },
+  {
+   "kind": "h3",
+   "text": "Imaging Studies",
+   "section": "Diagnosis",
+   "id": "b119",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use MRI for imaging of suspected CP.^[3]^",
+   "section": "Diagnosis",
+   "id": "b120",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use transabdominal ultrasonography to assess a suspected or known episode of AP in a child with CP. If ultrasonography is negative, use CT or MRI if an imaging diagnosis is needed.^[3]^",
+   "section": "Diagnosis",
+   "id": "b121",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use CT or MRI for planning of surgical or endoscopic interventions.^[3]^",
+   "section": "Diagnosis",
+   "id": "b122",
+   "page": 13
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use MRI for clinically indicated serial imaging.^[3]^",
+   "section": "Diagnosis",
+   "id": "b123",
+   "page": 13
+  },
+  {
+   "kind": "h1",
+   "text": "Prevention/Prophylaxis",
+   "section": "Prevention/Prophylaxis",
+   "id": "b124",
+   "page": 14
+  },
+  {
+   "kind": "h2",
+   "text": "Risk Stratification",
+   "section": "Prevention/Prophylaxis",
+   "id": "b125",
+   "page": 14
+  },
+  {
+   "kind": "h3",
+   "text": "Acute Pancreatitis",
+   "section": "Prevention/Prophylaxis",
+   "id": "b126",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "There are no pediatric-specific prognostic systems that can be recommended.^[2]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b127",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Consider the following risk factors for AP (risk factors most relevant to children with cancer are in bold)^[2]^:",
+   "section": "Prevention/Prophylaxis",
+   "id": "b128",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Biliary abnormalities: pancreatobiliary anatomical anomalies increase the risk of pancreatitis.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b129",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Medications: valproic acid, mesalazine, **thiopurines, and asparaginase** are most commonly associated with AP in children.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b130",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Systemic diseases: AP has been associated with **sepsis, shock**, hemolytic uremic syndrome, systemic lupus erythematous, and inflammatory bowel disease.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b131",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Traumatic injury",
+   "section": "Prevention/Prophylaxis",
+   "id": "b132",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "**Infection**",
+   "section": "Prevention/Prophylaxis",
+   "id": "b133",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Metabolic disorders",
+   "section": "Prevention/Prophylaxis",
+   "id": "b134",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Genetic susceptibility",
+   "section": "Prevention/Prophylaxis",
+   "id": "b135",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Hypertriglyceridemia",
+   "section": "Prevention/Prophylaxis",
+   "id": "b136",
+   "page": 14
+  },
+  {
+   "kind": "h3",
+   "text": "Chronic Pancreatitis",
+   "section": "Prevention/Prophylaxis",
+   "id": "b137",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Consider the following risk factors for CP^[2]^:",
+   "section": "Prevention/Prophylaxis",
+   "id": "b138",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Genetic variations",
+   "section": "Prevention/Prophylaxis",
+   "id": "b139",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Obstruction",
+   "section": "Prevention/Prophylaxis",
+   "id": "b140",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Autoimmune",
+   "section": "Prevention/Prophylaxis",
+   "id": "b141",
+   "page": 14
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Toxic and metabolic factors",
+   "section": "Prevention/Prophylaxis",
+   "id": "b142",
+   "page": 14
+  },
+  {
+   "kind": "p",
+   "text": "Screening for risk factors should consider available resources. Attempt to screen first for most likely cause, adding additional screening tests as needed.",
+   "section": "Prevention/Prophylaxis",
+   "id": "b143",
+   "page": 14,
+   "adapted": true
+  },
+  {
+   "kind": "p",
+   "text": "There is an association between CP and cystic fibrosis. Perform a sweat test (or consult a pediatric pulmonologist, if available) to screen for CF in children with CP.^[2]^",
+   "section": "Prevention/Prophylaxis",
+   "id": "b144",
+   "page": 14
+  },
+  {
+   "kind": "h1",
+   "text": "Management",
+   "section": "Management",
+   "id": "b145",
+   "page": 15
+  },
+  {
+   "kind": "h2",
+   "text": "Acute Pancreatitis",
+   "section": "Management",
+   "id": "b146",
+   "page": 15
+  },
+  {
+   "kind": "h3",
+   "text": "Fluid Replacement",
+   "section": "Management",
+   "id": "b147",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "Use crystalloids as initial fluid replacement therapy:",
+   "section": "Management",
+   "id": "b148",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Lactated Ringers or sodium chloride 0.9%^[4]^",
+   "section": "Management",
+   "id": "b149",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Administer a 10-20 mL/kg bolus in patients with hemodynamic compromise.^[4]^",
+   "section": "Management",
+   "id": "b150",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Hypotensive shock due to systemic inflammatory response is a frequent and life-threatening complication of acute pancreatitis.",
+   "section": "Management",
+   "id": "b151",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "If patients do not stabilize following initial bolus, refer to the ARIA Guide Sepsis and Septic Shock Clinical Practice Recommendations as needed to stabilize patients.",
+   "section": "Management",
+   "id": "b152",
+   "page": 15
+  },
+  {
+   "kind": "p",
+   "text": "Use early, aggressive fluid management at a rate of 1.5-2 times maintenance rate in the first 24-48 hours for patients with hemodynamic compromise.^[2,4]^",
+   "section": "Management",
+   "id": "b153",
+   "page": 15
+  },
+  {
+   "kind": "h3",
+   "text": "Surgical Treatment",
+   "section": "Management",
+   "id": "b154",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Cholecystectomy is recommended for patients with cholelithiasis-associated AP.^[2]^",
+   "section": "Management",
+   "id": "b155",
+   "page": 15
+  },
+  {
+   "kind": "h3",
+   "text": "Nutrition",
+   "section": "Management",
+   "id": "b156",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Start oral feeding as soon as tolerated for mild AP, within the first 24-48 hours, in the presence of systemic inflammation and before amylase and/or lipase values have decreased.^[2,4,6]^",
+   "section": "Management",
+   "id": "b157",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "For patients with severe AP, consider withholding enteral nutrition until severe symptoms have resolved, with guidance from a gastroenterologist.",
+   "section": "Management",
+   "id": "b158",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use a regular-fat diet as tolerated, within 1 week of onset of illness, except in patients with hypertriglyceridemia (triglycerides >10 mmol/L or >1000 mg/dL).",
+   "section": "Management",
+   "id": "b159",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Consider a low-fat diet for those intolerant of a regular diet, as this may improve abdominal pain and vomiting.^[6]^",
+   "section": "Management",
+   "id": "b160",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Stop oral/enteral nutrition in cases of pancreatic laceration, fracture, or duct disruption. Continuing oral/enteral nutrition in these cases requires further study.^[4]^",
+   "section": "Management",
+   "id": "b161",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consult with local dietician or nutritionist for nutritional management in patients with malnutrition or other special circumstances (eg, diabetes).",
+   "section": "Management",
+   "id": "b162",
+   "page": 15,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Start enteral tube feeding via nasogastric (NG) or nasojejunal (NJ) tubes if adequate oral feeding is not tolerated within the first 72 hours and there are no contraindications for gut feeding (severe AP).^[2,4,6]^",
+   "section": "Management",
+   "id": "b163",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Reserve NJ tube feeding for those unable to tolerate oral or NG tube feeding.^[6]^",
+   "section": "Management",
+   "id": "b164",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use either elemental or polymeric formulas, if available.^[2]^ Specialized formulas or immunonutrition is not necessary.^[6]^",
+   "section": "Management",
+   "id": "b165",
+   "page": 15
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Consult with a dietician or nutritionist to determine the most appropriate enteral formula based on local availability.",
+   "section": "Management",
+   "id": "b166",
+   "page": 15,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "If enteral nutrition is not tolerated and additional nutrition is necessary, start total/complete parenteral nutrition, if available.^[2,6]^",
+   "section": "Management",
+   "id": "b167",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Start other nutritional interventions within 1 week when oral or enteral nutrition is not possible.^[6]^",
+   "section": "Management",
+   "id": "b168",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "A combination of enteral and parenteral nutrition is preferred over only parenteral nutrition when enteral nutrition is not possible for more than 5-7 days due to ileus, complex fistulae, or abdominal compartment syndrome.^[4,6]^",
+   "section": "Management",
+   "id": "b169",
+   "page": 16
+  },
+  {
+   "kind": "h3",
+   "text": "Analgesia",
+   "section": "Management",
+   "id": "b170",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use analgesia for all patients with pain when indicated.",
+   "section": "Management",
+   "id": "b171",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use paracetamol/acetaminophen for **mild pain**.^[2]^",
+   "section": "Management",
+   "id": "b172",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Consider contraindications for patients who are immunosuppressed and/or thrombocytopenic.",
+   "section": "Management",
+   "id": "b173",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Ibuprofen is not recommended due to contraindications for children receiving chemotherapy. If adequate pain control is not achieved with paracetamol/acetaminophen alone, use opioids.",
+   "section": "Management",
+   "id": "b174",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use strong opioids for **moderate or severe pain**.^[2]^",
+   "section": "Management",
+   "id": "b175",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Use IV morphine or other opioid (according to local availability) for AP pain not responding to mild pain management strategies.^[4]^",
+   "section": "Management",
+   "id": "b176",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Consult the acute pain service specialist to optimize pain management for patients with severe pain.^[4]^",
+   "section": "Management",
+   "id": "b177",
+   "page": 16
+  },
+  {
+   "kind": "h3",
+   "text": "Medications to Avoid in Management of Acute Pancreatitis",
+   "section": "Management",
+   "id": "b178",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not routinely use **prophylactic antibiotics**, regardless of severity.^[2,4]^",
+   "section": "Management",
+   "id": "b179",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider the use of antibiotics only in cases of documented infected necrosis.^[4]^",
+   "section": "Management",
+   "id": "b180",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Antibiotics may be required for concurrent infections or in patients who present with fever, hemodynamic instability or other signs of septic shock.",
+   "section": "Management",
+   "id": "b181",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not routinely use **antioxidants** for the standard management of AP.^[4]^",
+   "section": "Management",
+   "id": "b182",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not use **anti-proteases**.^[4]^",
+   "section": "Management",
+   "id": "b183",
+   "page": 16
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not use **probiotics**.^[4]^",
+   "section": "Management",
+   "id": "b184",
+   "page": 16
+  },
+  {
+   "kind": "h2",
+   "text": "Acute Recurrent Pancreatitis",
+   "section": "Management",
+   "id": "b185",
+   "page": 17
+  },
+  {
+   "kind": "h3",
+   "text": "Nutrition",
+   "section": "Management",
+   "id": "b186",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use a regular-fat diet between episodes of ARP, when tolerated.^[6]^",
+   "section": "Management",
+   "id": "b187",
+   "page": 17
+  },
+  {
+   "kind": "h3",
+   "text": "Medications to Avoid in Management of Acute Recurrent Pancreatitis",
+   "section": "Management",
+   "id": "b188",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not use **enzyme replacement therapy** in patients with ARP, except in cases of exocrine pancreatic insufficiency (in consultation with a pediatric endocrinologist or according to local guidelines).^[6]^",
+   "section": "Management",
+   "id": "b189",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not use **antioxidants**.^[6]^",
+   "section": "Management",
+   "id": "b190",
+   "page": 17
+  },
+  {
+   "kind": "h2",
+   "text": "Chronic Pancreatitis",
+   "section": "Management",
+   "id": "b191",
+   "page": 17
+  },
+  {
+   "kind": "h3",
+   "text": "Acute-on-Chronic Pancreatitis",
+   "section": "Management",
+   "id": "b192",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Manage acute episodes of chronic pancreatitis in the same way as the initial episode.^[2]^",
+   "section": "Management",
+   "id": "b193",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not routinely use antibiotics for acute exacerbation of CP in children.^[2]^",
+   "section": "Management",
+   "id": "b194",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Only use antibiotics for acute exacerbation of CP if infection is suspected.",
+   "section": "Management",
+   "id": "b195",
+   "page": 17
+  },
+  {
+   "kind": "h3",
+   "text": "Endoscopic, Interventional, or Surgical Treatment",
+   "section": "Management",
+   "id": "b196",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use ERCP in the presence of obstruction with concomitant signs of, or, the presence of stones in the pancreatic duct.^[2]^ Consult with pediatric surgeons and other relevant subspecialists to determine appropriate surgical interventions.",
+   "section": "Management",
+   "id": "b197",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider surgical intervention in children with CP despite conservative or endoscopic therapy, especially if chronic pain persists and the child has frequent recurrent attacks leading to numerous hospital stays.^[2]^",
+   "section": "Management",
+   "id": "b198",
+   "page": 17
+  },
+  {
+   "kind": "h3",
+   "text": "Nutrition",
+   "section": "Management",
+   "id": "b199",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use routine surveillance every 3-6 months to screen for signs of impaired growth and/or malnutrition using validated measures of nutrition (eg, height, weight, and body mass index).^[6]^",
+   "section": "Management",
+   "id": "b200",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use a regular diet in CP with or without exocrine pancreatic insufficiency.^[6]^",
+   "section": "Management",
+   "id": "b201",
+   "page": 17
+  },
+  {
+   "kind": "h3",
+   "text": "Analgesia",
+   "section": "Management",
+   "id": "b202",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use non-opioid analgesia as the first-line pain management therapy.^[2]^",
+   "section": "Management",
+   "id": "b203",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use opioids for uncontrollable pain.",
+   "section": "Management",
+   "id": "b204",
+   "page": 17
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consider endoscopic and/or surgical intervention for patients with pain.^[2]^",
+   "section": "Management",
+   "id": "b205",
+   "page": 17
+  },
+  {
+   "kind": "h3",
+   "text": "Pancreatic Enzyme Replacement Therapy (PERT)",
+   "section": "Management",
+   "id": "b206",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use PERT in children and adolescents with CP when growth and/or weight gain are unsatisfactory or ongoing symptoms of exocrine pancreatic insufficiency are present.^[2]^",
+   "section": "Management",
+   "id": "b207",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Refer to a pediatric endocrinologist or guidelines for cystic fibrosis-induced exocrine pancreatic insufficiency.^[2]^",
+   "section": "Management",
+   "id": "b208",
+   "page": 18
+  },
+  {
+   "kind": "h2",
+   "text": "Pancreatic Necrosis",
+   "section": "Management",
+   "id": "b209",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use a multidisciplinary approach for optimal management of pancreatic necrosis, including gastroenterologists, surgeons, interventional radiologists, and specialists in critical care medicine, infectious disease, and nutrition, where available.^[7]^",
+   "section": "Management",
+   "id": "b210",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider transferring patients with significant pancreatic necrosis to an appropriate tertiary care center if expertise is limited.",
+   "section": "Management",
+   "id": "b211",
+   "page": 18,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Do not routinely use CT-guided fine-needle aspiration for Gram stain and cultures.^[7]^",
+   "section": "Management",
+   "id": "b212",
+   "page": 18
+  },
+  {
+   "kind": "h3",
+   "text": "Medications",
+   "section": "Management",
+   "id": "b213",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use antimicrobial therapy for culture-proven infection in pancreatic necrosis, or when infection is strongly suspected (eg, gas in the collection, bacteremia, sepsis, or clinical deterioration).^[7]^",
+   "section": "Management",
+   "id": "b214",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Use broad-spectrum antibiotics with the ability to penetrate pancreatic necrosis (ie, carbapenems, quinolones, or metronidazole).^[7]^",
+   "section": "Management",
+   "id": "b215",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Do not routinely use antifungal agents.^[7]^",
+   "section": "Management",
+   "id": "b216",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Do not routinely use antibiotic prophylaxis.^[7]^",
+   "section": "Management",
+   "id": "b217",
+   "page": 18
+  },
+  {
+   "kind": "h3",
+   "text": "Nutrition",
+   "section": "Management",
+   "id": "b218",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Initiate enteral feeding early to decrease the risk of infected necrosis.^[7]^",
+   "section": "Management",
+   "id": "b219",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Try oral nutrition immediately in patients without nausea and vomiting, signs of severe ileus, or gastrointestinal luminal obstruction. ^[7]^",
+   "section": "Management",
+   "id": "b220",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Initiate enteral nutrition via NG/duodenal/NJ tube as soon as possible when oral nutrition is not possible. ^[7]^",
+   "section": "Management",
+   "id": "b221",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use total parenteral nutrition (TPN) only when oral or enteral feeds are not possible or tolerated.^[7]^",
+   "section": "Management",
+   "id": "b222",
+   "page": 18
+  },
+  {
+   "kind": "h3",
+   "text": "Endoscopic, Interventional, or Surgical Treatment",
+   "section": "Management",
+   "id": "b223",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Consult with a surgeon and/or gastroenterologist (where available) to discuss endoscopic, interventional, or surgical management of pancreatic necrosis.",
+   "section": "Management",
+   "id": "b224",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "In some cases, this may require coordination with a tertiary center with expertise in surgical management of pancreatic necrosis.",
+   "section": "Management",
+   "id": "b225",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "For patients with infected or symptomatic necrotic collections^[7]^:",
+   "section": "Management",
+   "id": "b226",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider percutaneous drainage, if available, in the early, acute period (first 2 weeks).^[7]^",
+   "section": "Management",
+   "id": "b227",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Perform debridement for patients with infected necrosis.^[7]^",
+   "section": "Management",
+   "id": "b228",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Avoid debridement in the early, acute period (first 2 weeks).^[7]^",
+   "section": "Management",
+   "id": "b229",
+   "page": 18
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "If possible, delay debridement until 4 weeks.^[7]^",
+   "section": "Management",
+   "id": "b230",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "For patients with sterile pancreatic necrosis who are persistently ill (abdominal pain, nausea, vomiting, and nutritional failure) or who have associated complications, consider drainage and/or debridement.^[7]^",
+   "section": "Management",
+   "id": "b231",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "For patients with WON, use percutaneous drainage or transmural endoscopic drainage (if available) as first-line, non-surgical approaches.^[7]^",
+   "section": "Management",
+   "id": "b232",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Endoscopic drainage, if available, may be preferred due to a lower risk of forming a pancreatocutaneous fistula.^[7]^",
+   "section": "Management",
+   "id": "b233",
+   "page": 19
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Consider percutaneous drainage in the early, acute period (first 2 weeks) for patients with walled-off necrosis who are too ill to undergo endoscopic or surgical intervention.^[7]^",
+   "section": "Management",
+   "id": "b234",
+   "page": 19
+  },
+  {
+   "kind": "h1",
+   "text": "Monitoring and Assessment",
+   "section": "Monitoring and Assessment",
+   "id": "b235",
+   "page": 20
+  },
+  {
+   "kind": "p",
+   "text": "Note: Pancreatitis in children with cancer may lead to treatment delays, permanent discontinuation of essential treatments (such as asparaginase or steroids), prolonged hospitalization, dietary restrictions, chronic pain, and anxiety. These factors may contribute to psychological distress in both patients and caregivers. Early psychosocial assessment and family-centred counselling should be integrated into the treatment approach.",
+   "section": "Monitoring and Assessment",
+   "id": "b236",
+   "page": 20
+  },
+  {
+   "kind": "h2",
+   "text": "Reintroduction of Asparaginase",
+   "section": "Monitoring and Assessment",
+   "id": "b237",
+   "page": 20
+  },
+  {
+   "kind": "p",
+   "text": "Consider the anticipated anti-leukemic benefit of completing asparaginase treatment prior to re-exposure to asparaginase following pancreatitis.^[8]^",
+   "section": "Monitoring and Assessment",
+   "id": "b238",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "For asymptomatic (Grade 2) pancreatitis (enzyme elevation or radiographic findings only)^[9]^,^[10]^:",
+   "section": "Monitoring and Assessment",
+   "id": "b239",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Hold asparaginase until amylase/lipase return to normal and/or the other signs subside, and then resume.",
+   "section": "Monitoring and Assessment",
+   "id": "b240",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "For mild Grade 3 pancreatitis (signs/symptoms lasting <72 hours and the absence of significant complications; amylase/lipase do not have to normalize within 72 hours)^[9,10]^:",
+   "section": "Monitoring and Assessment",
+   "id": "b241",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Treating provider may choose to either continue or omit future protocol-prescribed doses of asparaginase.",
+   "section": "Monitoring and Assessment",
+   "id": "b242",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Ensure amylase/lipase are normalized prior to administration of future asparaginase doses.",
+   "section": "Monitoring and Assessment",
+   "id": "b243",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "For significant Grade 3 (signs/symptoms lasting ≥72 hours or the presence of significant complications), or Grade 4 pancreatitis^[9,10]^:",
+   "section": "Monitoring and Assessment",
+   "id": "b244",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Discontinue asparaginase permanently.^[9,10]^",
+   "section": "Monitoring and Assessment",
+   "id": "b245",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Patients with the presence of pseudocysts should not be re-exposed.^[8]^",
+   "section": "Monitoring and Assessment",
+   "id": "b246",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "There are no data to support changing the formulation of asparaginase in cases of asparaginase-associated pancreatitis.",
+   "section": "Monitoring and Assessment",
+   "id": "b247",
+   "page": 20
+  },
+  {
+   "kind": "h2",
+   "text": "Acute Pancreatitis",
+   "section": "Monitoring and Assessment",
+   "id": "b248",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Obtain vital signs (oxygen saturation, blood pressure and respiratory rate) every 4 hours for the first 48 hours for patients admitted to inpatient wards or receiving aggressive hydration.^[4]^ Adjust frequency based on clinical status.",
+   "section": "Monitoring and Assessment",
+   "id": "b249",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Screen for acute kidney injury (blood urea nitrogen, creatinine, and urine output) routinely in the first 48 hours.^[4]^",
+   "section": "Monitoring and Assessment",
+   "id": "b250",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Abnormal vital signs or laboratory studies should prompt nephrologist assessment.",
+   "section": "Monitoring and Assessment",
+   "id": "b251",
+   "page": 20
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Arrange close follow-up to identify early or late complications.^[4]^",
+   "section": "Monitoring and Assessment",
+   "id": "b252",
+   "page": 20
+  },
+  {
+   "kind": "h2",
+   "text": "Acute Recurrent Pancreatitis",
+   "section": "Monitoring and Assessment",
+   "id": "b253",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Use MRI to follow children with ARP to assess for progression to CP in patients with persistent biochemical markers of pancreatitis or persistent symptoms.^[3]^",
+   "section": "Monitoring and Assessment",
+   "id": "b254",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Abdominal ultrasonography may also be used for monitoring in settings with limited access to MRI or for patients requiring sedation for MRI imaging.",
+   "section": "Monitoring and Assessment",
+   "id": "b255",
+   "page": 21,
+   "adapted": true
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Consider referral to a center able to perform MRI, when possible.",
+   "section": "Monitoring and Assessment",
+   "id": "b256",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 3,
+   "text": "Ultrasonography is less sensitive than MRI, and negative abdominal ultrasonography does not rule out CP.",
+   "section": "Monitoring and Assessment",
+   "id": "b257",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Alternate MRI with abdominal ultrasonography or CT scan for serial monitoring in children who require sedation for MRI imaging.",
+   "section": "Monitoring and Assessment",
+   "id": "b258",
+   "page": 21
+  },
+  {
+   "kind": "h2",
+   "text": "Chronic Pancreatitis",
+   "section": "Monitoring and Assessment",
+   "id": "b259",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Maintain strict adherence to glucose control.",
+   "section": "Monitoring and Assessment",
+   "id": "b260",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Measure fat-soluble vitamin levels every 6-12 months, and 3 months after dose adjustment for patients receiving vitamin supplementation.^[6]^",
+   "section": "Monitoring and Assessment",
+   "id": "b261",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Do not routinely monitor other vitamins, minerals, or trace elements unless clinically indicated.",
+   "section": "Monitoring and Assessment",
+   "id": "b262",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Measure bone mineral density in patients with CP, malnutrition, persistently low vitamin D, or history of fractures (especially in vertebrae/hip/wrists).^[6]^",
+   "section": "Monitoring and Assessment",
+   "id": "b263",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 1,
+   "text": "Screen for pancreatic exocrine insufficiency every 6 to 12 months utilizing fecal elastase or 72-hour fecal fat collection.^[6]^",
+   "section": "Monitoring and Assessment",
+   "id": "b264",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Arrange more frequent follow-up for malnutrition, growth delay, and vitamin deficiencies for children with exocrine pancreatic insufficiency and/or diabetes mellitus type 3c.^[6]^",
+   "section": "Monitoring and Assessment",
+   "id": "b265",
+   "page": 21
+  },
+  {
+   "kind": "li",
+   "level": 2,
+   "text": "Perform a specialized diabetic nutritional evaluation for patients with CP and diabetes mellitus type 3c.^[6]^",
+   "section": "Monitoring and Assessment",
+   "id": "b266",
+   "page": 21
+  },
+  {
+   "kind": "h1",
+   "text": "Resources",
+   "section": "Resources",
+   "id": "b267",
+   "page": 22
+  },
+  {
+   "kind": "h2",
+   "text": "Patient Education (Links to Together)",
+   "section": "Resources",
+   "id": "b268",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "The [Together by St. Jude™](https://together.stjude.org/en-us) online resource, produced by St. Jude Children’s Research Hospital, provides families with trustworthy information about childhood cancer. Links provided are relevant to the specific recommendations for pancreatitis.",
+   "section": "Resources",
+   "id": "b269",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "[**Opioids**](https://together.stjude.org/en-us/medical-care/pain-management/opioids.html)",
+   "section": "Resources",
+   "id": "b270",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "[**Parenteral Nutrition**](https://together.stjude.org/en-us/medical-care/clinical-nutrition/parenteral-nutrition.html)",
+   "section": "Resources",
+   "id": "b271",
+   "page": 22
+  },
+  {
+   "kind": "p",
+   "text": "[**Types of Feeding Tubes and Devices**](https://together.stjude.org/en-us/medical-care/clinical-nutrition/types-of-tubes-and-devices.html)",
+   "section": "Resources",
+   "id": "b272",
+   "page": 22
+  },
+  {
+   "kind": "h1",
+   "text": "Appendix I. Methodology",
+   "section": "Appendix I. Methodology",
+   "id": "b273",
+   "page": 25
+  },
+  {
+   "kind": "p",
+   "text": "The formal methodology manuscript is currently in progress. Finalized content will be added here upon the completion, review, and publishing of this methodology manuscript.",
+   "section": "Appendix I. Methodology",
+   "id": "b274",
+   "page": 25
+  },
+  {
+   "kind": "p",
+   "text": "Recommendations in this guideline were extracted from existing clinical practice guidelines (CPG) following the hierarchy below (see Figure). The level of CPG for each recommendation is noted in the reference list.",
+   "section": "Appendix I. Methodology",
+   "id": "b275",
+   "page": 25
+  },
+  {
+   "kind": "caption",
+   "text": "Hierarchy of Clinical Practice Guidelines",
+   "section": "Appendix I. Methodology",
+   "id": "b276",
+   "page": 25
+  },
+  {
+   "kind": "h1",
+   "text": "A Word About the Global Partners",
+   "section": "A Word About the Global Partners",
+   "id": "b277",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "Since its founding in 1962, **St. Jude Children’s Research Hospital** has been committed to finding cures and saving children with cancer and other life-threatening diseases through research and treatment. Discoveries made by St. Jude are freely shared with the global scientific community. Today, more than 80 percent of children with cancer live in low- and middle-income countries. In parallel with **St. Jude Global** (an initiative focused on supporting global pediatric oncology and hematology outreach), the Department of **Global Pediatric Medicine** unites doctors and scientists with expertise in international medicine, epidemiology, health economics, and health policy. These professionals work together to help speed progress against childhood cancer, blood disorders, and other life-threatening diseases. Our goal is to give children with cancer access to quality care no matter where they live.",
+   "section": "A Word About the Global Partners",
+   "id": "b278",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "The **Société Internationale d’Oncologie Pédiatrique/International Society of Paediatric Oncology (SIOP)** was formed on November 6, 1969, as a small group of specialists at the Institute Gustave-Roussy (IGR) in Villejuif, Paris, whose mission it was to advance the study and care of children with cancer in underdeveloped nations and societies. SIOP has transformed itself into a truly global, multifaceted organization and is the only global multidisciplinary society entirely devoted to pediatric and adolescent cancer. The society has members worldwide, including doctors, nurses, other healthcare professionals, scientists, and researchers. Our members are dedicated to increasing knowledge about all aspects of childhood cancer.",
+   "section": "A Word About the Global Partners",
+   "id": "b279",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "The success of a 2003 SIOP congress gave rise to the **Paediatric Radiation Oncology Society (PROS)**. As pediatric radiation oncologists met regularly at the annual SIOP meetings, a formal proposal was made to form an independent pediatric radiation oncology society. Accordingly, at the 2005 SIOP meeting in Vancouver, Canada, a motion was carried on 19 September 2005 to proceed with the formation of the new organization. PROS was officially created in Lyon on 1 March 2006, when the official statutes were submitted to the Préfecture du Rhône.",
+   "section": "A Word About the Global Partners",
+   "id": "b280",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "**Childhood Cancer International (CCI)** was founded in 1994 as an umbrella organization of childhood cancer grassroots and national parent organizations. Today, CCI is the largest patient support organization for childhood cancer. It is a global, parent-driven non-profit that represents more than 170 parent organizations, childhood cancer survivor associations, childhood cancer support groups, and cancer societies in more 90 countries across 5 continents.",
+   "section": "A Word About the Global Partners",
+   "id": "b281",
+   "page": 26
+  },
+  {
+   "kind": "p",
+   "text": "The **International Society of Paediatric Surgical Oncology (IPSO)** is an international society of surgeons, who specialize in the surgical care of children with cancer. IPSO is a truly global organization, with an expanding membership in all parts of the world. At the last count, 50 countries were represented. Membership is open to all surgeons who have a demonstrable commitment to pediatric surgical oncology. The society is always keen to attract new members.",
+   "section": "A Word About the Global Partners",
+   "id": "b282",
+   "page": 26
+  }
+ ],
+ "references": [
+  {
+   "n": 1,
+   "text": "US Food and Drug Administration, Institute for Safe Medication Practices. FDA and ISMP Lists of Look-Alike Drug Names with Recommended Tall Man Letters. 2023. https://home.ecri.org/blogs/ismp-resources/look-alike-drug-names-with-recommended-tall-man-mixed-case-letters",
+   "level": "N/A"
+  },
+  {
+   "n": 2,
+   "text": "Parniczky A, Abu-El-Haija M, Husain S, et al. EPC/HPSG evidence-based guidelines for the management of pediatric pancreatitis. Pancreatology. Mar 2018;18(2):146-160. doi:10.1016/j.pan.2018.01.001",
+   "level": "Level 2"
+  },
+  {
+   "n": 3,
+   "text": "Trout AT, Anupindi SA, Freeman AJ, et al. North American Society for Pediatric Gastroenterology, Hepatology and Nutrition and the Society for Pediatric Radiology joint position paper on noninvasive imaging of pediatric pancreatitis: literature summary and recommendations. J Pediatr Gastroenterol Nutr. Jan 1 2021;72(1):151-167. doi:10.1097/MPG.0000000000002964",
+   "level": "Level 2"
+  },
+  {
+   "n": 4,
+   "text": "Abu-El-Haija M, Kumar S, Quiros JA, et al. Management of acute pancreatitis in the pediatric population: a clinical report from the North American Society for Pediatric Gastroenterology, Hepatology and Nutrition Pancreas Committee. J Pediatr Gastroenterol Nutr. Jan 2018;66(1):159-176. doi:10.1097/MPG.0000000000001715",
+   "level": "Level 2"
+  },
+  {
+   "n": 5,
+   "text": "Freeman AJ, Maqbool A, Bellin MD, et al. Medical management of chronic pancreatitis in children: a position paper by the North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition Pancreas Committee. J Pediatr Gastroenterol Nutr. Feb 1 2021;72(2):324-340. doi:10.1097/MPG.0000000000003001",
+   "level": "Level 2"
+  },
+  {
+   "n": 6,
+   "text": "Abu-El-Haija M, Uc A, Werlin SL, et al. Nutritional considerations in pediatric pancreatitis: a position paper from the NASPGHAN Pancreas Committee and ESPGHAN Cystic Fibrosis/Pancreas Working Group. J Pediatr Gastroenterol Nutr. Jul 2018;67(1):131-143. doi:10.1097/MPG.0000000000002023",
+   "level": "Level 2"
+  },
+  {
+   "n": 7,
+   "text": "Baron TH, DiMaio CJ, Wang AY, Morgan KA. American Gastroenterological Association clinical practice update: management of pancreatic necrosis. Gastroenterology. Jan 2020;158(1):67-75 e1. doi:10.1053/j.gastro.2019.07.064",
+   "level": "Level 5"
+  },
+  {
+   "n": 8,
+   "text": "Moppett J. A study looking at treatment for children and young adults with newly diagnosed acute lymphoblastic leukaemia (AllTogether-1) Cancer Research UK trial number: CRUK/18/007. Reviewed November 7, 2024. Accessed December 2, 2024. [https://www.cancerresearchuk.org/about-cancer/find-a-clinical-trial/a-study-looking-at-treatment-children-young-adults-with-newly-diagnosed-acute-lymphoblatic-leukaemia-alltogether1](https://www.cancerresearchuk.org/about-cancer/find-a-clinical-trial/a-study-looking-at-treatment-children-young-adults-with-newly-diagnosed-acute-lymphoblatic-leukaemia-alltogether1)",
+   "level": "Level 5"
+  },
+  {
+   "n": 9,
+   "text": "Children’s Oncology Group. A Phase 3 Trial Investigating Blinatumomab (IND# 117467, NSC# 765986) in Combination with Chemotherapy in Patients with Newly Diagnosed Standard Risk or Down syndrome B-Lymphoblastic Leukemia (B-ALL) and the Treatment of Patients with Localized B-Lymphoblastic Lymphoma (B-LLy). 2024.",
+   "level": "Level 5"
+  },
+  {
+   "n": 10,
+   "text": "St. Jude Children’s Research Hospital. Total Therapy XVII for newly diagnosed patients with acute lymphoblastic leukemia and lymphoma. ClinicalTrials.gov identifier: NCI-2017-00582. Updated November 26, 2024. Accessed December 2, 2024. [https://clinicaltrials.gov/ct2/show/NCT03117751](https://clinicaltrials.gov/ct2/show/NCT03117751).",
+   "level": "Level 5"
+  }
+ ],
+ "figureBoxes": []
+}
