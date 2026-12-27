@@ -1,5 +1,9 @@
 # Changes
 
+## 0.1.4, December 2026
+
+- Headings: the landing banner's title has the weight of the survivorship one; a topic's title shrinks on phones as ARIA's does; the heading of a section is smaller than the topic's title above it. Nothing changes in the content.
+
 ## 0.1.3, December 2026
 
 - The pages are in St. Jude Sans, the St. Jude brand font, on the approval of the ARIA director.

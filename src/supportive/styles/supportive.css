@@ -9,7 +9,7 @@
 
 /* Landing page, as the survivorship one */
 .ag-sc-hero { margin: 1.5rem 0; padding: 2rem 1.5rem; border-radius: .5rem; background: #491367; color: #ffffff; text-align: center; }
-.ag-sc-hero h1 { color: #ffffff; font-weight: 800; }
+.ag-sc-hero h1 { color: #ffffff; }
 .ag-sc-hero p { margin: 0; font-size: 1.2rem; }
 .ag-sc-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
 .ag-sc-tile { display: flex; flex-direction: column; align-items: center; gap: .5rem; height: 100%; padding: 1.5rem 1rem; border: 2px solid #e3d5e9; border-radius: .5rem; background: #ffffff; color: #212529; text-align: center; text-decoration: none; box-shadow: 0 .2rem .4rem #00000026; }
@@ -34,7 +34,9 @@
 
 /* A topic */
 .ag-sc-title { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .75rem; margin: 1.5rem 0 1rem; padding-bottom: .75rem; border-bottom: 1px solid #ced4da; }
-.ag-sc .ag-sc-title h1 { margin: 0; color: #343a40; font-size: 1.5rem; }
+/* A topic's title is an h2 on ARIA, so it takes that size */
+.ag-sc .ag-sc-title h1 { margin: 0; color: #343a40; font-size: calc(1.275rem + .3vw); }
+@media (min-width: 1200px) { .ag-sc .ag-sc-title h1 { font-size: 1.5rem; } }
 .ag-sc-updated { background: #4b7a2b; font-size: .9rem; font-weight: 600; white-space: normal; }
 .ag-sc-draft { border: 1px solid #fac013; background: #fff6da; color: #644d08; font-size: .9rem; font-weight: 600; white-space: normal; }
 .ag-sc-info { min-width: 2.5rem; min-height: 2.5rem; border: 0; background: none; color: #5c636a; font-size: 1.2rem; }
@@ -62,7 +64,9 @@
 .ag-sc .ag-sidebar a.active { color: #ffffff; font-weight: 600; }
 .ag-sc .ag-content-col { flex: 1; min-width: 0; }
 .ag-sc .ag-content { margin-bottom: 1rem; background: #ffffff; }
-.ag-sc .ag-content h2 { padding-bottom: .5rem; border-bottom: 2px solid #e3d5e9; }
+/* The heading of the section shown is a bold line under the topic's title, not a second title */
+.ag-sc .ag-content h2 { padding-bottom: .5rem; border-bottom: 2px solid #e3d5e9; font-size: 1.2rem; }
+.ag-sc .ag-content h3 { font-size: 1rem; }
 .ag-sc .ag-content h2:focus { outline: none; }
 .ag-sc-source { margin: 1rem 0 0; color: #5c636a; font-size: .9rem; }
 
