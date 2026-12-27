@@ -2,15 +2,13 @@
 
 Working supportive care pages for the [ARIA Guide](https://aria.stjude.org), built from ARIA's Clinical Practice Recommendations (CPRs) so that clinicians can review them and ARIA's developers can take them over. First clickable pathway: **methotrexate-related nephrotoxicity**, from CPR version 1.6 (October 2026).
 
-**A draft for testing. Not for clinical use, and not yet reviewed by clinicians.** Private: it holds unpublished ARIA drafts.
+**A prototype for testing. Not for clinical use, and not yet reviewed by clinicians.** Points where the CPR leaves something open are marked "Under review".
 
-## Look at it (no programming)
+- **Try it:** https://github.com/nbhakta82/aria-supportive-care/releases/latest/download/ARIA-supportive-care.html
+- **Clinical experts, please answer:** open the same file and choose "Questions for experts"
+- **See who is working on what:** https://github.com/nbhakta82/aria-supportive-care/issues?q=is%3Aopen+label%3Acheck-out
 
-1. On the [project page](https://github.com/nbhakta82/aria-supportive-care), press **Code**, then **Download ZIP**, and open the ZIP.
-2. In the folder `preview`, double-click **ARIA-supportive-care.html**. It opens in your browser. Keep the folder `cpr` beside it.
-3. Start with "Methotrexate-related nephrotoxicity: the new pathway".
-
-To **answer the open clinical questions**, open "Questions for experts" in the same file, then download your answers and email them, or send them through GitHub.
+This project is private, so it has no public website like the [disease pages](https://nbhakta82.github.io/aria-diseases/) and [survivorship](https://nbhakta82.github.io/aria-survivorship/). "Try it" downloads one file: open it from your Downloads folder. Sign in to GitHub first; without an invitation the link says "Not Found".
 
 ## What is in it
 
@@ -68,7 +66,6 @@ Both formats use the same documents, so a topic moves from text to graphical wit
 | `pipeline/`, `scripts/` | From CPR to documents and drawings, with the checks |
 | `src/supportive/` | The module that goes into ARIA |
 | `src/host/` | An imitation of ARIA around it, for review only |
-| `preview/` | The whole test site as one file, rebuilt at each release |
 
 ```sh
 npm ci && npm run dev             # look at it while changing it

@@ -28,7 +28,7 @@ Topics are added one after another: each is one area, one pull request, then in 
 | Second (0.2.0) | New topics or functions, or a recommendation changes |
 | Third (0.1.1) | Corrections that change nothing for patients |
 
-To make one: "Prepare release ___". The agent updates `CHANGELOG.md` and versions, rebuilds `preview/` with `npm run preview:file` (the only time `preview/` changes), and after approval sets the tag.
+To make one: "Prepare release ___". The agent updates `CHANGELOG.md` and versions, and after approval sets the tag, builds the one-file site with `npm run preview:file` and attaches it to the release. The "Try it" link in the README always gives the latest release.
 
 ## Going back
 

@@ -1,12 +1,13 @@
 // The whole test site as one file that opens by double-click: preview/ARIA-supportive-care.html.
-// The repository is private, so there is no website; this is how people look at the pages.
-import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
+// The repository is private, so there is no website; this file is attached to each release as the "Try it" link.
+// It needs nothing beside it: the CPR PDF is opened from the copy on GitHub.
+import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { build } from 'vite'
 
 const work = '.cache/preview'
 const out = 'preview'
 
-process.env.VITE_FILES = './'
+process.env.VITE_FILES = 'https://github.com/nbhakta82/aria-supportive-care/blob/main/public/'
 await build({
   logLevel: 'warn',
   base: './',
@@ -40,8 +41,7 @@ html = html.replace('</body>', () => `<script type="module">${js}</script>\n</bo
 const left = html.match(/(?:src|href)="\.?\/assets\/[^"]+"/)
 if (left) throw new Error(`The file still needs ${left[0]}`)
 
-mkdirSync(`${out}/cpr`, { recursive: true })
+mkdirSync(out, { recursive: true })
 writeFileSync(`${out}/ARIA-supportive-care.html`, html)
-for (const pdf of readdirSync('public/cpr')) copyFileSync(`public/cpr/${pdf}`, `${out}/cpr/${pdf}`)
 rmSync(work, { recursive: true, force: true })
 console.log(`${out}/ARIA-supportive-care.html written (${Math.round(html.length / 1024)} kB)`)

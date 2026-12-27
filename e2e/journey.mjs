@@ -1,16 +1,19 @@
 // The way a clinician goes, in a real browser, using the one-file preview as a person opens it.
 //   npm run preview:file && npm run e2e            add --external to check the outside links too
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs'
+import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { chromium } from 'playwright'
 
 const file = pathToFileURL(resolve('preview/ARIA-supportive-care.html')).href
-const axe = readFileSync('node_modules/axe-core/axe.min.js', 'utf8')
+// Found as a package, not by a path: a check-out's work folder uses the packages of the main folder
+const axe = readFileSync(createRequire(import.meta.url).resolve('axe-core/axe.min.js'), 'utf8')
 const problems = []
 const say = (m) => problems.push(m)
 const external = new Set()
 const NOT_BUILT = ['#/account', '#/notifications', '#/care-tools', '#/library', '#/collaborations', '#/user-guides']
+const REPO = 'https://github.com/nbhakta82/aria-supportive-care'
 
 const browser = await chromium.launch()
 const page = await browser.newPage({ viewport: { width: 1440, height: 900 } })
@@ -37,9 +40,12 @@ while (queue.length) {
   if (text.trim().length < 60) say(`${hash}: almost empty`)
   for (const href of await page.locator('a[href]').evaluateAll((links) => links.map((a) => a.getAttribute('href')))) {
     if (href.startsWith('#/')) queue.push(href)
-    else if (href.startsWith('https://github.com/nbhakta82/aria-supportive-care')) continue // private: checked with gh
+    else if (href.startsWith(`${REPO}/blob/main/`)) {
+      // The repository is private, so only the file's presence here can be checked
+      const path = href.slice(`${REPO}/blob/main/`.length)
+      if (path.startsWith('public/') && !existsSync(path)) say(`${hash}: missing file ${path}`)
+    } else if (href.startsWith(REPO)) continue
     else if (href.startsWith('http')) external.add(href)
-    else if (href.startsWith('./')) external.add(href)
     else if (href !== '#main-content') say(`${hash}: odd link "${href}"`)
   }
 }
@@ -115,10 +121,6 @@ await browser.close()
 
 if (process.argv.includes('--external')) {
   for (const url of external) {
-    if (url.startsWith('./')) {
-      try { readFileSync(resolve('preview', url)) } catch { say(`missing file ${url}`) }
-      continue
-    }
     const answer = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(30000) }).catch((e) => ({ status: e.message }))
     if (answer.status !== 200) say(`outside link ${url}: ${answer.status}`)
   }

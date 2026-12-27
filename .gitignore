@@ -9,4 +9,5 @@ coverage/
 __pycache__/
 tests_tools/.scratch/
 .venv/
+preview/
 STATUS.md
