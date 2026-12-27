@@ -16,3 +16,11 @@ The words were roughly halved and the flowchart outcomes became titled cards. GP
 - The order "increase fluids, then ask about anuria" is Figure 1's and is unchanged; the card now says "Under review: check urine output first".
 - Not adopted: links from a section of text to other sections (the text is copied from the CPR by a program).
 - Final check by the same reader: two gaps left (folinic acid "immediately" after dialysis; HPLC "for 48 hours"). Both restored; **these two were checked by the automatic checks only.**
+
+## Three additions from the team's draft, and resized boxes
+
+GPT 6.2 Sol: the existing boxes and arrows keep their wording and logic; no overlap or misrouted arrow; the "No" branch passes. Raised, and left to the director:
+
+- "Doses as low as 10 units/kg have been trialed" (the CPR's words) could be read as an equally effective regimen.
+- The Fluid Calculations Care Tool works out maintenance fluids; it might be taken for the hyperhydration rate, which the boxes above state.
+  **Checked afterwards in ARIA itself: not so.** It also gives maintenance × 2, labeled "3000 mL/m²/day = 125 mL/m²/hour". No warning line added. It has no column for 200 mL/m²/hour.

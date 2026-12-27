@@ -78,6 +78,23 @@ const spills = await page.evaluate(() => {
   return bad
 })
 for (const line of spills) say(`pathway: the line "${line}" leaves its box`)
+// A box fits its text: little room is left below it or beside it (svg units, the page at full width)
+const loose = await page.evaluate(() => {
+  const svg = document.querySelector('.ag-flowchart-container svg')
+  const scale = svg.getBoundingClientRect().width / svg.viewBox.baseVal.width
+  const boxes = [
+    ...[...svg.querySelectorAll('[data-panel]')].map((g) => [g.dataset.panel, g.querySelector('path'), g]),
+    ...[...svg.querySelectorAll('g[id^="NODE_NOTE"], g[id^="NODE_ADAPT"]')].map((g) => [g.id, g.querySelector('rect'), g])
+  ]
+  return boxes.flatMap(([id, shape, group]) => {
+    const box = shape.getBoundingClientRect()
+    const lines = [...group.querySelectorAll('tspan')].filter((s) => s.textContent.trim()).map((s) => s.getBoundingClientRect())
+    const below = Math.round((box.bottom - Math.max(...lines.map((r) => r.bottom))) / scale)
+    const beside = Math.round((box.right - Math.max(...lines.map((r) => r.right))) / scale)
+    return below < 6 || below > 32 || beside > 70 ? [`${id}: ${below} below, ${beside} beside`] : []
+  })
+})
+for (const box of loose) say(`pathway: a box does not fit its text (${box})`)
 const boxes = await page.locator('.ag-flowchart-container [data-opens]').evaluateAll((all) => all.map((g) => [g.id, g.getAttribute('data-opens')]))
 for (const [id, code] of boxes) {
   await go(topic)

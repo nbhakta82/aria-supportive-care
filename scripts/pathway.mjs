@@ -25,6 +25,7 @@ const C = {
 const FONT = "'St Jude Sans', 'St. Jude Sans', 'Open Sans', Arial, sans-serif";
 const T = {
   title: { size: 18, lh: 23, weight: "bold", fill: C.purple },
+  tool: { size: 18, lh: 23, weight: "bold", fill: C.focus },
   body: { size: 11, lh: 14, weight: "500", fill: C.bodyText },
   note: { size: 11, lh: 14, weight: "600", fill: C.noteText },
   decision: { size: 12, lh: 16, weight: "bold", fill: C.noteText },
@@ -121,6 +122,14 @@ function drawNode(n) {
     const placed = flow(n.lines, T.decision);
     const y = cy - blockHeight(placed, T.decision) / 2 + T.decision.size * 0.72;
     g += textEl(placed, T.decision, { x: cx, y, anchor: "middle", fit: `diamond ${cx} ${cy} ${r}` });
+  } else if (n.kind === "tool") {
+    // as ARIA's "Fluid Calculations Care Tool": white card, blue edge, heavier at the top
+    g += `<rect x="${n.x}" y="${n.y}" width="${n.w}" height="${n.h}" rx="6" fill="white" filter="url(#cardShadow)"/>`;
+    g += `<rect x="${n.x + 0.75}" y="${n.y + 0.75}" width="${n.w - 1.5}" height="${n.h - 1.5}" rx="6" fill="none" stroke="${C.focus}" stroke-opacity="0.4" stroke-width="1.5"/>`;
+    g += `<path d="M${n.x + 6} ${n.y + 3}H${n.x + n.w - 6}" stroke="${C.focus}" stroke-opacity="0.4" stroke-width="6" stroke-linecap="round"/>`;
+    const placed = flow(n.lines, T.tool);
+    const y = n.y + 3 + (n.h - blockHeight(placed, T.tool)) / 2 + T.tool.size * 0.72;
+    g += textEl(placed, T.tool, { x: cx, y, anchor: "middle", xr: [n.x + 10, n.x + n.w - 10] });
   } else if (n.kind === "note") {
     g += `<rect x="${n.x + 0.5}" y="${n.y + 0.5}" width="${n.w - 1}" height="${n.h - 1}" rx="6.5" fill="${C.noteFill}" stroke="${C.border}"/>`;
     const placed = flow(n.lines, T.note);
@@ -146,6 +155,9 @@ function drawNode(n) {
     throw new Error(`Unknown kind "${n.kind}" in ${n.id}`);
   }
 
+  if (n.kind === "tool") {
+    return `<a id="${esc(n.id)}" href="${esc(n.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(`${plain(n.lines)}: opens ARIA's calculator in a new window`)}">${g}</a>`;
+  }
   if (!n.opens) return `<g id="${esc(n.id)}">${g}</g>`;
   const label = n.id.split("_").slice(2).join("_");
   const sec = data.meta.sections[n.opens];
@@ -219,6 +231,7 @@ function checks() {
     if (parts[0] !== "NODE" || parts.length !== 3) problems.push(`id must be NODE_<code>_<label> with two underscores: ${n.id}`);
     const clickable = ["title", "section"].includes(n.kind);
     if (clickable !== Boolean(n.opens)) problems.push(`${n.id}: kind "${n.kind}" and opens "${n.opens}" disagree`);
+    if ((n.kind === "tool") !== Boolean(n.url)) problems.push(`${n.id}: a tool box, and only a tool box, needs an address`);
     if (n.opens && !data.meta.sections[n.opens]) problems.push(`${n.id}: unknown section code ${n.opens}`);
     if (n.opens && parts[1] !== n.opens) problems.push(`${n.id}: id code differs from opens ${n.opens}`);
     if (!n.source) problems.push(`${n.id}: no source`);
