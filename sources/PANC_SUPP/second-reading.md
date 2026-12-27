@@ -8,3 +8,12 @@
 - **Closing check** after the last edits: no error left.
 - Not adopted: the abbreviations CT and MRI are not spelled out. The two ultrasound sentences stand under ARP Monitoring, where page 21 has them, although the text speaks of progression to CP.
 - The words "together, as each applies", "Criteria for AP not met" and "Continue monitoring" are not the CPR's; their boxes say so.
+
+## After the test (27 December 2026)
+
+Two AI judges and the referee compared the frozen build with the CPR. Changed, then second-read by GPT-6.2 Sol (two rounds on the changes and a last check of the final edits; no A or B point of its own left open):
+
+- "Criteria for AP not met" now carries the asparaginase hold for enzyme or imaging findings only (p. 20), with the benefit and pseudocyst safeguards.
+- CT or MRI for deterioration also in the first card; necrosis card: tube feeding if oral is not possible and gut feeding not contraindicated, TPN only when neither is possible or tolerated, stop rule for duct injury.
+- Review note 19 says what page 16 allows outside necrosis. Questions 45 to 48 added.
+- Drawn words are about 670, above the target.
