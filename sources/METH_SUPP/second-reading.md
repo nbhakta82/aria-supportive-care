@@ -15,3 +15,4 @@ The words were roughly halved and the flowchart outcomes became titled cards. GP
 - **First pass: meaning not fully kept.** Qualifiers had been lost in the panels after the infusion, on glucarpidase, on missing MTX levels, on dialysis and on the meaning of "No". Restored in the CPR's words, within the word budget.
 - The order "increase fluids, then ask about anuria" is Figure 1's and is unchanged; the card now says "Under review: check urine output first".
 - Not adopted: links from a section of text to other sections (the text is copied from the CPR by a program).
+- Final check by the same reader: two gaps left (folinic acid "immediately" after dialysis; HPLC "for 48 hours"). Both restored; **these two were checked by the automatic checks only.**
