@@ -32,7 +32,7 @@ export function checkPathway(pathway, cpr, sections) {
     if (ids.has(node.id)) problems.push(`box ${node.id} appears twice`)
     ids.add(node.id)
     if (node.opens && !sections.has(node.opens)) problems.push(`box ${node.id} opens "${node.opens}", which is not a section`)
-    const said = (node.lines || []).join(' ')
+    const said = [...(node.heading || []), ...(node.lines || []), ...(node.body || [])].join(' ')
     for (const n of numbers(said)) if (!known.has(n)) problems.push(`box ${node.id}: the number ${n} is not in the CPR ("${said}")`)
     if (numbers(said).length && !node.source) problems.push(`box ${node.id} states numbers but names no source`)
     for (const [, quote] of String(node.source || '').matchAll(/"([^"]{8,})"/g)) {

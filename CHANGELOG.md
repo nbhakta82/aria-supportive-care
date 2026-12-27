@@ -1,5 +1,14 @@
 # Changes
 
+## Not released yet
+
+- **Looks more like ARIA's four pathways:** the drawing stands straight on the grey (no white card); no bullets; a box keeps its shadow under the mouse; no pop-up hints; only titled cards are clickable; ARIA's tab arrow, tab icons, button styles and title size; white text card.
+- **About half the words** in the methotrexate pathway (947 to about 510). The detail that left the drawing is in the tabs. The CPR's flowchart outcomes are now titled cards.
+- On a phone the whole drawing is scaled to the screen, as on ARIA.
+- A named link whose words are its own address showed as raw text. Fixed.
+- The number check now also reads the panels under the cards.
+- What a reader is told differently: no new recommendations. The same ones, shorter. The fluid card without MTX levels now also says "Under review: check urine output first".
+
 ## 0.1.0, December 2026 (first draft for review)
 
 Nothing here is on ARIA yet and nothing is reviewed by a clinician.

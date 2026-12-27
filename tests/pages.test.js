@@ -84,3 +84,10 @@ test('text from documents cannot add its own markup', () => {
   expect(toHtml('<img src=x onerror=alert(1)> **>50%** m^2^ [t](javascript:alert(1))')).toBe(
     '&lt;img src=x onerror=alert(1)&gt; <strong>&gt;50%</strong> m<sup>2</sup> [t](javascript:alert(1))')
 })
+
+test('a link whose words are its own address is one link, and a bare address is still a link', () => {
+  const html = toHtml('Tool ([https://mtxpk.org/](https://mtxpk.org/)) and https://mtx.stjude.org/')
+  expect(html.match(/<a /g)).toHaveLength(2)
+  expect(html).not.toContain('[')
+  expect(html).not.toContain('](')
+})

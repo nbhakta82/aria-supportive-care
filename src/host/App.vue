@@ -37,7 +37,7 @@ watch(() => route.path, async () => {
 #app { display: flex; flex-direction: column; min-height: 100vh; }
 #app > main { flex: 1; min-height: 80vh; }
 #app > main:focus { outline: none; }
-@media (min-width: 1270px) { #app .container { max-width: 1270px; } }
+@media (min-width: 992px) { #app .container { max-width: 1300px; padding-inline: 15px; } }
 .skip-link { position: absolute; top: -10rem; left: 0.5rem; z-index: 1100; padding: 0.5rem 1rem; border-radius: 0.25rem; background: #fff; font-weight: 600; }
 .skip-link:focus { top: 0.5rem; }
 </style>

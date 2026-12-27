@@ -88,6 +88,16 @@ await go(topic)
 await page.locator(`[id="${boxes[0][0]}"]`).focus()
 await page.keyboard.press('Enter')
 if (!page.url().endsWith(`/${boxes[0][1].toLowerCase()}`)) say('the pathway does not work from the keyboard')
+await page.setViewportSize({ width: 390, height: 740 })
+for (const [id, code] of boxes) {
+  await go(topic)
+  await page.locator(`[id="${id}"]`).click()
+  await page.waitForURL((url) => url.hash.endsWith(`/${code.toLowerCase()}`), { timeout: 5000 }).catch(() => {})
+  await page.waitForTimeout(150)
+  const seen = await page.locator('.ag-content h2').evaluate((h) => h.getBoundingClientRect().top >= 0 && h.getBoundingClientRect().bottom <= innerHeight)
+  if (!seen) say(`on a phone, pathway box ${id} opens ${code} with its heading off the screen`)
+}
+await page.setViewportSize({ width: 1440, height: 900 })
 
 // 3. Widths, and accessibility of each kind of page
 const kinds = ['#/', '#/care-book/supportive-care', '#/care-book/supportive-care/topics', topic, `${topic}/before`, `${topic}/delayed`,

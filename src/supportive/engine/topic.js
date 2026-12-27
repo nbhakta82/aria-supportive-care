@@ -1,7 +1,8 @@
 // ARIA's documents of one topic, put in the order the page shows them: tabs, the sections of each, their rows.
+// ARIA's own icons for these tabs (its public code, 6.3.0)
 export const TAB_ICONS = {
-  SUPP2: 'fa-stethoscope', SUPP3: 'fa-hand-holding-heart', SUPP4: 'fa-prescription-bottle-alt', SUPP5: 'fa-clipboard-check',
-  SUPP6: 'fa-book-medical', SUPP7: 'fa-notes-medical', SUPP15: 'fa-info-circle'
+  SUPP2: 'fa-stethoscope', SUPP3: 'fa-exclamation-triangle', SUPP4: 'fa-prescription-bottle-alt', SUPP5: 'fa-clipboard-check',
+  SUPP6: 'fa-hand-holding-heart', SUPP7: 'fa-prescription-bottle-alt', SUPP15: 'fa-book-medical'
 }
 
 export function readTopic(topic, documents) {
