@@ -5,10 +5,11 @@
  * "Explain this one to me first", points for information apart from the questions.
  * Answers stay in the reader's own browser until they send or download them.
  */
-import { computed, onMounted, reactive, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, reactive, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import './review.css'
 import form from './review-form.json'
+import { TOPICS } from '../supportive/content.js'
 import { answered, asksFirst, blank, report, stamp, waiting } from './review.js'
 
 const REPO = 'https://github.com/nbhakta82/aria-supportive-care'
@@ -30,8 +31,15 @@ watch([person, answers], () => { try { localStorage.setItem(KEY, JSON.stringify(
 const route = useRoute()
 const asked = Number(route.query.q)
 const show = ref(asked ? 'all' : 'first')
+// Questions stand under their topic, then their subject
+const topics = TOPICS.map((t) => ({ ...t, count: open.filter((i) => i.topic === t.key).length })).filter((t) => t.count)
+const nameOf = (key) => TOPICS.find((t) => t.key === key)?.name || key
+const topicAsked = topics.find((t) => t.slug === route.query.topic)?.key || form.items.find((i) => i.number === asked)?.topic || ''
+const topic = ref(topicAsked)
 const area = ref('')
-const areas = [...new Set(open.map((i) => i.area))]
+const areas = computed(() => [...new Set(open.filter((i) => !topic.value || i.topic === topic.value).map((i) => i.area))])
+watch(topic, () => { area.value = '' })
+watch(() => route.query.topic, (slug) => { topic.value = topics.find((t) => t.slug === slug)?.key || '' })
 // What to look at first: the questions asked again, else those that matter most
 const first = followups.length ? followups : open.filter((i) => i.matters)
 const firstName = followups.length ? 'follow-up questions' : 'questions that matter most'
@@ -39,8 +47,8 @@ if (!first.length) show.value = 'all'
 // Under "Not answered yet" a question stays in view while it is being answered; the list is made anew when the choice changes
 const openAtChoice = ref(new Set())
 watch(show, () => { openAtChoice.value = new Set(open.filter((i) => !answered(i, answers[i.id])).map((i) => i.id)) }, { immediate: true })
-const visible = computed(() => open.filter((i) => (!area.value || i.area === area.value) && (show.value === 'all' || (show.value === 'first' ? first.includes(i) : openAtChoice.value.has(i.id)))))
-const groups = computed(() => areas.map((a) => ({ a, items: visible.value.filter((i) => i.area === a) })).filter((g) => g.items.length))
+const visible = computed(() => open.filter((i) => (!topic.value || i.topic === topic.value) && (!area.value || i.area === area.value) && (show.value === 'all' || (show.value === 'first' ? first.includes(i) : openAtChoice.value.has(i.id)))))
+const groups = computed(() => topics.map((t) => ({ t, areas: [...new Set(open.filter((i) => i.topic === t.key).map((i) => i.area))].map((a) => ({ a, items: visible.value.filter((i) => i.topic === t.key && i.area === a) })).filter((g) => g.items.length) })).filter((g) => g.areas.length))
 const done = computed(() => open.filter((i) => answered(i, answers[i.id])).length)
 const doneFirst = computed(() => first.filter((i) => answered(i, answers[i.id])).length)
 const wishes = computed(() => open.filter((i) => asksFirst(i, answers[i.id])).length)
@@ -65,7 +73,7 @@ const link = (to) => (to ? { path: to } : null)
 
 async function goTo(id) {
   if (byId[id].settled) showSettled.value = true
-  else if (!visible.value.some((i) => i.id === id)) { show.value = 'all'; area.value = '' }
+  else if (!visible.value.some((i) => i.id === id)) { show.value = 'all'; topic.value = byId[id].topic; await nextTick(); area.value = '' }
   await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
   const e = document.getElementById(`q-${id}`); e?.scrollIntoView({ block: 'start', behavior: 'instant' }); e?.focus({ preventScroll: true })
 }
@@ -75,12 +83,20 @@ onMounted(() => openAsked(asked))
 watch(() => route.query.q, openAsked)
 
 const message = ref('')
+async function showAll() { // and go on where the short list ended
+  const last = visible.value.at(-1)?.id
+  show.value = 'all'
+  await nextTick()
+  const at = visible.value.findIndex((i) => i.id === last)
+  goTo((visible.value.slice(at + 1).find((i) => !first.includes(i)) || visible.value.find((i) => !first.includes(i)) || visible.value[0]).id)
+}
+const toQuestions = () => { const e = document.querySelector('.question'); e?.scrollIntoView(); e?.focus({ preventScroll: true }) }
 const toSend = () => document.getElementById('send')?.scrollIntoView()
-const text = () => report(form, person, answers, new Date())
+const text = () => report(form, person, answers, new Date(), nameOf)
 async function copy() { try { await navigator.clipboard.writeText(text()); return true } catch { return false } }
 function download() {
   const url = URL.createObjectURL(new Blob([text()], { type: 'text/plain;charset=utf-8' }))
-  Object.assign(document.createElement('a'), { href: url, download: `mtx-review-${(person.name || 'answers').toLowerCase().replace(/[^a-z0-9]+/g, '-')}.txt` }).click()
+  Object.assign(document.createElement('a'), { href: url, download: `aria-supportive-care-review-${(person.name || 'answers').toLowerCase().replace(/[^a-z0-9]+/g, '-')}.txt` }).click()
   setTimeout(() => URL.revokeObjectURL(url), 10000)
   message.value = 'The file is in your downloads. Attach it to an email to Nickhill Bhakta, or to the person who invited you.'
 }
@@ -100,21 +116,23 @@ function startAgain() {
   for (const i of form.items) Object.assign(answers[i.id], blank(i))
 }
 
-const infoAreas = [...new Set(form.information.map((i) => i.area))]
+const infoAreas = [...new Set(form.information.map((i) => i.topic))]
 </script>
 
 <template>
   <div class="ag-dis container review">
-    <p class="no-print"><RouterLink to="/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity">Back to Methotrexate-related nephrotoxicity</RouterLink></p>
-    <h1>Questions for clinical experts</h1>
+    <p class="no-print"><RouterLink :to="topic ? `/care-book/supportive-care/topics/${topics.find((t) => t.key === topic)?.slug}` : '/care-book/supportive-care/topics'">Back to {{ topic ? nameOf(topic) : 'all topics' }}</RouterLink></p>
+    <h1>Questions for clinical experts{{ topic ? ': ' + nameOf(topic) : '' }}</h1>
     <p v-if="changed.length" class="alert alert-warning">The words of question {{ changed.join(', ') }} have changed since you answered. Please answer again.</p>
-    <p class="s-lead">The methotrexate pages are a draft. In {{ form.items.length }} places the CPR (version 1.6) disagrees with itself or leaves a point open.{{ ' ' }}<template v-if="settled.length">{{ settled.length }} have an answer; <strong>{{ open.length }} {{ open.length === 1 ? 'is' : 'are' }} still open</strong>. </template>Please tell us what is right. You can answer as many or as few as you like.</p>
+    <p class="s-lead">These topic pages are drafts. In {{ form.items.length }} places a guideline (CPR) disagrees with itself, leaves a point open, or our pathway needs your word.{{ ' ' }}<template v-if="settled.length">{{ settled.length }} have an answer; <strong>{{ open.length }} {{ open.length === 1 ? 'is' : 'are' }} still open</strong>. </template>Please tell us what is right. You can answer as many or as few as you like.</p>
+
+    <p class="no-print"><button type="button" class="btn btn-primary" @click="toQuestions">Start with the questions ({{ visible.length }})</button></p>
 
     <section class="s-card" aria-labelledby="how">
       <h2 id="how">How to answer</h2>
       <ol class="how">
         <li v-if="followups.length">Start with the <strong>{{ first.length }} follow-up questions</strong>. A first answer could be read in more than one way, so they are asked again more narrowly.</li>
-        <li v-else-if="first.length">Start with the <strong>{{ first.length }} questions that matter most</strong>. They change what the most children would receive.</li>
+        <li v-else-if="first.length">Start with the <strong>{{ first.filter((i) => !topic || i.topic === topic).length }} questions that matter most</strong>. They change what the most children would receive.</li>
         <li>Choose one answer, or several where the question says so. Where a source supports one, it is marked <span class="s-tag aria-amg">Suggested</span>. Nothing is chosen for you: please decide yourself.</li>
         <li>Not sure what is meant? Open "More information and an example", or choose "Explain this one to me first".</li>
         <li>At the end, send or download your answers. They are saved on this computer until then, so you can stop and come back.</li>
@@ -127,15 +145,17 @@ const infoAreas = [...new Set(form.information.map((i) => i.area))]
 
     <div class="bar no-print" role="group" aria-label="Which questions to show">
       <div><label class="form-label" for="r-show">Show</label><select id="r-show" v-model="show" class="form-select"><option v-if="first.length" value="first">The {{ first.length }} {{ followups.length ? 'follow-ups' : 'that matter most' }}</option><option value="all">All open questions ({{ open.length }})</option><option value="open">Not answered yet</option></select></div>
+      <div><label class="form-label" for="r-topic">Topic</label><select id="r-topic" v-model="topic" class="form-select"><option value="">All topics</option><option v-for="t in topics" :key="t.key" :value="t.key">{{ t.name }} ({{ t.count }})</option></select></div>
       <div><label class="form-label" for="r-area">Subject</label><select id="r-area" v-model="area" class="form-select"><option value="">All subjects</option><option v-for="a in areas" :key="a">{{ a }}</option></select></div>
-      <p class="mb-0" role="status"><template v-if="first.length"><strong>{{ doneFirst }} of {{ first.length }}</strong> {{ followups.length ? 'follow-ups' : 'most important' }} answered, </template><strong>{{ done }} of {{ open.length }}</strong> {{ first.length ? 'in all' : 'answered' }}<template v-if="incomplete.length">; {{ incomplete.length }} need{{ incomplete.length === 1 ? 's' : '' }} a note</template><span v-if="!kept" class="d-block">This browser does not save. Download your answers before you leave.</span></p>
+      <p class="mb-0" role="status"><template v-if="first.length"><strong>{{ doneFirst }} of {{ first.length }}</strong> {{ followups.length ? 'follow-ups' : 'most important' }} answered, </template><strong>{{ done }} of {{ open.length }}</strong> {{ first.length ? 'in all topics' : 'answered' }}<template v-if="incomplete.length">; {{ incomplete.length }} need{{ incomplete.length === 1 ? 's' : '' }} a note</template><span v-if="!kept" class="d-block">This browser does not save. Download your answers before you leave.</span></p>
       <button type="button" class="btn btn-link" @click="toSend">Go to send or download</button>
     </div>
 
-    <p v-if="!visible.length" class="s-note">No question matches. <button type="button" class="btn btn-link" @click="show = 'all'; area = ''">Show all questions</button></p>
+    <p v-if="!visible.length" class="s-note">No question matches. <button type="button" class="btn btn-link" @click="show = 'all'; topic = ''; area = ''">Show all questions</button></p>
 
-    <section v-for="{ a, items } in groups" :key="a" :aria-label="a">
-      <h2 class="s-band">{{ a }}</h2>
+    <template v-for="{ t, areas: parts } in groups" :key="t.key">
+    <section v-for="{ a, items } in parts" :key="a" :aria-label="`${t.name}: ${a}`">
+      <h2 class="s-band">{{ t.name }}: {{ a }}</h2>
       <article v-for="i in items" :id="`q-${i.id}`" :key="i.id" class="s-card question" tabindex="-1" :aria-labelledby="`t-${i.id}`">
         <div class="head"><h3 :id="`t-${i.id}`">{{ i.number }}. {{ i.title }} <span v-if="i.followup" class="s-tag cog">Follow-up</span></h3><span class="badge" :class="state(i)[1]">{{ state(i)[0] }}</span></div>
         <dl class="parts"><dt>What the tool does now</dt><dd>{{ i.now }}</dd><dt class="ask">What we ask you</dt><dd class="ask">{{ i.ask }}</dd><dt>What does not change</dt><dd>{{ i.same }}</dd></dl>
@@ -157,7 +177,8 @@ const infoAreas = [...new Set(form.information.map((i) => i.area))]
         <p class="s-small mt-2 mb-0 no-print"><RouterLink v-if="link(i.to)" :to="link(i.to)" target="_blank">See it in the tool<span class="visually-hidden"> (new tab)</span></RouterLink><template v-if="i.linked.length"><span v-if="link(i.to)"> | </span>Goes together with <template v-for="(l, n) in i.linked" :key="l">{{ n ? ', ' : '' }}<button type="button" class="btn btn-link s-small" @click="goTo(l)">question {{ byId[l].number }}</button></template></template></p>
       </article>
     </section>
-    <p v-if="show === 'first'" class="no-print"><button type="button" class="btn btn-outline-primary" @click="show = 'all'">Go on with the other {{ open.length - first.length }} open questions</button></p>
+    </template>
+    <p v-if="show === 'first'" class="no-print"><button type="button" class="btn btn-outline-primary" @click="showAll">Show all {{ open.filter((i) => !topic || i.topic === topic).length }} open questions{{ topic ? ` on ${nameOf(topic)}` : '' }}</button></p>
 
     <details v-if="settled.length" class="s-card" :open="showSettled" @toggle="showSettled = $event.target.open"><summary>Answered ({{ settled.length }})</summary>
       <ul class="s-list mt-2"><li v-for="i in settled" :id="`q-${i.id}`" :key="i.id" tabindex="-1"><strong>{{ i.number }}. {{ i.title }}.</strong> Answered {{ i.settled }}. <RouterLink v-if="link(i.to)" :to="link(i.to)" target="_blank">See it in the tool<span class="visually-hidden">, question {{ i.number }} (new tab)</span></RouterLink></li></ul>
@@ -176,7 +197,7 @@ const infoAreas = [...new Set(form.information.map((i) => i.area))]
 
     <section class="s-card" aria-label="Background"><h2>For information: nothing to answer here</h2>
       <details><summary>Already decided ({{ form.decided.length }})</summary><ul class="s-list mt-2"><li v-for="d in form.decided" :key="d.what"><strong>{{ d.what }}</strong> {{ d.why }}</li></ul></details>
-      <details><summary>Points to know about the guidelines ({{ form.information.length }})</summary><template v-for="a in infoAreas" :key="a"><h3 class="mt-3">{{ a }}</h3><ul class="s-list"><li v-for="p in form.information.filter((x) => x.area === a)" :key="p.text">{{ p.text }}</li></ul></template></details>
+      <details><summary>Points to know about the guidelines ({{ form.information.length }})</summary><template v-for="a in infoAreas" :key="a"><h3 class="mt-3">{{ nameOf(a) }}</h3><ul class="s-list"><li v-for="p in form.information.filter((x) => x.topic === a)" :key="p.text"><strong>{{ p.area }}.</strong> {{ p.text }}</li></ul></template></details>
     </section>
   </div>
 </template>

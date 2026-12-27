@@ -15,7 +15,7 @@ Target: WCAG 2.2 AA, as for the other ARIA prototypes.
 
 - No test with a screen reader by a person. The pathway's Yes and No routes are not read as routes: offer the CPR's Figure 1 and the tabs, or a text version of the pathway.
 - No test by a person with low vision or on real phones.
-- On a phone the pathway must be scrolled sideways.
+- On a phone the pathway is a list of its boxes; the branches are told in words ("Yes to ..."), not drawn. The whole drawing is one tap away.
 
 ## What ARIA must supply
 

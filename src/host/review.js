@@ -26,17 +26,19 @@ function answerText(item, a) {
 const same = (item, a) => item.recommended !== null && item.type !== 'longtext' && answered(item, a) && JSON.stringify([...chosen(item, a)].sort()) === JSON.stringify([item.recommended].flat().sort())
 
 /** Plain text for the director, readable by an agent too: the id of each question stands behind its number. */
-export function report(form, person, answers, now) {
+export function report(form, person, answers, now, nameOf = (key) => key) {
   const items = form.items.filter((i) => !i.settled)
   const done = items.filter((i) => answered(i, answers[i.id]))
   const lines = [
-    'Answers to the questions for clinical experts, ARIA supportive care, methotrexate-related nephrotoxicity', `Name: ${person.name}`, `Role: ${person.role}`, `Date: ${[now.getFullYear(), now.getMonth() + 1, now.getDate()].map((n) => String(n).padStart(2, "0")).join("-")}`,
+    'Answers to the questions for clinical experts, ARIA supportive care', `Name: ${person.name}`, `Role: ${person.role}`, `Date: ${[now.getFullYear(), now.getMonth() + 1, now.getDate()].map((n) => String(n).padStart(2, "0")).join("-")}`,
     `Answered: ${done.length} of ${items.length} open questions`, ''
   ]
   // An answer given before a question was folded away is still sent; only open questions are counted
+  let topic = null
   for (const item of form.items) {
     const a = answers[item.id]
     if (!answered(item, a) && !asksFirst(item, a) && !(a.comment || '').trim()) continue
+    if (item.topic !== topic) lines.push(`== ${nameOf(topic = item.topic)}`, '')
     lines.push(`${item.number}. ${item.title} (${item.id})`, `   Wording: ${stamp(item)}`, `   Answer: ${answerText(item, a)}${same(item, a) ? ' (as suggested)' : ''}`)
     if ((a.comment || '').trim()) lines.push(`   Comment: ${a.comment.trim()}`)
     lines.push('')

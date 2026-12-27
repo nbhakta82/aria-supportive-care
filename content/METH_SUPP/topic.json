@@ -5,6 +5,7 @@
  "name": "Methotrexate-related nephrotoxicity",
  "itemCode": null,
  "stage": "pathway",
+ "start": {"section": "PRINCIPLES", "label": "management"},
  "review": {
   "level": "global",
   "note": "Content and context review complete (CPR 1.6). Pages built from the CPR; the pages themselves are not yet reviewed."

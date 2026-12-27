@@ -34,7 +34,7 @@ const feedbackUrl = computed(() => {
 
 <template>
   <footer class="ag-footer d-print-none">
-    <a v-if="route.name !== 'host-review'" class="ag-feedback" :href="feedbackUrl" target="_blank" rel="noopener"><i class="fas fa-question-circle" aria-hidden="true"></i> Feedback<span class="visually-hidden"> on this page (opens GitHub in a new tab)</span></a>
+    <a v-if="route.name !== 'host-review'" class="ag-feedback" :class="{ 'ag-feedback--in-flow': route.name === 'sc-topic' }" :href="feedbackUrl" target="_blank" rel="noopener"><i class="fas fa-question-circle" aria-hidden="true"></i> Feedback<span class="visually-hidden"> on this page (opens GitHub in a new tab)</span></a>
     <div class="container">
       <p>The ongoing ARIA global initiative is only made possible through close partnerships with these organizations:</p>
       <ul class="ag-footer__partners">
@@ -133,6 +133,12 @@ const feedbackUrl = computed(() => {
     display: inline-block;
     margin-bottom: 1rem;
   }
+}
+/* On a topic it would lie over clinical text: there it stands at the top of the footer, at every width */
+.ag-feedback.ag-feedback--in-flow {
+  position: static;
+  display: inline-block;
+  margin-bottom: 1rem;
 }
 .ag-footer__bottom .ag-footer__disclaimer,
 .ag-footer__bottom .ag-footer__copyright,

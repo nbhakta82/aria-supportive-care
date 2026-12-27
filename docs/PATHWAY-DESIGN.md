@@ -1,6 +1,6 @@
 # The graphical format: rules and the choices for methotrexate
 
-**Status: a draft by AI agents (first design: Claude Fable 5.2; checked by GPT 6.2 Sol). Not reviewed by a clinician.** No design was provided for methotrexate on purpose: it was worked out from the new CPR, the four live pathways and their CPRs, and the team's Clinical Pathway Builder template.
+**Status: drafts by AI agents. Methotrexate: a draft by AI agents (first design: Claude Fable 5.2; checked by GPT 6.2 Sol). Not reviewed by a clinician.** No design was provided for methotrexate on purpose: it was worked out from the new CPR, the four live pathways and their CPRs, and the team's Clinical Pathway Builder template.
 
 ## Rules, from ARIA's four pathways and the builder template
 
@@ -29,6 +29,17 @@ The builder asks for at most six tabs; this topic has five and Resources.
 - The entry question is not CPR wording. Its "No" answer is the team draft's: "Treat patient according to other appropriate management pathway(s)."
 - **The team's 14 December draft slides:** the AI model that drew the first version opened them before drawing. Clinical statements were taken from the CPR, not from the draft, and the draft's errors (on the questions page) were not carried over; the opening question and part of the layout follow the draft. Added from it on the director's instruction: the "No" branch, the box on lower glucarpidase doses where supply is limited (in the CPR's words), and the Fluid Calculations Care Tool box.
 
+## Choices for pancreatitis and sepsis
+
+Each was designed by a fresh helper that saw only its CPR, these rules and the methotrexate example, then changed after a second reading and two looks. Neither CPR has a flowchart, so the order of the boxes is ours; what is not the CPR's wording says so in its source.
+
+- **Care that happens together** hangs from a grey junction ("At suspicion: start all that apply, together") by plain lines. An arrow means "then".
+- **A block that is not a step of the flow stands apart:** reintroduction of asparaginase, recurrent and chronic pancreatitis, ongoing management of sepsis.
+- **Pancreatitis:** is it (2 of 3), is there hemodynamic compromise, what goes on together, is there necrosis. "Mild" and "severe" are used and not defined, as in the CPR.
+- **Sepsis:** the left lane is infection, the right lane circulation. The two resource settings for fluids stand side by side, the one without an ICU in red.
+- **A list of "do not routinely" from many sections was taken out again:** shortened, it lost the conditions that make it safe.
+- Words: 569 and 560, abbreviations included, by `pipeline/layout.py`, which counts methotrexate as 533.
+
 ## Changing it
 
-Edit `content/METH_SUPP/pathway.json`, then `npm run pathway` and the checks. See [Add a topic](ADD-A-TOPIC.md#a-pathway-after-global-review). Never edit the SVG.
+Pancreatitis and sepsis: edit `pathway-plan.json`, run `python3 pipeline/layout.py <KEY>`, then as below. Methotrexate: edit `content/METH_SUPP/pathway.json`, then `npm run pathway` and the checks. See [Add a topic](ADD-A-TOPIC.md#a-pathway-after-global-review). Never edit the SVG.

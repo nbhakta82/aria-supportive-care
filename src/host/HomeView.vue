@@ -2,10 +2,9 @@
 import { RouterLink } from 'vue-router'
 import { TOPICS } from '../supportive/content.js'
 
-const mtx = TOPICS.find((t) => t.stage === 'pathway')
 const choices = [
   { to: '/care-book/supportive-care', icon: 'fa-hand-holding-heart', title: 'Supportive care landing page', text: 'The section of the Care Book: browse topics, see it by cancer, tools and resources.' },
-  { to: `/care-book/supportive-care/topics/${mtx.slug}`, icon: 'fa-project-diagram', title: `${mtx.name}: the new pathway`, text: `Built from CPR version ${mtx.info.version} (${mtx.info.updated}).` },
+  ...TOPICS.map((t) => ({ to: `/care-book/supportive-care/topics/${t.slug}`, icon: t.stage === 'pathway' ? 'fa-project-diagram' : 'fa-file-alt', title: `${t.name}: ${t.stage === 'pathway' ? 'the new pathway' : 'text pages'}`, text: `Built from CPR version ${t.info.version} (${t.info.updated}).` })),
   { to: '/care-book/supportive-care/by-cancer', icon: 'fa-ribbon', title: 'Supportive care by cancer', text: 'What each disease guideline says, and where it belongs.' },
   { to: '/review', icon: 'fa-check-double', title: 'Questions for experts', text: 'Clinical questions that wait for your answer.' },
   { to: '/team', icon: 'fa-users', title: 'Who is working', text: 'The people building and checking these pages.' }

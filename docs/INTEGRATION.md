@@ -14,6 +14,8 @@ Two ways, both using the same documents.
 
 In `content/METH_SUPP/documents/`, one file per ARIA document, each with `_id` and the list inside named as ARIA names it.
 
+The table shows methotrexate. Pancreatitis and sepsis have the same documents; sepsis also has `SUPPORTIVE_CARE_TREATMENT` (`SUPP4`, shown as "Initial Management"). Their sections stand in each topic's `topic.json`. A bullet can have four levels (`bulletHierarchy` 1 to 4, sepsis Nutrition): check that ARIA shows the fourth.
+
 | Document | List | Sections |
 |---|---|---|
 | `SUPPORTIVE_CARE` | `supportive_care_val` | Background (`SUPP15`, `landingPageFullDetail`) |
@@ -48,7 +50,7 @@ import { createSupportiveCare } from './supportive'
 
 const supportive = createSupportiveCare({
   base: '/care-book/supportive',          // ARIA 6.3.0 uses /care-book/supportive-care for its topic view
-  load: (key) => fromStore(key),          // { documents, pathway }; leave out to use content/
+  load: (key) => fromStore(key),          // { documents, pathway, boxes }; boxes is pathway.json, for the phone list; leave out to use content/
   links: {
     aria: (item) => ariaTopicAddress(item),   // ARIA's own way to a topic it already has, or null
     cpr: (topic) => libraryPdfAddress(topic.key),

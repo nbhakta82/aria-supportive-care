@@ -15,9 +15,15 @@ Rule R4: the look is ARIA's. Every difference on purpose stands here. A differen
 | 9 | Updated badge only | Also a "draft, not reviewed" badge; CPR version in the information window; the CPR page under each section | safety | Rules R2 and R3 |
 | 10 | Table footnotes without reference lists; no reference numbers | The same: reference lists under tables are under Resources instead | | As ARIA |
 | 11 | Grey topic names very pale | A darker grey | reading | Contrast |
-| 12 | Narrow screens: pathway scaled down | The same, with a "read as text" link | reading | Small text on a phone |
+| 12 | Narrow screens: pathway scaled down | Below 992 px the boxes stand as a readable list, each saying which answer it falls under; "Show the whole drawing" gives ARIA's view | reading | The scaled drawing could not be read on a phone (decided by the director, 27 December 2026) |
+| 22 | The text under a card is not clickable (not checked) | A tap on it opens the same section as the card | reading | Readers tap the words, not the title |
+| 23 | Not checked | Coming back to a pathway returns to the box opened; the section marks the words the box rests on, with a button to them when they are further down | reading | The reader does not have to find the branch or the sentence again |
 | 14 | Partner logos in the footer, account, notifications | Names only; "not part of the prototype" | test | |
 | 15 | "Select a Disease" opens treatment plans | Opens the supportive care map of that cancer | test | Treatment pages are elsewhere |
 | 16 | Updated badge in a lighter green | A darker green | reading | White text needs the contrast |
 | 17 | No footnote marks or abbreviation line in the four pathways | The marks * and †, and one abbreviation line | safety | The CPR's Figure 1 has a threshold note and a stop rule for fluids |
+| 19 | From one topic to another only through the index | "Other topics" beside Resources; topics named in the CPR first | new | Asked for, 27 December 2026 |
+| 20 | The topic list starts with the index | Topics that are ready stand first, marked | new | Asked for, 27 December 2026 |
+| 21 | Not checked | The journal picture in sepsis Figure 1 is named with its page, not shown | safety | The CPR has it "with permission"; the extent is not known (question for experts) |
+| 24 | The Feedback button stays fixed over the page | On a topic it stands at the top of the footer (test site only) | reading | It lay over clinical text |
 | 18 | No disclaimer or CPR link under a text view (not checked) | Both under each text view; under the pathway they are in the information window, as on ARIA | safety | Draft pages |

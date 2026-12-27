@@ -2,7 +2,7 @@
 import { flushPromises, mount } from '@vue/test-utils'
 import { createMemoryHistory, createRouter } from 'vue-router'
 import { expect, test } from 'vitest'
-import { BASE, createSupportiveCare } from '../src/supportive/index.js'
+import { BASE, TOPICS, createSupportiveCare } from '../src/supportive/index.js'
 import { toHtml } from '../src/supportive/engine/text.js'
 
 const topicPath = `${BASE}/topics/methotrexate-related-nephrotoxicity`
@@ -44,7 +44,8 @@ test('a box of the pathway opens its section, also with the keyboard', async () 
   wrapper.unmount()
 })
 
-test('every box of the pathway and every tab leads to a section with text', async () => {
+test.each(TOPICS.filter((t) => t.stage === 'pathway'))('$name: every box of the pathway and every tab leads to a section with text', async (t) => {
+  const topicPath = `${BASE}/topics/${t.slug}`
   const { wrapper, router } = await open(topicPath)
   const codes = new Set(wrapper.findAll('.ag-flowchart-container [data-opens]').map((b) => b.attributes('data-opens')))
   for (const code of [...codes, 'RESOURCES', 'REFERENCES']) {
@@ -57,7 +58,6 @@ test('every box of the pathway and every tab leads to a section with text', asyn
 })
 
 test('a topic with only high-income review shows text and no pathway', async () => {
-  const { TOPICS } = await import('../src/supportive/content.js')
   const topic = TOPICS.find((t) => t.key === 'METH_SUPP')
   const stage = topic.stage
   topic.stage = 'text'
@@ -69,6 +69,21 @@ test('a topic with only high-income review shows text and no pathway', async () 
   } finally {
     topic.stage = stage
   }
+})
+
+test('topics that are ready stand first in the list, each with its own link', async () => {
+  const { wrapper } = await open(`${BASE}/topics`)
+  const links = wrapper.findAll('main a, .ag-sc a').map((a) => a.attributes('href')).filter((h) => h.includes('/topics/'))
+  expect(links.slice(0, TOPICS.length)).toEqual(TOPICS.map((t) => `${BASE}/topics/${t.slug}`))
+  expect(wrapper.findAll('.ag-sc-new')).toHaveLength(TOPICS.length)
+  wrapper.unmount()
+})
+
+test.each(TOPICS)('from $name every other topic is one step away', async (t) => {
+  const { wrapper } = await open(`${BASE}/topics/${t.slug}`)
+  const links = wrapper.findAll('.topic-switch a').map((a) => a.attributes('href'))
+  for (const other of TOPICS) expect(links.includes(`${BASE}/topics/${other.slug}`), other.name).toBe(other !== t)
+  wrapper.unmount()
 })
 
 test('an unknown topic or part says so instead of showing something else', async () => {

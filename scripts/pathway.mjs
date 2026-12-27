@@ -163,11 +163,15 @@ function drawNode(n) {
   const sec = data.meta.sections[n.opens];
   const where = sec ? `${sec.tabName}: ${sec.sidebar}` : n.opens;
   const ring = `<rect class="ring" x="${n.x - 4}" y="${n.y - 4}" width="${n.w + 8}" height="${n.h + 8}" rx="10" fill="none" stroke="${C.focus}" stroke-width="3" opacity="0"/>`;
+  // The CPR's words this box rests on, so that the page can point at them in the section it opens
+  const at = quotes(n.source);
   const button =
     `<g id="${esc(n.id)}" class="aria-node" role="button" tabindex="0" data-opens="${esc(n.opens)}" data-aria-target="${esc(`${n.opens}_${label}`)}" ` +
-    `aria-label="${esc(`${plain(n.lines)}. Opens ${where}.`)}">${g}${ring}</g>`;
-  return panel ? `${button}<g data-panel="${esc(n.id)}">${panel}</g>` : button;
+    `${at ? `data-at="${esc(at)}" ` : ""}aria-label="${esc(`${plain(n.lines)}. Opens ${where}.`)}">${g}${ring}</g>`;
+  // The text under a card opens the same section for a mouse or a finger; keyboard and screen readers use the card
+  return panel ? `${button}<g data-panel="${esc(n.id)}" data-panel-opens="${esc(n.opens)}">${panel}</g>` : button;
 }
+export const quotes = (source) => [...String(source || "").matchAll(/"([^"]{12,})"/g)].map((m) => m[1]).join("|");
 
 // ---------------------------------------------------------------- connectors
 function roundedPath(pts, radius = 10) {
