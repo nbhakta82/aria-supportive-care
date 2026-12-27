@@ -14,9 +14,9 @@ For everybody who takes part. You do not need to program. Project page: https://
 
 **To comment:** project page, **Issues**, **New issue**, **Comment**. Say what is wrong, what you suggest, and the source.
 
-## Look before you change anything
+## Try it before you change anything
 
-Double-click `preview/ARIA-supportive-care.html` in your copy: the whole site, as at the last release. To see your own change, ask your agent to "show me the pages on my computer". Each pull request also keeps a fresh copy of that file: open the pull request, **Checks**, **checks**, and download **preview** at the bottom.
+**Try it:** https://github.com/nbhakta82/aria-supportive-care/releases/latest/download/ARIA-supportive-care.html (sign in to GitHub first, then open the downloaded file). It shows the pages as at the last release. To see your own change, ask your agent to "show me the pages on my computer". Each pull request also keeps a fresh copy: open the pull request, **Checks**, **checks**, and download **preview** at the bottom.
 
 ## Once per computer
 

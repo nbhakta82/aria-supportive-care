@@ -10,7 +10,7 @@ Start here if you review this code or put it into ARIA.
 | **Back end** | None. No database, no new service, no secrets |
 | **Data stored** | None by the module |
 | **New packages** | None at run time |
-| **Try it** | `preview/ARIA-supportive-care.html`, or `npm ci && npm run dev` |
+| **Try it** | https://github.com/nbhakta82/aria-supportive-care/releases/latest/download/ARIA-supportive-care.html, or `npm ci && npm run dev` |
 
 **Read this first.** The connection points were worked out from ARIA's public production bundle in December 2026, not from its source code. Confirm each name before you rely on it: [section 5](#5-please-confirm).
 
