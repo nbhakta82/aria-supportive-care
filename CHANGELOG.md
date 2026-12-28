@@ -5,7 +5,7 @@
 - **Patient cases.** Each pathway now has cases and warnings written from its guideline (`sources/<KEY>/cases.json`), and the content check walks every case through the drawing. It counts what the drawings do not say: many items, rated by AI helpers, none yet checked by a clinician.
 - **Drawing and second-reader rules** from the pancreatitis and sepsis test: warnings on the child's route, every "No" leads somewhere, one condition per box, up to about 700 words for a large guideline.
 - New drawings keep 2% spare width in their boxes.
-- What a reader is told differently: nothing. No page or drawing changed.
+- What a reader is told differently: the pancreatitis pathway now says, on the acute route, to hold asparaginase in a child without symptoms (Grade 2) and to find the grade before any further dose in a child with symptoms. The sepsis pathway now leads from "start all that apply" to Source Control.
 
 ## 0.2.0, December 2026
 

@@ -17,3 +17,7 @@ Two AI judges and the referee compared the frozen build with the CPR. Changed, t
 - Hydrocortisone monitoring, dopamine risks and condition, host risk factors before stopping antibiotics. Questions 49 to 53 added.
 - Not done: Figure 1 is not shown; its words exist only in a licensed picture (question for experts).
 - Drawn words are about 690, above the target.
+
+## After the patient cases (27 December 2026)
+
+No arrow led into "Source Control". It now hangs from "start all that apply", the line from it to the choice of antimicrobials is gone, and it starts "Timely control of the infection source" (p. 25). Read by GPT-6.2 Sol, two rounds: no error left. Still not said: keep the catheter if a stable child has coagulase-negative staphylococci or C. jeikeium (p. 25). Drawn words are 690.
