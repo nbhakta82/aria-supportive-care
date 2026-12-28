@@ -61,7 +61,7 @@ Some things do not change in passing: see [RULES.md](../RULES.md). Your agent te
 
 ## When somebody else has the part
 
-Your agent says who. **Ask them** in a comment on their check-out, or work on something else meanwhile. After 48 quiet hours, or if they agree, it can be taken over; their saved work is kept.
+Your agent says who. **Ask them** in a comment on their check-out, or work on something else meanwhile. If they agree, or after 48 quiet hours with no change sent, it can be taken over; their saved work is kept. A change that is waiting to be published is not taken over.
 
 ## Approving a change (the lead)
 

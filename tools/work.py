@@ -194,16 +194,19 @@ class GitHub:
         return run(["gh", "api", f"repos/{self.repo}/collaborators/{quote(login, safe='')}"]).returncode == 0
 
     def approval_rule(self):
-        """The rule that asks for the code owner's approval (never the checks), or None where GitHub has no rules."""
+        """The one rule on main that asks for the code owner's approval (never the checks), or None."""
         p = run(["gh", "api", f"repos/{self.repo}/rulesets"])
         if p.returncode:
             return None
+        found = []
         for r in json.loads(p.stdout):
             rule = self._api(f"repos/{self.repo}/rulesets/{r['id']}")
             kinds = {x["type"]: x.get("parameters", {}) for x in rule["rules"]}
-            if "required_status_checks" not in kinds and kinds.get("pull_request", {}).get("require_code_owner_review"):
-                return rule
-        return None
+            on_main = {"~DEFAULT_BRANCH", "refs/heads/main"} & set(rule.get("conditions", {}).get("ref_name", {}).get("include", []))
+            if (rule["enforcement"] == "active" and on_main and "required_status_checks" not in kinds
+                    and kinds.get("pull_request", {}).get("require_code_owner_review")):
+                found.append(rule)
+        return found[0] if len(found) == 1 else None
 
     def trusted_ids(self):
         rule = self.approval_rule()
@@ -507,6 +510,16 @@ class Work:
                      "If they are yours, move them into the work folder.")
         return folder, co["branch"]
 
+    def pull_state(self, pull):
+        sha = pull["head"].get("sha")
+        states = self.gh.checks(sha) if sha else {}
+        failed = sorted(n for n, s in states.items() if s == "failure" and n != "rules")
+        if failed:
+            return f"stopped by a failed check ({', '.join(failed)})"
+        if pull.get("auto_merge"):
+            return f"waiting for {LEAD}'s Approve, then publishes itself"
+        return "held, still being checked, or stopped"
+
     # ---- commands
 
     def status(self):
@@ -519,8 +532,7 @@ class Work:
             self.out("\n  Nobody has anything checked out. Every area is free.")
         for co in items:
             active, pull = last_activity(self.gh, co), open_pull(pulls, co)
-            flag = (f"   [#{pull['number']} waiting for {LEAD}'s Approve]" if pull and pull.get("auto_merge") else
-                    f"   [#{pull['number']} sent, not published]" if pull else "")
+            flag = f"   [#{pull['number']} {self.pull_state(pull)}]" if pull else ""
             if is_stale(active, pull, self.now):
                 flag = f"   [STALE: quiet for more than {STALE_HOURS} hours]"
             person = people.get(co["person"].lower())
@@ -538,9 +550,7 @@ class Work:
         self.out("\nSent but not published yet")
         for p in pulls:
             draft = " (draft)" if p.get("draft") else ""
-            state = f"waiting for {LEAD}'s Approve, then publishes itself" if p.get("auto_merge") else \
-                "held, still being checked, or stopped"
-            self.out(f"  #{p['number']} {p['title']} - {p['user']['login']}{draft}: {state}\n      {p['html_url']}")
+            self.out(f"  #{p['number']} {p['title']} - {p['user']['login']}{draft}: {self.pull_state(p)}\n      {p['html_url']}")
         if not pulls:
             self.out("  None.")
         answers = self.gh.review_issues()
@@ -651,7 +661,7 @@ class Work:
         self.out(f"Done. {area} is yours (check-out #{number}): {issue['html_url']}\n\n"
                  f"Make your changes ONLY inside this folder:\n  {folder}\n\n"
                  f'From that folder:  {ME} save "what you changed"\n'
-                 f'When ready:        {ME} finish "summary for the reviewer"')
+                 f'When ready:        {ME} publish "what changed, for a reader"')
         return folder
 
     def give_back(self, number, reason):
@@ -735,7 +745,8 @@ class Work:
             self.out(f"\nWARNING: you changed files outside your check-out ({', '.join(co['areas'])}):")
         for area, paths in outside.items():
             other = holder(items, area)
-            owner = ("yours too" if other and same(other["person"], login) else
+            owner = (f"held by your other task #{other['number']}; finish that first"
+                     if other and same(other["person"], login) else
                      f"TAKEN by {other['person']} - undo these changes or talk to them: {other['url']}"
                      if other else "nobody has it; keep such changes small")
             self.out(f"  {area}: {owner}\n    " + "\n    ".join(paths))
@@ -837,7 +848,7 @@ class Work:
         self.out("\nWaiting for the checks on GitHub (usually a few minutes)...")
         for _ in range(TRIES):
             states = self.gh.checks(sha)
-            failed = sorted(n for n, s in states.items() if s == "failure" or (s == "cancelled" and n in required))
+            failed = sorted(n for n in required if states.get(n) in ("failure", "cancelled"))
             if failed == ["rules"] and lead and not same(login, lead):
                 stopped = set(re.findall(r"R\d+", self.gh.status_words(sha, "rules")))
                 if stopped and stopped <= covered:  # the lead's Approve is all it needs
@@ -885,14 +896,14 @@ class Work:
         login = self.gh.login()
         co = self.mine(checkouts(self.gh), login, issue)
         pull = open_pull(self.gh.open_pulls(), co)
+        if pull:  # closed first, so that nothing abandoned can publish itself
+            self.gh.close_pull(pull["number"])
+            self.out(f"Closed the open change #{pull['number']}; it can be opened again: {pull['html_url']}")
         self.give_back(co["number"], f"Released by {login}.")
         self.out(f"Released {', '.join(co['areas'])} (#{co['number']}). Free for others now.")
         folder = self.worktree_of(co["branch"]) if co["branch"] else None
         if folder:
             self.out(f"Nothing was deleted. Your files are still in {folder}")
-        if pull:  # so that nothing abandoned can publish itself later
-            self.gh.close_pull(pull["number"])
-            self.out(f"Closed the open change #{pull['number']}; it can be opened again: {pull['html_url']}")
 
     def trust(self, login, stop=False):
         """Let a colleague publish without the lead's approval, or end that. The checks still apply to them."""
@@ -918,10 +929,14 @@ class Work:
             lines = [f"{line.split()[0]} {' '.join(names)}" if line.strip() and not line.startswith("#") else line
                      for line in owners_file.read_text(encoding="utf-8").splitlines()]
             owners_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        applied = True
         if stop:  # ending trust takes effect at once; giving it, only once the approved list says so
-            self.gh.set_trusted([i for i in self.gh.trusted_ids() if i != person["id"]])
+            applied = self.gh.set_trusted([i for i in self.gh.trusted_ids() if i != person["id"]])
         self.out(f"{login} {'can no longer publish' if stop else 'will be able to publish'} without your approval"
-                 f"{'' if stop else ', once you publish this list'}.\nSave and publish this work folder:\n  {folder}\n"
+                 f"{'' if stop else ', once you publish this list'}." if applied else
+                 f"COULD NOT change GitHub for {login}: there is no single approval rule for main. "
+                 "Ask your AI agent to check the rules now; they may still be able to publish.")
+        self.out(f"Save and publish this work folder:\n  {folder}\n"
                  "It changes safeguards, so it needs your OVERRIDE R9 line, with your words.")
 
     def sync_trust(self):

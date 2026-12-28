@@ -49,8 +49,8 @@ def parse(text):
 
 
 def clean(text):
-    """A quotation of somebody's words that cannot mention people or break the reply."""
-    text = re.sub(r"[`<>|\[\]]", " ", text).replace("@", "@\u200b")
+    """Somebody's words, to be shown inside a code span: there `<`, `>` and `*` stand as written."""
+    text = text.replace("`", "'").replace("@", "@\u200b")
     return text if len(text) <= 160 else text[:157] + "..."
 
 
