@@ -9,6 +9,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "pipeline"))
 
+import gaps  # needs nothing installed to choose its lines
+
 try:
     import build
     import layout
@@ -108,6 +110,15 @@ class Pipeline(unittest.TestCase):
         at = next(i for i, r in enumerate(rows) if r["description"] == "**OR**")
         self.assertTrue(rows[at - 1]["description"].startswith("Pain completely resolves"))
         self.assertTrue(rows[at + 1]["description"].startswith("Complete normalization"))
+
+
+class Gaps(unittest.TestCase):
+    def test_the_experts_list_holds_each_harmful_gap_once(self):
+        item = lambda page, quote, **more: {"page": page, "quote": quote, "not_drawn": "missing", "harm": "high", **more}
+        cases = {"cases": [{"must": [item(9, "Never give X.")]}],
+                 "warnings": [item(9, "Never give X"), item(2, "Stop Y."), item(3, "Detail", harm="low"),
+                              {"page": 4, "quote": "Drawn", "box": "a", "drawn": "Drawn"}]}
+        self.assertEqual([i["page"] for i in gaps.rows(cases)], [2, 9])
 
 
 if __name__ == "__main__":

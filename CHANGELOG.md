@@ -3,6 +3,7 @@
 ## Not yet released
 
 - The CPR Word files are no longer published. The comparison of the Word file with the PDF runs where the file is kept, not on GitHub.
+- New topics: ask before anything becomes public; warnings are counted before drawing; every fault becomes a patient case; the content check finds a box that no arrow leads into; `pipeline/gaps.py` writes the expert's list.
 - What a reader is told differently: nothing.
 
 ## 0.2.1, December 2026

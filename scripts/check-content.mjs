@@ -80,6 +80,25 @@ export function checkCases(pathway, cpr, cases) {
   const problems = []
   const words = cprWords(cpr)
   const boxes = new Map(pathway.nodes.map((n) => [n.id, n]))
+  const flows = pathway.edges.filter((e) => e.style !== 'leader')
+  // Every box lies on the way from the entry or from a block that stands apart on purpose, or hangs on such a box
+  const apart = new Set(cases.apart || [])
+  const reached = new Set()
+  const todo = [cases.entry, ...apart]
+  while (todo.length) {
+    const id = todo.pop()
+    if (reached.has(id)) continue
+    reached.add(id)
+    todo.push(...flows.filter((e) => e.from === id).map((e) => e.to))
+  }
+  for (const e of pathway.edges.filter((x) => x.style === 'leader')) {
+    if (reached.has(e.from) || reached.has(e.to)) reached.add(e.from).add(e.to)
+  }
+  for (const id of apart) if (flows.some((e) => e.to === id)) problems.push(`"${id}" is named in "apart", but an arrow leads into it`)
+  for (const n of pathway.nodes) {
+    const footnote = /^[*†]/.test(n.lines?.[0] || '')
+    if (n.kind !== 'text' && !footnote && !reached.has(n.id)) problems.push(`nothing leads into box ${n.id}: draw the arrow, or name its block in "apart"`)
+  }
   const check = (who, item, read) => {
     if (!words.includes(bare(item.quote))) problems.push(`${who}: the quoted words are not in the CPR: "${item.quote}"`)
     if (item.not_drawn) return
@@ -91,11 +110,8 @@ export function checkCases(pathway, cpr, cases) {
   if (!cases.cases?.length) problems.push('there are no patient cases')
   for (const c of cases.cases || []) {
     const start = c.start || cases.entry
-    const flows = pathway.edges.filter((e) => e.style !== 'leader')
-    // A case may start elsewhere only at the head of a block that stands apart: lines lead on from it, none into it
-    if (c.start && c.start !== cases.entry && (flows.some((e) => e.to === start) || !flows.some((e) => e.from === start))) {
-      problems.push(`case ${c.id}: "${start}" is not the start of a block that stands apart`)
-    }
+    // A case may start elsewhere only at a block that stands apart
+    if (start !== cases.entry && !apart.has(start)) problems.push(`case ${c.id}: "${start}" is not the start of a block that stands apart`)
     const { read, unanswered } = walk(pathway, start, c.answers)
     if (!read.size) problems.push(`case ${c.id}: starts at "${start}", which is not a box`)
     for (const q of unanswered) problems.push(`case ${c.id}: reaches the question "${q}" and does not answer it`)

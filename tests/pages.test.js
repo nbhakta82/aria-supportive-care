@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { flushPromises, mount } from '@vue/test-utils'
 import { createMemoryHistory, createRouter } from 'vue-router'
-import { expect, test } from 'vitest'
+import { expect, test, vi } from 'vitest'
 import { BASE, TOPICS, createSupportiveCare } from '../src/supportive/index.js'
 import { toHtml } from '../src/supportive/engine/text.js'
 
@@ -16,10 +16,12 @@ async function open(path, options) {
   await settle()
   return { wrapper, router }
 }
-// Views and documents load when first asked for
+// Views and documents load when first asked for: wait for the loading itself, not for a fixed time, which a busy
+// computer overruns
 const settle = async () => {
-  for (let i = 0; i < 20; i++) {
+  for (let i = 0; i < 5; i++) {
     await flushPromises()
+    await vi.dynamicImportSettled()
     await new Promise((r) => setTimeout(r, 5))
   }
 }

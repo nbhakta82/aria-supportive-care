@@ -9,3 +9,5 @@
 3. **Fix or keep.** What the topic needs, is safer or easier to read stays, with its reason in [DIFFERENCES.md](DIFFERENCES.md). Everything else is made as ARIA's.
 4. **Independent look** by a helper that did not build it; then a final check of every change.
 5. **Write the record** `docs/aria-comparison/<KEY>.md`, as [the one for methotrexate](aria-comparison/METH_SUPP.md), including what was not compared.
+
+**If a live ARIA page says something that could harm a child** (a drug or fluid the CPR advises against, a missing condition), tell the director at once, with a picture of the line. Do not leave it for the report.

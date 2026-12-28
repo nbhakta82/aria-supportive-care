@@ -74,6 +74,9 @@ test('a patient case fails when the child cannot reach the warning', () => {
   expect(run({ met: 'No' }, 'Hold the drug', 'yes')).toContain('not the start of a block that stands apart')
   expect(run({})).toContain('does not answer it')
   expect(run({ met: 'Yes' }, 'Stop the drug')).toContain('does not say "Stop the drug"')
+  drawing.nodes.push(box('loose', 'section', 'Remove the line'), box('other', 'section', 'Then'))
+  drawing.edges.push({ from: 'loose', to: 'other' }, { from: 'other', to: 'loose' })
+  expect(run({ met: 'Yes' })).toContain('nothing leads into box loose')
 })
 
 test('every question for experts belongs to a topic', () => {
