@@ -47,6 +47,64 @@ export function checkPathway(pathway, cpr, sections) {
   return problems
 }
 
+const boxWords = (node) => bare([...(node.heading || []), ...(node.lines || []), ...(node.body || [])].join(' '))
+
+/** The boxes a child's team reads on the way from one box, answering each question as the case does. */
+export function walk(pathway, start, answers = {}) {
+  const nodes = new Map(pathway.nodes.map((n) => [n.id, n]))
+  const way = new Set()
+  const unanswered = []
+  const todo = [start]
+  while (todo.length) {
+    const id = todo.pop()
+    if (way.has(id) || !nodes.has(id)) continue
+    way.add(id)
+    let out = pathway.edges.filter((e) => e.from === id && e.style !== 'leader')
+    if (nodes.get(id).kind === 'decision') {
+      out = out.filter((e) => e.label === answers[id])
+      if (!out.length) unanswered.push(id)
+    }
+    todo.push(...out.map((e) => e.to))
+  }
+  // Notes hang on a box by a dashed line: they are read with it, and the way does not go on through them
+  const read = new Set(way)
+  for (const e of pathway.edges.filter((x) => x.style === 'leader')) {
+    if (way.has(e.from)) read.add(e.to)
+    if (way.has(e.to)) read.add(e.from)
+  }
+  return { read, unanswered }
+}
+
+/** Patient cases and warnings of one CPR (sources/<KEY>/cases.json) against its drawing. */
+export function checkCases(pathway, cpr, cases) {
+  const problems = []
+  const words = cprWords(cpr)
+  const boxes = new Map(pathway.nodes.map((n) => [n.id, n]))
+  const check = (who, item, read) => {
+    if (!words.includes(bare(item.quote))) problems.push(`${who}: the quoted words are not in the CPR: "${item.quote}"`)
+    if (item.not_drawn) return
+    const box = boxes.get(item.box)
+    if (!box) problems.push(`${who}: names no box of the drawing, and does not say why it is not drawn`)
+    else if (!item.drawn || !boxWords(box).includes(bare(item.drawn))) problems.push(`${who}: box ${item.box} does not say "${item.drawn}"`)
+    else if (read && !read.has(item.box)) problems.push(`${who}: the child never reaches box ${item.box}, which says "${item.drawn}"`)
+  }
+  if (!cases.cases?.length) problems.push('there are no patient cases')
+  for (const c of cases.cases || []) {
+    const start = c.start || cases.entry
+    const flows = pathway.edges.filter((e) => e.style !== 'leader')
+    // A case may start elsewhere only at the head of a block that stands apart: lines lead on from it, none into it
+    if (c.start && c.start !== cases.entry && (flows.some((e) => e.to === start) || !flows.some((e) => e.from === start))) {
+      problems.push(`case ${c.id}: "${start}" is not the start of a block that stands apart`)
+    }
+    const { read, unanswered } = walk(pathway, start, c.answers)
+    if (!read.size) problems.push(`case ${c.id}: starts at "${start}", which is not a box`)
+    for (const q of unanswered) problems.push(`case ${c.id}: reaches the question "${q}" and does not answer it`)
+    for (const item of c.must) check(`case ${c.id}`, item, read)
+  }
+  for (const item of cases.warnings || []) check(`warning ${item.id}`, item)
+  return problems
+}
+
 export function checkAll(root = '.') {
   const problems = []
   const at = (p) => `${root}/${p}`
@@ -73,6 +131,8 @@ export function checkAll(root = '.') {
     if (topic.stage === 'pathway') {
       const pathway = read(at(`content/${key}/pathway.json`))
       checkPathway(pathway, cpr, sections).forEach(say)
+      if (existsSync(at(`sources/${key}/cases.json`))) checkCases(pathway, cpr, read(at(`sources/${key}/cases.json`))).forEach(say)
+      else say('no patient cases: write sources/<KEY>/cases.json (docs/ADD-A-TOPIC.md)')
       if (readFileSync(at(`content/${key}/pathway.svg`), 'utf8') !== drawPathway(pathway, topic)) say('pathway.svg is not the drawing of pathway.json: run npm run pathway')
     }
   }
@@ -92,4 +152,9 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
     process.exit(1)
   }
   console.log('Content checks passed.')
+  for (const key of readdirSync('content').filter((k) => existsSync(`sources/${k}/cases.json`))) {
+    const cases = read(`sources/${key}/cases.json`)
+    const open = [...cases.cases.flatMap((c) => c.must), ...(cases.warnings || [])].filter((i) => i.not_drawn && i.harm === 'high')
+    if (open.length) console.log(`${key}: ${open.length} high-harm items are not on the drawing (sources/${key}/cases.json).`)
+  }
 }
