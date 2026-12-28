@@ -1,5 +1,7 @@
-# These parts need the approval of the project lead
+# Clinical content and the safeguards need the approval of the project lead. Everything else publishes once the checks pass.
 /content/ @nbhakta82
+/public/cpr/ @nbhakta82
+/src/host/review-form.json @nbhakta82
 /sources/ @nbhakta82
 /pipeline/ @nbhakta82
 /scripts/ @nbhakta82

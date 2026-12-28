@@ -115,6 +115,16 @@ def overrides(comments, owners, since):
     return out
 
 
+def approvals(reviews, owners, sha, covered):
+    """{rule: (who, reason, link)} for the rules that an owner's Approve of this very version also covers."""
+    latest = {}
+    for r in reviews:
+        if r["state"] != "COMMENTED" and r["user"]["login"].lower() in {o.lower() for o in owners}:
+            latest[r["user"]["login"]] = r
+    return {rule: (who, "approved this version", r.get("html_url", "")) for who, r in latest.items()
+            if r["state"] == "APPROVED" and r["commit_id"] == sha for rule in covered}
+
+
 def report(breaches, given, titles):
     if not breaches:
         return "**The fixed rules are kept.**"
@@ -194,7 +204,9 @@ def check_pull(args):
         last = run(["git", "log", "-1", "--format=%cI", head], cwd=args.root).stdout.strip()
         since = max([utc(last), *arrived(gh, head)])
         comments = gh.comments(args.pull)
-        given = overrides(comments, rules["owners"], since)
+        reviews = gh._list(f"repos/{gh.repo}/pulls/{args.pull}/reviews")
+        given = {**approvals(reviews, rules["owners"], head, rules.get("approval_covers", [])),
+                 **overrides(comments, rules["owners"], since)}
         open_rules = [r for r in dict.fromkeys(r for r, _ in found) if r not in given]
         state = "failure" if open_rules else "success"
         used = [r for r in dict.fromkeys(r for r, _ in found) if r in given]
@@ -205,7 +217,7 @@ def check_pull(args):
         body = f"{MARK}\n{text}"
         if mine and mine["body"] != body:
             gh._api(f"repos/{gh.repo}/issues/comments/{mine['id']}", "PATCH", {"body": body})
-        elif not mine and found:
+        elif not mine and open_rules:  # a new comment sends email, so only when something is stopped
             gh.comment(args.pull, body)
     finally:
         gh._api(f"repos/{gh.repo}/statuses/{head}", "POST", {"state": state, "context": "rules", "description": words[:140]})
