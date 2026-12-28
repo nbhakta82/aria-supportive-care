@@ -5,12 +5,12 @@ Start here if you review this code or put it into ARIA.
 | | |
 |---|---|
 | **What it is** | A front-end module (Vue 3, plain JavaScript) that shows supportive care topics from ARIA-format JSON documents, a pipeline that writes those documents from a CPR, and drawn pathways. Graphical topics: methotrexate-related nephrotoxicity, pancreatitis, sepsis |
-| **State** | Prototype, version 0.2.0. **Not approved for clinical use**; see [release gates](#3-release-gates) |
+| **State** | Prototype, version 0.2.1. **Not approved for clinical use**; see [release gates](#3-release-gates) |
 | **Fits** | ARIA Guide 6.3.0: Vue 3.5, Vue Router 4.5, Bootstrap 5.3, Font Awesome 5 |
 | **Back end** | None. No database, no new service, no secrets |
 | **Data stored** | None by the module |
 | **New packages** | None at run time |
-| **Try it** | https://github.com/nbhakta82/aria-supportive-care/releases/latest/download/ARIA-supportive-care.html, or `npm ci && npm run dev` |
+| **Try it** | https://nbhakta82.github.io/aria-supportive-care/, or `npm ci && npm run dev` |
 
 **Read this first.** The connection points were worked out from ARIA's public production bundle in December 2026, not from its source code. Confirm each name before you rely on it: [section 5](#5-please-confirm).
 

@@ -4,23 +4,22 @@ Working supportive care pages for the [ARIA Guide](https://aria.stjude.org), bui
 
 **A prototype for testing. Not for clinical use, and not yet reviewed by clinicians.** Points where the CPR leaves something open are marked "Under review".
 
-- **Try it:** https://github.com/nbhakta82/aria-supportive-care/releases/latest/download/ARIA-supportive-care.html
-- **Clinical experts, please answer:** open the same file and choose "Questions for experts"
+- **Open the pages:** https://nbhakta82.github.io/aria-supportive-care/
+- **Clinical experts, please answer:** https://nbhakta82.github.io/aria-supportive-care/#/review
+- **One file to download or email:** https://github.com/nbhakta82/aria-supportive-care/releases/latest/download/ARIA-supportive-care.html
 - **See who is working on what:** https://github.com/nbhakta82/aria-supportive-care/issues?q=is%3Aopen+label%3Acheck-out
 
-This project is private, so it has no public website like the [disease pages](https://nbhakta82.github.io/aria-diseases/) and [survivorship](https://nbhakta82.github.io/aria-survivorship/). "Try it" downloads one file: open it from your Downloads folder. Sign in to GitHub first; without an invitation the link says "Not Found".
+This project and its website are public, like the [disease pages](https://nbhakta82.github.io/aria-diseases/) and [survivorship](https://nbhakta82.github.io/aria-survivorship/). The website follows `main`; the one file is the last release.
 
 ## Topics that are ready
 
-**To open a topic:** download the file with [Try it](https://github.com/nbhakta82/aria-supportive-care/releases/latest/download/ARIA-supportive-care.html), double-click it and choose the topic's name. A topic cannot be opened from GitHub itself.
-
-| Topic | Stage | Guideline (CPR) | Address inside the file | Questions for experts |
+| Topic | Stage | Guideline (CPR) | Open it | Questions for experts |
 |---|---|---|---|---|
-| Methotrexate-related nephrotoxicity | Pathway and text, draft, not reviewed | 1.6, October 2026 | `#/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity` | 1 to 11 |
-| Pancreatitis | Pathway and text, draft, not reviewed | 1.6, September 2026 | `#/care-book/supportive-care/topics/pancreatitis` | 12 to 29, 45 to 48 |
-| Sepsis | Pathway and text, draft, not reviewed | 1.6, June 2026 | `#/care-book/supportive-care/topics/sepsis` | 30 to 44, 49 to 53 |
+| Methotrexate-related nephrotoxicity | Pathway and text, draft, not reviewed | 1.6, October 2026 | [Open](https://nbhakta82.github.io/aria-supportive-care/#/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity) | 1 to 11 |
+| Pancreatitis | Pathway and text, draft, not reviewed | 1.6, September 2026 | [Open](https://nbhakta82.github.io/aria-supportive-care/#/care-book/supportive-care/topics/pancreatitis) | 12 to 29, 45 to 48 |
+| Sepsis | Pathway and text, draft, not reviewed | 1.6, June 2026 | [Open](https://nbhakta82.github.io/aria-supportive-care/#/care-book/supportive-care/topics/sepsis) | 30 to 44, 49 to 53 |
 
-On a computer running the project (`npm run dev`), put `http://localhost:5173/` before an address. A test checks this table against the topics.
+On a computer running the project (`npm run dev`), put `http://localhost:5173/` before the part of an address from `#/` on. A test checks this table against the topics.
 
 ## What is in it
 

@@ -8,7 +8,7 @@ For everybody who takes part. You do not need to program. Project page: https://
 
 | You want to | You need |
 |---|---|
-| Say what is wrong or missing | A free GitHub account (and an invitation, if the project is private) |
+| Say what is wrong or missing | A free GitHub account |
 | Change something yourself | An account, an invitation, and an AI agent that can open files and run commands on your computer |
 | Approve a change | An account and an invitation |
 
@@ -16,7 +16,7 @@ For everybody who takes part. You do not need to program. Project page: https://
 
 ## Try it before you change anything
 
-**Try it:** https://github.com/nbhakta82/aria-supportive-care/releases/latest/download/ARIA-supportive-care.html (sign in to GitHub first, then open the downloaded file). It shows the pages as at the last release. To see your own change, ask your agent to "show me the pages on my computer". Each pull request also keeps a fresh copy: open the pull request, **Checks**, **checks**, and download **preview** at the bottom.
+**Try it:** https://nbhakta82.github.io/aria-supportive-care/ shows the pages as they are on `main`. To see your own change, ask your agent to "show me the pages on my computer". Each pull request also gets its own preview address, posted on the pull request.
 
 ## Once per computer
 

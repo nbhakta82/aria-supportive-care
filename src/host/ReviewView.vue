@@ -137,7 +137,7 @@ const infoAreas = [...new Set(form.information.map((i) => i.topic))]
         <li>Not sure what is meant? Open "More information and an example", or choose "Explain this one to me first".</li>
         <li>At the end, send or download your answers. They are saved on this computer until then, so you can stop and come back.</li>
       </ol>
-      <p class="s-note mb-3">Do not write anything about a real patient. Answers sent through GitHub can be read by everybody invited to this project, with your name. To answer in private, download them and send them by email.</p>
+      <p class="s-note mb-3">Do not write anything about a real patient. Answers sent through GitHub are public: anyone can read them, with your name. To answer in private, download them and send them by email.</p>
       <div class="who no-print"><div><label class="form-label" for="r-name">Your name</label><input id="r-name" v-model="person.name" class="form-control" autocomplete="name"></div>
         <div><label class="form-label" for="r-role">Your role</label><select id="r-role" v-model="person.role" class="form-select"><option value="">Select</option><option v-for="r in ROLES" :key="r">{{ r }}</option></select></div></div>
       <details class="mt-3"><summary>Words used in the questions</summary><dl class="words"><template v-for="w in form.words" :key="w.term"><dt>{{ w.term }}</dt><dd>{{ w.meaning }}</dd></template></dl></details>

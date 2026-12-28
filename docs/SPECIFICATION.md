@@ -1,6 +1,6 @@
 # Technical specification
 
-Version 0.2.0. The code is the authority; `tests/instructions.test.js` checks names, links and files on the documents.
+Version 0.2.1. The code is the authority; `tests/instructions.test.js` checks names, links and files on the documents.
 
 ## 1. Runtime
 

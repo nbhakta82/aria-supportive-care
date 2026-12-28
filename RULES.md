@@ -2,7 +2,7 @@
 
 These rules hold for everybody who changes these supportive care pages: people, AI agents, and the project lead's own agent. They let many people work at the same time without the project drifting away from its sources.
 
-**They are checked on every change. A change that breaks one waits until Nickhill overrides that rule for that change.** On the present GitHub plan a private project cannot enforce this by itself: the checks report a broken rule in red, and nobody merges past a red check.
+**They are checked on every change. A change that breaks one waits until Nickhill overrides that rule for that change.** GitHub does not yet enforce this by itself on this project (`main` is not locked): the checks report a broken rule in red, and nobody merges past a red check.
 
 ## The rules
 
@@ -39,9 +39,9 @@ No test is removed, loosened or switched off to make a change pass.
 
 An `id` of a pathway box or a question, a section code and a topic key are never renamed, reused or removed once released. Links refer to them.
 
-### R7. No patient data, no passwords; drafts stay private
+### R7. No patient data, no passwords; what becomes public is the director's decision
 
-Nothing about a real person, in files, comments or screenshots. This repository holds unpublished drafts of ARIA guidance: it stays private, and no page or file is copied to a public place without Nickhill's word.
+Nothing about a real person, in files, comments or screenshots. The project and its website are public, with the drafts and the CPR files, by the director's decision of 27 December 2026. No other confidential document or unpublished source is added without Nickhill's word.
 
 ### R8. Two readers for everything clinical
 
