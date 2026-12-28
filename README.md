@@ -1,5 +1,7 @@
 # ARIA supportive care pages
 
+**New to working together on this? [Start here](https://nbhakta82.github.io/multiplayer-guide/):** a short video and plain answers. No programming needed.
+
 Working supportive care pages for the [ARIA Guide](https://aria.stjude.org), built from ARIA's Clinical Practice Recommendations (CPRs) so that clinicians can review them and ARIA's developers can take them over. Three topics have a clickable pathway: see [the table](#topics-that-are-ready).
 
 **A prototype for testing. Not for clinical use, and not yet reviewed by clinicians.** Points where the CPR leaves something open are marked "Under review".
