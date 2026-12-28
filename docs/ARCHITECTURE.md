@@ -26,7 +26,7 @@ flowchart LR
 | Every list of topics comes from one place (`TOPICS` in `content.js`) | A new topic appears in all of them, in the tests and in the browser check |
 | The pathway is data, drawn by script | It can be changed, checked and compared, unlike a drawing made by hand |
 | Documents in ARIA's own format | ARIA can use them without the module |
-| Private repository, one-file preview | Drafts stay private; anyone invited can look without installing anything |
+| Public repository and website, plus a one-file preview | By the director's decision: reviewers open a link without an account; the one file can be emailed |
 
 ## Parts of the module
 

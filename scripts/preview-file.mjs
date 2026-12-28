@@ -1,5 +1,5 @@
 // The whole test site as one file that opens by double-click: preview/ARIA-supportive-care.html.
-// The repository is private, so there is no website; this file is attached to each release as the "Try it" link.
+// It is attached to each release, for emailing or reading offline; the website itself is built by pages.yml.
 // It needs nothing beside it: the CPR PDF is opened from the copy on GitHub.
 import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { build } from 'vite'

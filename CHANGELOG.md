@@ -1,7 +1,8 @@
 # Changes
 
-## Not yet released
+## 0.2.1, December 2026
 
+- **The pages have a website:** https://nbhakta82.github.io/aria-supportive-care/, built from `main` as the other ARIA prototypes are. The project is public, by the director's decision.
 - **Patient cases.** Each pathway now has cases and warnings written from its guideline (`sources/<KEY>/cases.json`), and the content check walks every case through the drawing. It counts what the drawings do not say: many items, rated by AI helpers, none yet checked by a clinician.
 - **Drawing and second-reader rules** from the pancreatitis and sepsis test: warnings on the child's route, every "No" leads somewhere, one condition per box, up to about 700 words for a large guideline.
 - New drawings keep 2% spare width in their boxes.

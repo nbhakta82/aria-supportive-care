@@ -43,7 +43,7 @@ while (queue.length) {
   for (const href of await page.locator('a[href]').evaluateAll((links) => links.map((a) => a.getAttribute('href')))) {
     if (href.startsWith('#/')) queue.push(href)
     else if (href.startsWith(`${REPO}/blob/main/`)) {
-      // The repository is private, so only the file's presence here can be checked
+      // A file of this project on GitHub: check that it is here, without asking the network
       const path = href.slice(`${REPO}/blob/main/`.length)
       if (path.startsWith('public/') && !existsSync(path)) say(`${hash}: missing file ${path}`)
     } else if (href.startsWith(REPO)) continue
