@@ -41,7 +41,7 @@ An `id` of a pathway box or a question, a section code and a topic key are never
 
 ### R7. No patient data, no passwords; what becomes public is the director's decision
 
-Nothing about a real person, in files, comments or screenshots. The project and its website are public, with the drafts and the CPR files, by the director's decision of 27 December 2026. No other confidential document or unpublished source is added without Nickhill's word.
+Nothing about a real person, in files, comments or screenshots. The project and its website are public, with the drafts and the CPR PDFs, by the director's decision of 27 December 2026. The CPR Word files are not published. No other confidential document or unpublished source is added without Nickhill's word.
 
 ### R8. Two readers for everything clinical
 

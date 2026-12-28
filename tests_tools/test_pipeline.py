@@ -19,6 +19,15 @@ except ImportError:
 TOPIC = "METH_SUPP"
 
 
+def word_file(topic):
+    """The Word file of a CPR is not in the repository. Where it is kept: this folder, or the main one beside .worktrees."""
+    for root in (ROOT, Path(str(ROOT).split("/.worktrees/")[0])):
+        path = root / "sources" / topic / "cpr.docx"
+        if path.is_file():
+            return path
+    return None
+
+
 @unittest.skipIf(read_cpr is None, "python-docx and PyMuPDF are not installed")
 class Pipeline(unittest.TestCase):
     def setUp(self):
@@ -40,6 +49,11 @@ class Pipeline(unittest.TestCase):
         path.write_text(json.dumps(topic), encoding="utf-8")
 
     def test_the_cpr_as_read_is_the_cpr_as_committed(self):
+        word = word_file(TOPIC)
+        if not word:
+            self.skipTest("the Word file of the CPR is not on this computer")
+        if word != self.copy / "sources" / TOPIC / "cpr.docx":
+            shutil.copyfile(word, self.copy / "sources" / TOPIC / "cpr.docx")
         read_cpr.main(TOPIC)
         self.assertEqual((self.copy / "sources" / TOPIC / "cpr.json").read_text(encoding="utf-8"),
                          (ROOT / "sources" / TOPIC / "cpr.json").read_text(encoding="utf-8"))
@@ -60,13 +74,18 @@ class Pipeline(unittest.TestCase):
         for topic in build.topics():
             with self.subTest(topic), tempfile.TemporaryDirectory() as copy:
                 shutil.copytree(ROOT / "sources" / topic, Path(copy) / "sources" / topic)
-                old, read_cpr.ROOT = read_cpr.ROOT, Path(copy)
-                try:
-                    read_cpr.main(topic)
-                finally:
-                    read_cpr.ROOT = old
-                self.assertEqual((Path(copy) / "sources" / topic / "cpr.json").read_text(encoding="utf-8"),
-                                 (ROOT / "sources" / topic / "cpr.json").read_text(encoding="utf-8"))
+                word = word_file(topic)
+                if word:
+                    shutil.copyfile(word, Path(copy) / "sources" / topic / "cpr.docx")
+                    old, read_cpr.ROOT = read_cpr.ROOT, Path(copy)
+                    try:
+                        read_cpr.main(topic)
+                    finally:
+                        read_cpr.ROOT = old
+                    self.assertEqual((Path(copy) / "sources" / topic / "cpr.json").read_text(encoding="utf-8"),
+                                     (ROOT / "sources" / topic / "cpr.json").read_text(encoding="utf-8"))
+                else:
+                    print(f"{topic}: the Word file is not on this computer, so the CPR was not read again")
                 plan = ROOT / "content" / topic / "pathway-plan.json"
                 if plan.is_file():
                     self.assertEqual(layout.layout(json.loads(plan.read_text(encoding="utf-8"))),

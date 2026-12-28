@@ -83,7 +83,7 @@ Do not copy the files to a public repository or website unless St. Jude's brand 
 |---|---|
 | `content/<TOPIC>/` | A topic: its recipe (`topic.json`), pathway (`pathway.json`), and the documents the programs write |
 | `content/carebook/` | The topic list, the map by cancer, the tools page |
-| `sources/<TOPIC>/` | The CPR (Word and PDF), its words as read, differences, second reading |
+| `sources/<TOPIC>/` | The CPR as PDF (the Word file is kept privately), its words as read, differences, second reading |
 | `pipeline/`, `scripts/` | From CPR to documents and drawings, with the checks |
 | `src/supportive/` | The module that goes into ARIA |
 | `src/host/` | An imitation of ARIA around it, for review only |
