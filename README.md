@@ -36,7 +36,7 @@ On a computer running the project (`npm run dev`), put `http://localhost:5173/` 
 
 | Review of the CPR | Format | How |
 |---|---|---|
-| High-income (content) review only | **Text**: tabs and sections, the CPR's words | Two commands from the Word and PDF files ([ADD-A-TOPIC](docs/ADD-A-TOPIC.md)) |
+| High resource (content) review only | **Text**: tabs and sections, the CPR's words | Two commands from the Word and PDF files ([ADD-A-TOPIC](docs/ADD-A-TOPIC.md)) |
 | Global (content and context) review complete | **Graphical**: a clickable pathway on top of the same text | The text page, plus a pathway drawn from `pathway.json` |
 
 Both formats use the same documents, so a topic moves from text to graphical without retyping anything.
