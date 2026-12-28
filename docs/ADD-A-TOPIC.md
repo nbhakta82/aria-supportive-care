@@ -4,6 +4,8 @@
 
 **The CPR as published PDF and as the Word file it was made from, and whether global review is complete.** Nothing else. Citations may still be EndNote placeholders.
 
+**The Word file is never published.** Git ignores `sources/<KEY>/cpr.docx`. Keep the original in a private place, and a copy at that path in the main project folder: the program reads it there, and the test that reads the CPR again runs only where it is.
+
 | Review | Page format |
 |---|---|
 | Content (high-income) review only | Text |
@@ -34,4 +36,4 @@ The tests and the browser journey find every topic by themselves; nothing has to
 
 ## A new CPR version
 
-Replace `sources/<KEY>/cpr.docx` and `cpr.pdf`, run `python3 pipeline/read_cpr.py <KEY>` and `python3 pipeline/build.py <KEY>`, then `node scripts/clinical-effect.mjs --base origin/main`. **Read every line and ask: does the new CPR say this?** Then check the pathway against the new CPR, box by box, and save with `--effect`. Never rename an id.
+Replace `sources/<KEY>/cpr.docx` (kept out of Git, see above) and `cpr.pdf`, run `python3 pipeline/read_cpr.py <KEY>` and `python3 pipeline/build.py <KEY>`, then `node scripts/clinical-effect.mjs --base origin/main`. **Read every line and ask: does the new CPR say this?** Then check the pathway against the new CPR, box by box, and save with `--effect`. Never rename an id.

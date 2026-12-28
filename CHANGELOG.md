@@ -1,5 +1,10 @@
 # Changes
 
+## Not yet released
+
+- The CPR Word files are no longer published. The comparison of the Word file with the PDF runs where the file is kept, not on GitHub.
+- What a reader is told differently: nothing.
+
 ## 0.2.1, December 2026
 
 - **The pages have a website:** https://nbhakta82.github.io/aria-supportive-care/, built from `main` as the other ARIA prototypes are. The project is public, by the director's decision.

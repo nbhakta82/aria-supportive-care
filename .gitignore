@@ -11,3 +11,5 @@ tests_tools/.scratch/
 .venv/
 preview/
 STATUS.md
+# The Word file of a CPR is not published: it stays on the director's computer
+sources/*/cpr.docx

@@ -24,7 +24,11 @@ jobs:
       - run: pip install -r pipeline/requirements.txt
       # The documents and drawings are written by programs: they must be exactly what the programs write
       - run: |
-          for topic in content/*/topic.json; do python pipeline/read_cpr.py "$(basename "$(dirname "$topic")")"; done
+          for topic in content/*/topic.json; do
+            key="$(basename "$(dirname "$topic")")"
+            if [ -f "sources/$key/cpr.docx" ]; then python pipeline/read_cpr.py "$key"
+            else echo "$key: the Word file is not published; it is compared with the PDF where the file is kept"; fi
+          done
           python pipeline/amg_map.py build
           python pipeline/build.py --all
           node scripts/pathway.mjs
