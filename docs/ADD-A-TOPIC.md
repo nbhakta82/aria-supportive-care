@@ -22,7 +22,7 @@
 4. If it stops at citations, say in `sources/<KEY>/citations.json` which reference each record number is, after checking the PDF. If it stops because a passage is not in the PDF, look it up on the page; explain it in `sources/<KEY>/pdf-differences.json` or get the files made the same. Then run step 3 again: the recipe is written only when the CPR reads through. The "adapted" symbol is taken from where the PDF prints it, because in Word it floats. If lists come out as plain paragraphs, the Word file uses a style the reader does not know: add it to `BULLETS` or `HEADINGS` in `pipeline/read_cpr.py`.
 5. `python3 pipeline/build.py <KEY>`. Read the lines it prints, open the preview, and correct the recipe (`content/<KEY>/topic.json`) until every part is where ARIA would put it.
 6. Write the open points into `src/host/review-form.json` (each with its `topic`; numbers run on through all topics) and `content/<KEY>/review.json`. Add the topic's row to the table in the README.
-7. Compare with ARIA ([COMPARE-WITH-ARIA.md](COMPARE-WITH-ARIA.md)), then `npm run check`, save and finish.
+7. Compare with ARIA ([COMPARE-WITH-ARIA.md](COMPARE-WITH-ARIA.md)), then `npm run check`, save and `finish` (not `publish`): a new source is shown to the director first, and goes live only with his yes that it may be public.
 
 ## A pathway, after global review
 

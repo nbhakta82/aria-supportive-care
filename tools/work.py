@@ -176,30 +176,51 @@ class GitHub:
                  "-f", f"sha={sha}", "-f", "merge_method=merge"])
         return p.returncode == 0, (p.stderr or p.stdout).strip()
 
+    def status_words(self, sha, context):
+        found = [s for s in self._api(f"repos/{self.repo}/commits/{sha}/status")["statuses"] if s["context"] == context]
+        return found[0].get("description") or "" if found else ""
+
+    def request_review(self, number, login):
+        run(["gh", "api", f"repos/{self.repo}/pulls/{int(number)}/requested_reviewers", "--method", "POST",
+             "-f", f"reviewers[]={login}"])
+
+    def close_pull(self, number):
+        self._api(f"repos/{self.repo}/pulls/{int(number)}", "PATCH", {"state": "closed"})
+
     def person(self, login):
         return self._api(f"users/{quote(login, safe='')}", missing_ok=True)
 
     def is_member(self, login):
         return run(["gh", "api", f"repos/{self.repo}/collaborators/{quote(login, safe='')}"]).returncode == 0
 
-    def set_bypass(self, user_id, allowed):
-        """Add or remove a person on the approval rule (never on the checks). False where GitHub has no rules."""
+    def approval_rule(self):
+        """The rule that asks for the code owner's approval (never the checks), or None where GitHub has no rules."""
         p = run(["gh", "api", f"repos/{self.repo}/rulesets"])
         if p.returncode:
-            return False
-        found = False
+            return None
         for r in json.loads(p.stdout):
             rule = self._api(f"repos/{self.repo}/rulesets/{r['id']}")
-            if any(x["type"] == "required_status_checks" for x in rule["rules"]):
-                continue
-            actors = [a for a in rule.get("bypass_actors", [])
-                      if not (a["actor_type"] == "User" and a["actor_id"] == user_id)]
-            if allowed:
-                actors.append({"actor_id": user_id, "actor_type": "User", "bypass_mode": "pull_request"})
-            body = {k: rule[k] for k in ("name", "target", "enforcement", "conditions", "rules")}
-            self._api(f"repos/{self.repo}/rulesets/{r['id']}", "PUT", {**body, "bypass_actors": actors})
-            found = True
-        return found
+            kinds = {x["type"]: x.get("parameters", {}) for x in rule["rules"]}
+            if "required_status_checks" not in kinds and kinds.get("pull_request", {}).get("require_code_owner_review"):
+                return rule
+        return None
+
+    def trusted_ids(self):
+        rule = self.approval_rule()
+        return [a["actor_id"] for a in rule.get("bypass_actors", []) if a["actor_type"] == "User"] if rule else []
+
+    def set_trusted(self, ids):
+        """Make the people who may skip the approval exactly these. False where GitHub has no rules."""
+        rule = self.approval_rule()
+        if not rule:
+            return False
+        actors = [a for a in rule.get("bypass_actors", []) if a["actor_type"] != "User"]
+        actors += [{"actor_id": i, "actor_type": "User", "bypass_mode": "pull_request"} for i in ids]
+        body = {k: rule[k] for k in ("name", "target", "enforcement", "conditions", "rules")}
+        self._api(f"repos/{self.repo}/rulesets/{rule['id']}", "PUT", {**body, "bypass_actors": actors})
+        if sorted(self.trusted_ids()) != sorted(ids):
+            raise Stop("GitHub did not take over the list of trusted people. Ask your AI agent to check the settings.")
+        return True
 
     def auto_merge(self, node_id):
         """Ask GitHub to publish by itself once the approval is there."""
@@ -394,9 +415,10 @@ class Work:
         return p
 
     def fetch(self):
-        if self.git("fetch", "--prune", "origin", check=False).returncode:
+        p = self.git("fetch", "--prune", "origin", check=False)
+        if p.returncode:
             raise Stop("Could not get the latest version from GitHub. Check your internet connection. "
-                       "If it asks for a password, run: gh auth setup-git")
+                       f"If it asks for a password, run: gh auth setup-git\n{p.stderr.strip()}")
         if not self.has_ref("origin/main"):
             raise Stop(f"GitHub has no 'main' branch yet. Ask {LEAD} to publish the project first.")
         self.refresh_main()
@@ -497,7 +519,8 @@ class Work:
             self.out("\n  Nobody has anything checked out. Every area is free.")
         for co in items:
             active, pull = last_activity(self.gh, co), open_pull(pulls, co)
-            flag = f"   [waiting for approval: #{pull['number']}]" if pull else ""
+            flag = (f"   [#{pull['number']} waiting for {LEAD}'s Approve]" if pull and pull.get("auto_merge") else
+                    f"   [#{pull['number']} sent, not published]" if pull else "")
             if is_stale(active, pull, self.now):
                 flag = f"   [STALE: quiet for more than {STALE_HOURS} hours]"
             person = people.get(co["person"].lower())
@@ -512,10 +535,12 @@ class Work:
                 first = holder(items, area)
                 if first is not co:
                     self.out(f"      Came second for {area}: #{first['number']} holds it.")
-        self.out("\nChanges waiting for approval (pull requests)")
+        self.out("\nSent but not published yet")
         for p in pulls:
             draft = " (draft)" if p.get("draft") else ""
-            self.out(f"  #{p['number']} {p['title']} - {p['user']['login']}{draft}\n      {p['html_url']}")
+            state = f"waiting for {LEAD}'s Approve, then publishes itself" if p.get("auto_merge") else \
+                "held, still being checked, or stopped"
+            self.out(f"  #{p['number']} {p['title']} - {p['user']['login']}{draft}: {state}\n      {p['html_url']}")
         if not pulls:
             self.out("  None.")
         answers = self.gh.review_issues()
@@ -805,39 +830,56 @@ class Work:
         login, pull = self.gh.login(), self.gh.pull(number)
         sha = pull["head"]["sha"]
         required = self.gh.required_checks() or ["project", "guard", "rules"]
+        files = self.branch_files(folder)
+        lead = self.approved_json(SETTINGS).get("lead", "")  # never from the change itself
+        trusted = [t.lower() for t in self.approved_json(SETTINGS).get("trusted", [])]
+        covered = set(self.approved_json(".github/rules.json").get("approval_covers", []))
         self.out("\nWaiting for the checks on GitHub (usually a few minutes)...")
         for _ in range(TRIES):
             states = self.gh.checks(sha)
             failed = sorted(n for n, s in states.items() if s == "failure" or (s == "cancelled" and n in required))
+            if failed == ["rules"] and lead and not same(login, lead):
+                stopped = set(re.findall(r"R\d+", self.gh.status_words(sha, "rules")))
+                if stopped and stopped <= covered:  # the lead's Approve is all it needs
+                    return self.wait_for_lead(number, pull, lead)
             if failed:
                 raise Stop(f"Not published: these checks failed: {', '.join(failed)}. See {pull['html_url']}\n"
                            "Nothing is lost. Fix it, save, and publish again. If it is 'rules', a fixed rule stands "
                            "in the way: see RULES.md before anything else.")
-            if all(states.get(n) == "success" for n in required) and "pending" not in states.values():
+            if all(states.get(n) == "success" for n in required):
                 break
             pause(PAUSE)
         else:
             raise Stop(f"The checks are still running: {pull['html_url']}\nRun publish again in a while.")
 
-        approved = self.git("show", f"origin/main:{SETTINGS}", check=False)
-        facts = json.loads(approved.stdout) if approved.returncode == 0 else {}  # never from the change itself
-        lead, trusted = facts.get("lead", ""), [t.lower() for t in facts.get("trusted", [])]
         owners = self.git("show", "origin/main:.github/CODEOWNERS", check=False).stdout
-        needs_lead = (lead and not same(login, lead) and login.lower() not in trusted
-                      and lead_owned(owners, self.branch_files(folder))
-                      and not any(self.gh.approved_by(number, a, sha) for a in [lead, *trusted] if not same(a, login)))
-        merged, words = (False, "") if needs_lead else self.gh.merge(number, sha)
+        if (lead and not same(login, lead) and login.lower() not in trusted and lead_owned(owners, files)
+                and not any(self.gh.approved_by(number, a, sha) for a in [lead, *trusted] if not same(a, login))):
+            return self.wait_for_lead(number, pull, lead)
+        merged, words = self.gh.merge(number, sha)
         if not merged:
-            itself = self.gh.auto_merge(pull["node_id"])
-            self.out(f"\nWaiting for {LEAD}'s approval: {pull['html_url']}\n"
-                     + ("It publishes itself after that. There is nothing more for you to do." if itself else
-                        "After the approval, run publish again.")
-                     + ("" if needs_lead or not words else f"\n({words})"))
-            return False
+            if "review" in words.lower():
+                return self.wait_for_lead(number, pull, lead)
+            raise Stop(f"Not published: {words}\n{pull['html_url']}")
         live = settings(folder).get("preview", "").split("pr/")[0]
-        self.out(f"\nPublished: {pull['html_url']}" + (f"\nLive in a few minutes: {live}" if live else ""))
+        self.out(f"\nPublished: {pull['html_url']}" + (f"\nThe website catches up in a few minutes: {live}" if live else ""))
         self.fetch()
+        if same(login, lead) and SETTINGS in files:
+            self.sync_trust()
         return True
+
+    def approved_json(self, path):
+        """A settings file as approved, not as the change being sent has it."""
+        p = self.git("show", f"origin/main:{path}", check=False)
+        return json.loads(p.stdout) if p.returncode == 0 else {}
+
+    def wait_for_lead(self, number, pull, lead):
+        self.gh.request_review(number, lead)
+        itself = self.gh.auto_merge(pull["node_id"])
+        self.out(f"\nWaiting for {LEAD}'s Approve: {pull['html_url']}\n"
+                 + ("It publishes itself after that. There is nothing more for you to do." if itself else
+                    "After the approval, run publish again."))
+        return False
 
     def release(self, issue=None):
         login = self.gh.login()
@@ -848,9 +890,9 @@ class Work:
         folder = self.worktree_of(co["branch"]) if co["branch"] else None
         if folder:
             self.out(f"Nothing was deleted. Your files are still in {folder}")
-        if pull:
-            self.out(f"Your pull request #{pull['number']} is still open. Close it unless it should still "
-                     f"be merged: {pull['html_url']}")
+        if pull:  # so that nothing abandoned can publish itself later
+            self.gh.close_pull(pull["number"])
+            self.out(f"Closed the open change #{pull['number']}; it can be opened again: {pull['html_url']}")
 
     def trust(self, login, stop=False):
         """Let a colleague publish without the lead's approval, or end that. The checks still apply to them."""
@@ -876,11 +918,19 @@ class Work:
             lines = [f"{line.split()[0]} {' '.join(names)}" if line.strip() and not line.startswith("#") else line
                      for line in owners_file.read_text(encoding="utf-8").splitlines()]
             owners_file.write_text("\n".join(lines) + "\n", encoding="utf-8")
-        enforced = self.gh.set_bypass(person["id"], not stop)
-        self.out(f"{login} {'no longer publishes' if stop else 'may now publish'} without your approval"
-                 + ("" if enforced else " (GitHub does not enforce approvals on this project)") + ".\n"
-                 f"To make the written list match, save and publish this work folder:\n  {folder}\n"
+        if stop:  # ending trust takes effect at once; giving it, only once the approved list says so
+            self.gh.set_trusted([i for i in self.gh.trusted_ids() if i != person["id"]])
+        self.out(f"{login} {'can no longer publish' if stop else 'will be able to publish'} without your approval"
+                 f"{'' if stop else ', once you publish this list'}.\nSave and publish this work folder:\n  {folder}\n"
                  "It changes safeguards, so it needs your OVERRIDE R9 line, with your words.")
+
+    def sync_trust(self):
+        """Give GitHub exactly the trusted people of the approved list."""
+        approved = self.git("show", f"origin/main:{SETTINGS}", check=False)
+        names = json.loads(approved.stdout).get("trusted", []) if approved.returncode == 0 else []
+        ids = [p["id"] for p in map(self.gh.person, names) if p]
+        if self.gh.set_trusted(ids):
+            self.out("Publishing without approval is now allowed for: " + (", ".join(names) or "nobody else"))
 
     def takeover(self, area, what=None, agreed=False, agent=None):
         self.check_area(area)

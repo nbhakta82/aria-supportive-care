@@ -29,7 +29,9 @@ class Answers(Scratch):
         self.assertEqual(result["differs"], [(1, 5, "Yes", "No")])
         words = answers.reply("x", result, 6, "@lead")
         self.assertIn("confirm which is right", words)
-        self.assertIn('in #5 "Yes"; here "No"', words)
+        self.assertIn("in #5 `Yes`; here `No`", words)
+        asked_first = [(5, answers.parse(sent("EXPLANATION WANTED before answering")))]
+        self.assertEqual(answers.judge(FORM, answers.parse(sent("Yes")), asked_first)["differs"], [])
 
     def test_old_wording_is_asked_again_and_words_cannot_mention_people(self):
         result = answers.judge(FORM, answers.parse(sent("Yes", wording="zzz")), [])

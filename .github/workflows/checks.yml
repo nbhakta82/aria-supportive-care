@@ -57,9 +57,9 @@ jobs:
           fetch-depth: 0
       - id: pages
         env:
-          BASE: ${{ github.event.pull_request.base.sha }}
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
-          if [ -z "$BASE" ] || ! git diff --quiet "$BASE...HEAD" -- src content public preview e2e index.html 'package*.json' 'vite*.js'; then
+          if ! git cat-file -e "$BASE^{commit}" 2>/dev/null || ! git diff --quiet "$BASE...HEAD" -- src content public preview e2e index.html 'package*.json' 'vite*.js'; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
             echo "No page changed: the browser test is not needed."

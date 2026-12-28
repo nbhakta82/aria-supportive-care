@@ -54,6 +54,10 @@ def clean(text):
     return text if len(text) <= 160 else text[:157] + "..."
 
 
+def substantive(answer):
+    return answer != "Not answered" and not answer.startswith("EXPLANATION WANTED")
+
+
 def judge(form, answers, earlier):
     """`earlier` is [(issue number, parsed answers)] of the same person, oldest first."""
     items = {i["id"]: i for i in form["items"]}
@@ -75,9 +79,11 @@ def judge(form, answers, earlier):
             if given["answer"].startswith("Something else"):
                 other.append(item["number"])
     for key, given in answers.items():
+        if not substantive(given["answer"]):
+            continue
         for number, before in reversed(earlier):
             old = before.get(key)
-            if old and old["answer"] != "Not answered" and given["answer"] != "Not answered":
+            if old and substantive(old["answer"]):  # "not answered" and "explain first" decided nothing
                 if old["wording"] == given["wording"] and old["answer"] != given["answer"]:
                     differs.append((given["number"], number, old["answer"], given["answer"]))
                 break
@@ -107,7 +113,7 @@ def reply(person, result, issue, lead):
     asks = []
     if result["differs"]:
         asks.append("**Please confirm which is right.** You answered differently before:")
-        asks += [f"- Question {q}: in #{n} \"{clean(old)}\"; here \"{clean(new)}\"" for q, n, old, new in result["differs"]]
+        asks += [f"- Question {q}: in #{n} `{clean(old)}`; here `{clean(new)}`" for q, n, old, new in result["differs"]]
     if result["missing"]:
         asks.append(f"- Still open for you: {numbers(result['missing'])}.")
     if result["changed"]:

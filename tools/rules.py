@@ -125,7 +125,7 @@ def approvals(reviews, owners, sha, covered):
             if r["state"] == "APPROVED" and r["commit_id"] == sha for rule in covered}
 
 
-def report(breaches, given, titles):
+def report(breaches, given, titles, covered=()):
     if not breaches:
         return "**The fixed rules are kept.**"
     open_rules = [r for r in dict.fromkeys(r for r, _ in breaches) if r not in given]
@@ -135,6 +135,8 @@ def report(breaches, given, titles):
         lines.append(f"**{rule}. {titles.get(rule, '')}** ({who})")
         lines += [f"- {text}" for r, text in breaches if r == rule][:12] + [""]
     if open_rules:
+        if set(open_rules) <= set(covered):
+            lines += ["The project lead's **Approve** of this version is enough; nothing needs to be typed.", ""]
         lines += ["Undo the change, or ask the project lead. Only the lead can override, for this version of the change, with a new comment here (an edited one does not count):", "",
                   "```", *[f"OVERRIDE {r}: the reason in a few words" for r in open_rules], "```", "",
                   "Agents: never write this comment unless the lead has just said yes to it in their own words. See RULES.md."]
@@ -211,7 +213,7 @@ def check_pull(args):
         state = "failure" if open_rules else "success"
         used = [r for r in dict.fromkeys(r for r, _ in found) if r in given]
         words = f"Stopped by {', '.join(open_rules)}. See the comment" if open_rules else f"Overridden: {', '.join(used)}" if used else "The fixed rules are kept"
-        text = report(found, given, names(args.root))
+        text = report(found, given, names(args.root), rules.get("approval_covers", []))
         print(text)
         mine = next((c for c in comments if c["body"].startswith(MARK)), None)
         body = f"{MARK}\n{text}"

@@ -33,8 +33,8 @@ class FakeGitHub:
         self.user, self.issues, self.notes, self.pulls, self.branch_dates = user, {}, {}, [], {}
         self.next, self.drop_label, self.rival = 1, False, None
         self.states = {"project": "success", "guard": "success", "rules": "success"}
-        self.merged, self.waiting = [], []
-        self.bypass = set()
+        self.merged, self.waiting, self.asked = [], [], []
+        self.bypass, self.words = set(), ""
 
     def add_issue(self, title, body, person, hours_ago=0, labels=("check-out",)):
         number, self.next = self.next, self.next + 1
@@ -105,14 +105,26 @@ class FakeGitHub:
         self.merged.append(number)
         return True, ""
 
+    def status_words(self, sha, context):
+        return self.words
+
+    def request_review(self, number, login):
+        self.asked.append(login)
+
+    def close_pull(self, number):
+        self.pulls = [p for p in self.pulls if p["number"] != number]
+
     def person(self, login):
         return {"login": login, "id": login}
 
     def is_member(self, login):
         return True
 
-    def set_bypass(self, user_id, allowed):
-        (self.bypass.add if allowed else self.bypass.discard)(user_id)
+    def trusted_ids(self):
+        return sorted(self.bypass)
+
+    def set_trusted(self, ids):
+        self.bypass = set(ids)
         return True
 
     def auto_merge(self, node_id):

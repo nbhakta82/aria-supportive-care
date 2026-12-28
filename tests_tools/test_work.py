@@ -200,18 +200,40 @@ class SaveSyncFinish(Project):
         self.work(self.folder).save("trust me", effect=REASON)
         self.assertFalse(self.publish())
 
-    def test_only_the_lead_trusts_and_the_list_and_approvers_follow(self):
+    def test_only_the_lead_trusts_and_github_follows_the_approved_list(self):
         write(self.folder, ".github/CODEOWNERS", "# x\n/content/ @maria\n")
         self.settings(lead="maria")
         self.work(self.folder).trust("ben")
-        self.assertEqual(self.gh.bypass, {"ben"})
+        self.assertEqual(self.gh.bypass, set())  # not before the list is approved
         self.assertEqual(json.loads((self.folder / work.SETTINGS).read_text())["trusted"], ["ben"])
         self.assertIn("/content/ @maria @ben", (self.folder / ".github/CODEOWNERS").read_text())
+        write(self.seed, work.SETTINGS, json.dumps({"lead": "maria", "trusted": ["ben"]}))
+        self.upstream("trust ben")
+        self.work().fetch()
+        self.work().sync_trust()
+        self.assertEqual(self.gh.bypass, {"ben"})
         self.work(self.folder).trust("ben", stop=True)
-        self.assertEqual(self.gh.bypass, set())
+        self.assertEqual(self.gh.bypass, set())  # ending it is immediate
         self.settings(lead="lead")
         with self.assertRaisesRegex(work.Stop, "Only"):
             self.work(self.folder).trust("ben")
+
+    def test_the_leads_approve_is_enough_for_a_colleagues_look_change(self):
+        write(self.seed, ".github/rules.json", json.dumps({"approval_covers": ["R4"]}))
+        self.ready(lead="lead")
+        self.gh.states = {"project": "success", "guard": "success", "rules": "failure"}
+        self.gh.words = "Stopped by R4. See the comment"
+        self.assertFalse(self.publish())
+        self.assertEqual((self.gh.asked, self.gh.waiting), (["lead"], [100]))
+        self.gh.words = "Stopped by R4, R7. See the comment"
+        with self.assertRaisesRegex(work.Stop, "failed: rules"):
+            self.publish()
+
+    def test_release_closes_the_open_change(self):
+        self.ready(lead="lead")
+        self.publish()
+        self.work(self.folder).release()
+        self.assertEqual(self.gh.pulls, [])
 
     def test_publish_never_merges_past_a_failed_or_missing_check(self):
         self.ready(lead="maria")
