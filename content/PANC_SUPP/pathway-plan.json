@@ -8,6 +8,7 @@
   "description": "For children with cancer and suspected pancreatitis: the criteria for acute pancreatitis, fluids by hemodynamic compromise, monitoring with nutrition, analgesia and medications to avoid, imaging and pancreatic necrosis on deterioration, reintroduction of asparaginase by grade, and cards for acute recurrent and chronic pancreatitis."
  },
  "width": 1222,
+ "spare": 0,
  "nodes": [
   {
    "id": "NODE_DECISION_Criteria for acute pancreatitis",

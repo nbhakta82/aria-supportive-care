@@ -1,5 +1,12 @@
 # Changes
 
+## Not yet released
+
+- **Patient cases.** Each pathway now has cases and warnings written from its guideline (`sources/<KEY>/cases.json`), and the content check walks every case through the drawing. It counts what the drawings do not say: many items, rated by AI helpers, none yet checked by a clinician.
+- **Drawing and second-reader rules** from the pancreatitis and sepsis test: warnings on the child's route, every "No" leads somewhere, one condition per box, up to about 700 words for a large guideline.
+- New drawings keep 2% spare width in their boxes.
+- What a reader is told differently: nothing. No page or drawing changed.
+
 ## 0.2.0, December 2026
 
 - **Two new topics with pathway and text: pancreatitis (CPR 1.6, September 2026) and sepsis (CPR 1.6, June 2026).** Drafts, not reviewed by a clinician. 42 new questions for experts.

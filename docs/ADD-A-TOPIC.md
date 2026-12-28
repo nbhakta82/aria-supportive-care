@@ -23,10 +23,12 @@
 ## A pathway, after global review
 
 1. In `topic.json` set `"stage": "pathway"` and `"review": {"level": "global", ...}`.
-2. Write `content/<KEY>/pathway-plan.json` ([design rules](PATHWAY-DESIGN.md)): what each box says and roughly where it stands. `python3 pipeline/layout.py <KEY>` measures the words, sizes the boxes and writes `pathway.json`. Pancreatitis and sepsis are examples. (Methotrexate was placed by hand and has no plan.) Every box names its CPR page and quotes it. Every id is `NODE_<SECTION>_<label>`.
-3. `npm run pathway`, then `npm run check:content`, then `npm run preview:file && npm run e2e`.
-4. **A second reading** (rule R8): a person or an AI model from another company checks every box and arrow against the CPR. Record it in `sources/<KEY>/second-reading.md`.
-5. A visual check of screenshots, by a helper, never in the main conversation.
+2. **Patient cases first.** A helper that has not seen any drawing reads only the CPR and writes about 8 to 16 short cases (both sides of every decision, the child who does not meet a criterion but still needs an action, a missing resource) with what the team must read for each, and a list of every warning: stop or hold, never give, dose or time limit, when to escalate.
+3. Write `content/<KEY>/pathway-plan.json` ([design rules](PATHWAY-DESIGN.md)): what each box says and roughly where it stands. `python3 pipeline/layout.py <KEY>` measures the words, sizes the boxes and writes `pathway.json`. Pancreatitis and sepsis are examples. (Methotrexate was placed by hand and has no plan.) Every box names its CPR page and quotes it. Every id is `NODE_<SECTION>_<label>`.
+4. Write `sources/<KEY>/cases.json` (the three topics are examples): for each case the answer to each question, and for each thing to read the box and its words. A block that stands apart (recurrent disease, ongoing care) is entered with `start` at its first box. What the drawing does not say gets `not_drawn` with the reason and `"harm": "high"` or `"low"`. The check finds the words; the second reader judges whether they say the point with its conditions, and whether the harm is rated rightly. **No `high` may remain in a new drawing** without the director's yes. `npm run check:content` counts them; the three present drawings still have many, for the director to decide.
+5. `npm run pathway`, then `npm run check:content` (it walks each case through the drawing), then `npm run preview:file && npm run e2e`.
+6. **A second reading** (rule R8): a person or an AI model from another company checks every box and arrow against the CPR, and also answers: what is missing that a child on each route needs; does each heading fit every line under it; does every "No" lead to the safety information or say where it is? Record it in `sources/<KEY>/second-reading.md`.
+7. A visual check of screenshots, by a helper, never in the main conversation.
 
 The tests and the browser journey find every topic by themselves; nothing has to be added for a new one.
 

@@ -1,6 +1,6 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { expect, test } from 'vitest'
-import { checkAll, checkPathway } from '../scripts/check-content.mjs'
+import { checkAll, checkCases, checkPathway } from '../scripts/check-content.mjs'
 import { checkGeometry } from '../scripts/pathway.mjs'
 
 const read = (path) => JSON.parse(readFileSync(path, 'utf8'))
@@ -56,6 +56,24 @@ test('the README names every topic with its stage, guideline version and link', 
     expect(row, t.name).toContain(read(`content/${key}/cpr-info.json`).version)
     expect(row, t.name).toContain(`/topics/${t.slug}`)
   }
+})
+
+test('a patient case fails when the child cannot reach the warning', () => {
+  const box = (id, kind, line) => ({ id, kind, lines: [line] })
+  const drawing = {
+    nodes: [box('start', 'title', 'Topic'), box('met', 'decision', 'Criteria met?'), box('yes', 'section', 'Hold the drug now'), box('no', 'note', 'Keep watching')],
+    edges: [{ from: 'start', to: 'met' }, { from: 'met', to: 'yes', label: 'Yes' }, { from: 'met', to: 'no', label: 'No' }]
+  }
+  const guideline = { meta: { title: 'Topic' }, blocks: [{ kind: 'p', text: 'Hold the drug if the enzyme is high.' }], figureBoxes: [] }
+  const run = (answers, drawn = 'Hold the drug', start) => checkCases(drawing, guideline, {
+    entry: 'start',
+    cases: [{ id: 'C1', child: 'high enzyme only', start, answers, must: [{ quote: 'Hold the drug', box: 'yes', drawn }] }]
+  }).join('\n')
+  expect(run({ met: 'Yes' })).toBe('')
+  expect(run({ met: 'No' })).toContain('the child never reaches box yes')
+  expect(run({ met: 'No' }, 'Hold the drug', 'yes')).toContain('not the start of a block that stands apart')
+  expect(run({})).toContain('does not answer it')
+  expect(run({ met: 'Yes' }, 'Stop the drug')).toContain('does not say "Stop the drug"')
 })
 
 test('every question for experts belongs to a topic', () => {

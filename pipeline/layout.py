@@ -24,6 +24,10 @@ ROOT = Path(__file__).resolve().parent.parent
 BODY, NOTE, TITLE, DECISION, HEAD, SMALL = (
     (11, 14, 'sjs-regular'), (11, 14, 'sjs-book'), (18, 23, 'sjs-medium'), (12, 16, 'sjs-medium'), (12, 16, 'sjs-medium'), (10, 13, 'sjs-regular'))
 BLANK = 6
+# The same font measures a little wider on some computers, where a full box then overflows: keep 2% to spare.
+# A plan may set "spare": 0 where its drawing already passed the browser check without it.
+SPARE = 0.02
+spare = SPARE
 fonts = {}
 
 
@@ -34,7 +38,7 @@ def width(text, style):
         font = TTFont(ROOT / 'public' / 'fonts' / f'{name}.woff2')
         fonts[name] = (font.getBestCmap(), font['hmtx'], font['head'].unitsPerEm)
     cmap, advance, em = fonts[name]
-    return sum(advance[cmap[ord(c)]][0] / em if ord(c) in cmap else 0.6 for c in text) * size
+    return (1 + spare) * sum(advance[cmap[ord(c)]][0] / em if ord(c) in cmap else 0.6 for c in text) * size
 
 
 def wrap(paragraphs, style, room):
@@ -158,6 +162,8 @@ def line(edge, nodes):
 
 
 def layout(plan):
+    global spare
+    spare = plan.get('spare', SPARE)
     nodes = {n['id']: size(n) for n in plan['nodes']}
     for row in plan.get('rows', []):
         high = max(nodes[i].get('bodyH', 0) for i in row)

@@ -8,6 +8,7 @@
   "description": "For children with cancer and suspected sepsis or septic shock: recognition; the first-hour bundle with blood cultures, antibiotics and fluids side by side; vasoactive agents for persistent hypoperfusion; what to do without an ICU or critical care; then reassessment of antimicrobials, monitoring and ongoing management."
  },
  "width": 1222,
+ "spare": 0,
  "rows": [
   [
    "NODE_INFECTION_Blood Cultures",

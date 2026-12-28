@@ -14,7 +14,10 @@
 | Blue card | An ARIA care tool; opens in a new window |
 | Box size | Fitted to its text, with about ARIA's space under it; cards in one row share a height. The browser check fails on a loose or cramped box |
 | Order | Topic and entry question, prevention, monitoring, management; time runs downwards |
-| Words | As few as ARIA's (its four pathways have about 290 to 510 words; this one about 510): short lines, **no bullets**, every number with its unit, conditions beside the action they govern. Detail belongs in the section a box opens |
+| Words | As few as ARIA's (its four pathways have about 290 to 510 words): short lines, **no bullets**, every number with its unit, conditions beside the action they govern. A large guideline may go up to about 700 words in one drawing when the extra words are warnings (director, 27 December 2026). Detail belongs in the section a box opens |
+| Warnings | On the drawing itself, on the route of the child it concerns: stop or hold, never give, dose and time limits, when to escalate (director, 27 December 2026) |
+| Every "No" | Leads to what that child still needs, or says where it is |
+| One box, one condition | A heading is true of every line under it; a second condition gets its own box, above all in red boxes |
 | Width | 1222 units, as ARIA's four; scaled into the page, straight on the grey, with no card around it |
 | Hover | Only the hand pointer; the card's shadow does not change |
 
