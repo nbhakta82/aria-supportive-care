@@ -47,20 +47,38 @@ jobs:
       - run: pip install -r pipeline/requirements.txt
       - run: python -m unittest discover -s tests_tools
 
-  # The way a clinician goes, in a real browser; the one-file preview of this change is kept as a download
+  # The way a clinician goes, in a real browser; the one-file preview of this change is kept as a download.
+  # The job always reports, but the slow steps run only when something a page is made of has changed.
   journey:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: pages
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if ! git cat-file -e "$BASE^{commit}" 2>/dev/null || ! git diff --quiet "$BASE...HEAD" -- src content public preview e2e index.html 'package*.json' 'vite*.js'; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No page changed: the browser test is not needed."
+          fi
       - uses: actions/setup-node@v4
+        if: steps.pages.outputs.changed
         with:
           node-version: 22
           cache: npm
       - run: npm ci
+        if: steps.pages.outputs.changed
       - run: npx playwright install --with-deps chromium
+        if: steps.pages.outputs.changed
       - run: npm run preview:file
+        if: steps.pages.outputs.changed
       - run: npm run e2e
+        if: steps.pages.outputs.changed
       - uses: actions/upload-artifact@v4
+        if: steps.pages.outputs.changed
         with:
           name: preview
           path: preview

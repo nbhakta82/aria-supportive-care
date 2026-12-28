@@ -4,10 +4,11 @@ How several people change these pages at the same time without losing work, and 
 
 ```mermaid
 flowchart LR
-  A["main<br/>(approved)"] -->|start| B["a colleague's work folder"]
-  B -->|save| D["their branch on GitHub"]
-  D -->|finish| F{"Checks, preview file,<br/>approval"}
-  F -->|merge| A
+  A["main<br/>(live)"] -->|start| B["your own work folder"]
+  B -->|save| D["your branch on GitHub"]
+  D -->|publish| F{"Checks once"}
+  F -->|"no clinical change, or the lead's own"| A
+  F -->|"colleague's clinical change"| G["Lead approves"] --> A
 ```
 
 ## Versions
@@ -35,9 +36,9 @@ To make one: "Prepare release ___". The agent updates `CHANGELOG.md` and version
 | You want | Say to your agent |
 |---|---|
 | Undo what I have not saved | "Put this file back to my last save." |
-| Take back something merged | "Revert pull request number ___ and send it for approval." |
+| Take back something merged | "Revert pull request number ___." |
 | See how something was before | "Show me what this topic said at release ___." |
 
 ## Never
 
-Never keep a work folder in OneDrive, iCloud, Dropbox, Documents or Desktop: they damage the history. `main` is not locked yet: **nobody pushes to `main` directly**, and nobody merges past a red check.
+Never keep a work folder in OneDrive, iCloud, Dropbox, Documents or Desktop: they damage the history. GitHub does not let anything reach `main` except through a pull request with green checks.
