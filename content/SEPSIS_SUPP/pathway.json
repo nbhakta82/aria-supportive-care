@@ -219,22 +219,24 @@
    "kind": "section",
    "x": 15,
    "y": 700.0,
-   "w": 296,
+   "w": 250,
    "h": 66,
    "lines": [
     "Source Control"
    ],
    "body": [
-    "Confirmed source device: if instability or signs of",
-    "sepsis persist despite adequate therapy, remove",
-    "after alternative access.",
+    "Timely control of the infection source.",
+    "Confirmed source device: if instability or",
+    "signs of sepsis persist despite adequate",
+    "therapy, remove after alternative access.",
     "",
     "Confirmed catheter infection: S. aureus or",
-    "Candida, always remove early; tunnel or pocket",
-    "infection, remove; Gram-negative catheter-related",
-    "bloodstream infection, remove within 48-72 hours."
+    "Candida, always remove early; tunnel or",
+    "pocket infection, remove; Gram-negative",
+    "catheter-related bloodstream infection,",
+    "remove within 48-72 hours."
    ],
-   "bodyH": 124,
+   "bodyH": 152,
    "opens": "SOURCE",
    "source": "p.25: \"Implement interventions for timely control of the infection source\"; \"Remove intravascular access devices that are confirmed to be the source for sepsis or septic shock after alternative vascular access has been established, if instability or signs of sepsis persist despite adequate therapy.\"; \"Early removal is always recommended for confirmed infection with S. aureus or Candida spp.\" p.25: \"Remove the catheter in patients with tunnel and pocket infections.\"; \"Remove the catheter within 48-72 hours for catheter-related bloodstream infections involving Gram-negative bacteria.\""
   },
@@ -242,7 +244,7 @@
    "id": "NODE_DEESCALATION_Reassess Antimicrobials",
    "kind": "section",
    "x": 15,
-   "y": 934.0,
+   "y": 962.0,
    "w": 540,
    "h": 60,
    "lines": [
@@ -469,7 +471,7 @@
    "id": "NODE_NOTE_Ongoing management",
    "kind": "note",
    "x": 205,
-   "y": 1148.0,
+   "y": 1176.0,
    "w": 160,
    "h": 34,
    "lines": [
@@ -483,7 +485,7 @@
    "id": "NODE_OXYGENATION_Oxygenation and Ventilation",
    "kind": "section",
    "x": 15,
-   "y": 1202.0,
+   "y": 1230.0,
    "w": 250,
    "h": 66,
    "lines": [
@@ -506,7 +508,7 @@
    "id": "NODE_BLOOD_Blood Products",
    "kind": "section",
    "x": 305,
-   "y": 1202.0,
+   "y": 1230.0,
    "w": 250,
    "h": 66,
    "lines": [
@@ -519,7 +521,7 @@
    "id": "NODE_RENAL_PLEX and RRT",
    "kind": "section",
    "x": 15,
-   "y": 1386.0,
+   "y": 1414.0,
    "w": 250,
    "h": 66,
    "lines": [
@@ -533,7 +535,7 @@
    "id": "NODE_TEMPERATURE_Body Temperature",
    "kind": "section",
    "x": 305,
-   "y": 1386.0,
+   "y": 1414.0,
    "w": 250,
    "h": 66,
    "lines": [
@@ -546,7 +548,7 @@
    "id": "NODE_THYROID_Thyroid Function",
    "kind": "section",
    "x": 15,
-   "y": 1466.0,
+   "y": 1494.0,
    "w": 250,
    "h": 66,
    "lines": [
@@ -559,7 +561,7 @@
    "id": "NODE_NUTRITION_Nutrition",
    "kind": "section",
    "x": 305,
-   "y": 1466.0,
+   "y": 1494.0,
    "w": 250,
    "h": 66,
    "lines": [
@@ -572,7 +574,7 @@
    "id": "NODE_IVIG_IVIG",
    "kind": "section",
    "x": 15,
-   "y": 1546.0,
+   "y": 1574.0,
    "w": 250,
    "h": 66,
    "lines": [
@@ -585,7 +587,7 @@
    "id": "NODE_GIPROPHYLAXIS_GI Prophylaxis",
    "kind": "section",
    "x": 305,
-   "y": 1546.0,
+   "y": 1574.0,
    "w": 250,
    "h": 66,
    "lines": [
@@ -598,7 +600,7 @@
    "id": "NODE_GLUCOSE_Glucose Control",
    "kind": "section",
    "x": 15,
-   "y": 1626.0,
+   "y": 1654.0,
    "w": 250,
    "h": 66,
    "lines": [
@@ -611,7 +613,7 @@
    "id": "NODE_DVT_DVT Prophylaxis",
    "kind": "section",
    "x": 305,
-   "y": 1626.0,
+   "y": 1654.0,
    "w": 250,
    "h": 66,
    "lines": [
@@ -625,7 +627,7 @@
    "id": "NODE_ADAPT_Glucose monitoring",
    "kind": "adaptation",
    "x": 15,
-   "y": 1716.0,
+   "y": 1744.0,
    "w": 250,
    "h": 78,
    "heading": [
@@ -725,15 +727,27 @@
    "style": "line"
   },
   {
-   "from": "NODE_SOURCE_Source Control",
-   "to": "NODE_SELECTION_Selection of Antimicrobials",
+   "from": "NODE_NOTE_At suspicion",
+   "to": "NODE_SOURCE_Source Control",
    "points": [
     [
-     311,
+     830.0,
+     474.0
+    ],
+    [
+     830.0,
+     498.0
+    ],
+    [
+     277,
+     498.0
+    ],
+    [
+     277,
      733.0
     ],
     [
-     329,
+     265,
      733.0
     ]
    ],
@@ -749,15 +763,15 @@
     ],
     [
      442.0,
-     912.0
+     926.0
     ],
     [
      285.0,
-     912.0
+     926.0
     ],
     [
      285.0,
-     931.0
+     959.0
     ]
    ]
   },
@@ -941,15 +955,15 @@
    "points": [
     [
      285.0,
-     1182.0
+     1210.0
     ],
     [
      285.0,
-     1235.0
+     1263.0
     ],
     [
      265,
-     1235.0
+     1263.0
     ]
    ],
    "style": "line"
@@ -960,15 +974,15 @@
    "points": [
     [
      285.0,
-     1182.0
+     1210.0
     ],
     [
      285.0,
-     1235.0
+     1263.0
     ],
     [
      305,
-     1235.0
+     1263.0
     ]
    ],
    "style": "line"
@@ -979,15 +993,15 @@
    "points": [
     [
      285.0,
-     1182.0
+     1210.0
     ],
     [
      285.0,
-     1419.0
+     1447.0
     ],
     [
      265,
-     1419.0
+     1447.0
     ]
    ],
    "style": "line"
@@ -998,15 +1012,15 @@
    "points": [
     [
      285.0,
-     1182.0
+     1210.0
     ],
     [
      285.0,
-     1419.0
+     1447.0
     ],
     [
      305,
-     1419.0
+     1447.0
     ]
    ],
    "style": "line"
@@ -1017,15 +1031,15 @@
    "points": [
     [
      285.0,
-     1182.0
+     1210.0
     ],
     [
      285.0,
-     1499.0
+     1527.0
     ],
     [
      265,
-     1499.0
+     1527.0
     ]
    ],
    "style": "line"
@@ -1036,15 +1050,15 @@
    "points": [
     [
      285.0,
-     1182.0
+     1210.0
     ],
     [
      285.0,
-     1499.0
+     1527.0
     ],
     [
      305,
-     1499.0
+     1527.0
     ]
    ],
    "style": "line"
@@ -1055,15 +1069,15 @@
    "points": [
     [
      285.0,
-     1182.0
+     1210.0
     ],
     [
      285.0,
-     1579.0
+     1607.0
     ],
     [
      265,
-     1579.0
+     1607.0
     ]
    ],
    "style": "line"
@@ -1074,15 +1088,15 @@
    "points": [
     [
      285.0,
-     1182.0
+     1210.0
     ],
     [
      285.0,
-     1579.0
+     1607.0
     ],
     [
      305,
-     1579.0
+     1607.0
     ]
    ],
    "style": "line"
@@ -1093,15 +1107,15 @@
    "points": [
     [
      285.0,
-     1182.0
+     1210.0
     ],
     [
      285.0,
-     1659.0
+     1687.0
     ],
     [
      265,
-     1659.0
+     1687.0
     ]
    ],
    "style": "line"
@@ -1112,15 +1126,15 @@
    "points": [
     [
      285.0,
-     1182.0
+     1210.0
     ],
     [
      285.0,
-     1659.0
+     1687.0
     ],
     [
      305,
-     1659.0
+     1687.0
     ]
    ],
    "style": "line"
@@ -1131,11 +1145,11 @@
    "points": [
     [
      140.0,
-     1692.0
+     1720.0
     ],
     [
      140.0,
-     1716.0
+     1744.0
     ]
    ],
    "style": "leader"

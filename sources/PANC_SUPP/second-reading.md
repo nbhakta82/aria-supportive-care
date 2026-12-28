@@ -17,3 +17,7 @@ Two AI judges and the referee compared the frozen build with the CPR. Changed, t
 - CT or MRI for deterioration also in the first card; necrosis card: tube feeding if oral is not possible and gut feeding not contraindicated, TPN only when neither is possible or tolerated, stop rule for duct injury.
 - Review note 19 says what page 16 allows outside necrosis. Questions 45 to 48 added.
 - Drawn words are about 670, above the target.
+
+## After the patient cases (27 December 2026)
+
+A walk of patient cases through the drawing showed that the "Yes" route never mentioned asparaginase: a child with no pain but raised enzymes and imaging findings missed the hold. New box "Asparaginase" on that route (p. 20). GPT-6.2 Sol read it: the first wording for children with symptoms was wrong (it left out that doses may be omitted) and was replaced by a pointer to the grade boxes; no error in the second round. Drawn words are now 711.

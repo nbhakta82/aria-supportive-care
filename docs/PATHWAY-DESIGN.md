@@ -41,7 +41,7 @@ Each was designed by a fresh helper that saw only its CPR, these rules and the m
 - **Pancreatitis:** is it (2 of 3), is there hemodynamic compromise, what goes on together, is there necrosis. "Mild" and "severe" are used and not defined, as in the CPR.
 - **Sepsis:** the left lane is infection, the right lane circulation. The two resource settings for fluids stand side by side, the one without an ICU in red.
 - **A list of "do not routinely" from many sections was taken out again:** shortened, it lost the conditions that make it safe.
-- Words: 569 and 560, abbreviations included, by `pipeline/layout.py`, which counts methotrexate as 533.
+- Words: 711 and 690, abbreviations included, by `pipeline/layout.py`, which counts methotrexate as 533.
 
 ## Changing it
 

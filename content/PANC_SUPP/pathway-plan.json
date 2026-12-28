@@ -151,8 +151,28 @@
    "under": [
     "NODE_DECISION_Hemodynamic compromise"
    ],
-   "gap": 56,
+   "gap": 86,
    "source": "An arrangement, not guideline wording. p.15 to p.20 list these parts of the management of acute pancreatitis side by side."
+  },
+  {
+   "id": "NODE_ASPARAGINASE_During acute pancreatitis",
+   "kind": "section",
+   "title": [
+    "Asparaginase"
+   ],
+   "text": [
+    "No symptoms, enzymes or imaging only (Grade 2): hold until amylase/lipase return to normal and/or the other signs subside, then resume.",
+    "With symptoms: find the grade in Reintroduction of Asparaginase, below, before any further dose.",
+    "Before re-exposure, consider the anti-leukemic benefit. Pseudocysts: should not be re-exposed."
+   ],
+   "opens": "ASPARAGINASE",
+   "x": 220,
+   "w": 360,
+   "under": [
+    "NODE_FLUIDS_Fluid replacement"
+   ],
+   "gap": 20,
+   "source": "p.20: \"For asymptomatic (Grade 2) pancreatitis (enzyme elevation or radiographic findings only)\"; \"Hold asparaginase until amylase/lipase return to normal and/or the other signs subside, and then resume.\"; \"Consider the anticipated anti-leukemic benefit of completing asparaginase treatment prior to re-exposure to asparaginase following pancreatitis.\"; \"Patients with the presence of pseudocysts should not be re-exposed.\" The sentence on children with symptoms is a pointer to the grade boxes, not guideline wording; so is the heading."
   },
   {
    "id": "NODE_MONITORAP_Monitoring",
@@ -170,6 +190,7 @@
    "w": 150,
    "h": 66,
    "under": [
+    "NODE_ASPARAGINASE_During acute pancreatitis",
     "NODE_NOTE_Acute management",
     "NODE_FLUIDS_Hemodynamic compromise",
     "NODE_RISK_Risk stratification"
@@ -196,6 +217,7 @@
    "w": 408,
    "h": 66,
    "under": [
+    "NODE_ASPARAGINASE_During acute pancreatitis",
     "NODE_NOTE_Acute management",
     "NODE_FLUIDS_Hemodynamic compromise",
     "NODE_RISK_Risk stratification"
@@ -220,6 +242,7 @@
    "w": 210,
    "h": 66,
    "under": [
+    "NODE_ASPARAGINASE_During acute pancreatitis",
     "NODE_NOTE_Acute management",
     "NODE_FLUIDS_Hemodynamic compromise",
     "NODE_RISK_Risk stratification"
@@ -245,6 +268,7 @@
    "w": 190,
    "h": 66,
    "under": [
+    "NODE_ASPARAGINASE_During acute pancreatitis",
     "NODE_NOTE_Acute management",
     "NODE_FLUIDS_Hemodynamic compromise",
     "NODE_RISK_Risk stratification"
@@ -267,6 +291,7 @@
    "w": 174,
    "h": 66,
    "under": [
+    "NODE_ASPARAGINASE_During acute pancreatitis",
     "NODE_NOTE_Acute management",
     "NODE_FLUIDS_Hemodynamic compromise",
     "NODE_RISK_Risk stratification"
@@ -837,6 +862,13 @@
    "to": "NODE_NOTE_Acute management",
    "out": "bottom",
    "into": "right",
+   "style": "line"
+  },
+  {
+   "from": "NODE_NOTE_Acute management",
+   "to": "NODE_ASPARAGINASE_During acute pancreatitis",
+   "into": "bottom",
+   "at": 629,
    "style": "line"
   },
   {

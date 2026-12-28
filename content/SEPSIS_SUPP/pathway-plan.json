@@ -14,10 +14,6 @@
    "NODE_INFECTION_Blood Cultures",
    "NODE_ANTIMICROBIALS_Antibiotics",
    "NODE_CLINICAL_Monitoring"
-  ],
-  [
-   "NODE_SELECTION_Selection of Antimicrobials",
-   "NODE_SOURCE_Source Control"
   ]
  ],
  "nodes": [
@@ -212,13 +208,14 @@
     "Source Control"
    ],
    "text": [
+    "Timely control of the infection source.",
     "Confirmed source device: if instability or signs of sepsis persist despite adequate therapy, remove after alternative access.",
     "",
     "Confirmed catheter infection: S. aureus or Candida, always remove early; tunnel or pocket infection, remove; Gram-negative catheter-related bloodstream infection, remove within 48-72 hours."
    ],
    "source": "p.25: \"Implement interventions for timely control of the infection source\"; \"Remove intravascular access devices that are confirmed to be the source for sepsis or septic shock after alternative vascular access has been established, if instability or signs of sepsis persist despite adequate therapy.\"; \"Early removal is always recommended for confirmed infection with S. aureus or Candida spp.\" p.25: \"Remove the catheter in patients with tunnel and pocket infections.\"; \"Remove the catheter within 48-72 hours for catheter-related bloodstream infections involving Gram-negative bacteria.\"",
    "x": 15,
-   "w": 296,
+   "w": 250,
    "under": [
     "NODE_INFECTION_Blood Cultures",
     "NODE_ANTIMICROBIALS_Antibiotics"
@@ -683,10 +680,12 @@
    "style": "line"
   },
   {
-   "from": "NODE_SOURCE_Source Control",
-   "to": "NODE_SELECTION_Selection of Antimicrobials",
-   "out": "right",
-   "into": "left",
+   "from": "NODE_NOTE_At suspicion",
+   "to": "NODE_SOURCE_Source Control",
+   "into": "right",
+   "row": "NODE_INFECTION_Blood Cultures",
+   "before": 20,
+   "via": 277,
    "style": "line"
   },
   {
