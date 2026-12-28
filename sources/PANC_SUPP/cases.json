@@ -1,6 +1,7 @@
 {
 "comment":"Patient cases and warnings written from the CPR by an AI helper that had not seen the drawing, then matched to its boxes by a second helper. Not reviewed by a clinician. Checked by npm run check:content.",
 "entry":"NODE_OVERVIEW_Pancreatitis",
+ "apart":["NODE_ASPARAGINASE_Reintroduction of asparaginase","NODE_DIAGNOSISARP_Acute recurrent pancreatitis","NODE_DIAGNOSISCP_Chronic pancreatitis"],
 "cases":[
 {"id":"C1","child":"9-year-old with ALL on asparaginase, 12 hours of epigastric pain and vomiting, lipase 5 times the upper limit of normal, well perfused, afebrile.",
  "answers":{"NODE_DECISION_Criteria for acute pancreatitis":"Yes","NODE_DECISION_Hemodynamic compromise":"No","NODE_DECISION_Deterioration or suspected necrosis":"No"},

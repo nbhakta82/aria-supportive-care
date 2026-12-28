@@ -1,6 +1,7 @@
 {
  "comment": "Patient cases and warnings written from the CPR by an AI helper that had not seen the drawing, then matched to its boxes by a second helper. Not reviewed by a clinician. Checked by npm run check:content.",
  "entry": "NODE_OVERVIEW_Sepsis and Septic Shock",
+ "apart": ["NODE_NOTE_Ongoing management"],
  "cases": [
   {"id": "C1", "child": "6-year-old, 10 days after chemotherapy, fever 38.6°C, neutrophils 100, heart rate a little high, normal blood pressure and perfusion, seen in the emergency room of a busy centre with an ICU. The doctor is delayed.", "answers": {"NODE_DECISION_Sepsis suspected": "Yes", "NODE_DECISION_Shock or organ dysfunction": "No"},
    "must": [
