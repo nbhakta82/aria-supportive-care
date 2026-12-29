@@ -1,4 +1,6 @@
 """The pipeline must copy the CPR exactly and never drop a part of it. Needs pipeline/requirements.txt."""
+import contextlib
+import io
 import json
 import os
 import shutil
@@ -7,6 +9,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "pipeline"))
@@ -19,6 +22,11 @@ try:
     import read_cpr
 except ImportError:
     build = layout = read_cpr = None
+
+try:
+    import docx
+except ImportError:
+    docx = None
 
 TOPIC = "METH_SUPP"
 
@@ -139,6 +147,89 @@ class Gaps(unittest.TestCase):
                               {"page": 4, "quote": "Drawn", "box": "a", "drawn": "Drawn"}]}
         self.assertEqual([i["page"] for i in gaps.rows(cases)], [2, 9])
 
+    def publish(self, plant=None):
+        """The team's two files, written from a copy of the committed cases: their text and their words."""
+        with tempfile.TemporaryDirectory() as folder:
+            copy = Path(folder)
+            (copy / "docs").mkdir()
+            for path in [*ROOT.glob("sources/*/cases.json"), *ROOT.glob("content/*/topic.json")]:
+                (copy / path.relative_to(ROOT)).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(path, copy / path.relative_to(ROOT))
+            if plant:
+                path = copy / "sources" / TOPIC / "cases.json"
+                cases = json.loads(path.read_text(encoding="utf-8"))
+                cases["warnings"].append(plant)
+                path.write_text(json.dumps(cases), encoding="utf-8")
+            with mock.patch.object(gaps, "ROOT", copy), contextlib.redirect_stdout(io.StringIO()):
+                gaps.main(["--publish"])
+            return (copy / gaps.PAGE).read_text(encoding="utf-8"), self.words(copy / gaps.TABLE)
+
+    def words(self, path):
+        document = docx.Document(path)
+        return ([p.text for p in document.paragraphs],
+                [[[c.text for c in row.cells] for row in table.rows] for table in document.tables])
+
+    @unittest.skipIf(docx is None, "python-docx is not installed")
+    def test_the_teams_page_is_what_the_program_writes_now(self):
+        self.assertEqual((ROOT / gaps.PAGE).read_text(encoding="utf-8"), self.publish()[0],
+                         "run python3 pipeline/gaps.py --publish")
+
+    @unittest.skipIf(docx is None, "python-docx is not installed")
+    def test_the_teams_word_table_holds_the_lines_the_program_lists_now(self):
+        expected = []
+        for path in sorted(ROOT.glob("sources/*/cases.json")):
+            lines = gaps.rows(json.loads(path.read_text(encoding="utf-8")))
+            expected.append([[str(n), i.get("say", ""), str(i["page"]), gaps.plain(i["quote"])]
+                             for n, i in enumerate(lines, 1)])
+        committed = self.words(ROOT / gaps.TABLE)
+        self.assertEqual([[row[:4] for row in table[1:]] for table in committed[1]], expected,
+                         "run python3 pipeline/gaps.py --publish")
+        # Headings, instructions and the empty column to mark too
+        self.assertEqual(committed, self.publish()[1], "run python3 pipeline/gaps.py --publish")
+
+    @unittest.skipIf(docx is None, "python-docx is not installed")
+    def test_a_new_harmful_gap_makes_the_teams_files_out_of_date(self):
+        text, words = self.publish({"page": 99, "quote": "Planted words", "say": "Planted line",
+                                    "not_drawn": "planted", "harm": "high"})
+        self.assertIn("Planted line", text)
+        self.assertNotEqual((ROOT / gaps.PAGE).read_text(encoding="utf-8"), text)
+        self.assertNotEqual(self.words(ROOT / gaps.TABLE), words)
+
+    @unittest.skipIf(docx is None, "python-docx is not installed")
+    def test_publishing_again_rewrites_the_word_file_only_when_its_words_change(self):
+        with tempfile.TemporaryDirectory() as folder:
+            copy = Path(folder)
+            (copy / "docs").mkdir()
+            for part in ("sources", "content"):
+                for path in ROOT.glob(f"{part}/*/*.json"):
+                    (copy / path.relative_to(ROOT)).parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(path, copy / path.relative_to(ROOT))
+            table = copy / gaps.TABLE
+            with mock.patch.object(gaps, "ROOT", copy), contextlib.redirect_stdout(io.StringIO()):
+                gaps.publish()
+                # A mark outside the words: it is lost if the file is written again, however soon
+                document = docx.Document(table)
+                document.core_properties.title = "first"
+                document.save(table)
+                first = table.read_bytes()
+                gaps.publish()
+                self.assertEqual(table.read_bytes(), first)
+                path = copy / "sources" / TOPIC / "cases.json"
+                cases = json.loads(path.read_text(encoding="utf-8"))
+                cases["warnings"].append({"page": 99, "quote": "Planted words", "say": "Planted line",
+                                          "not_drawn": "planted", "harm": "high"})
+                path.write_text(json.dumps(cases), encoding="utf-8")
+                gaps.publish()
+                self.assertIn("Planted line", str(self.words(table)))
+
+    def test_a_private_copy_is_never_written_inside_the_project(self):
+        for folder in (ROOT, ROOT / "docs"):
+            with self.subTest(folder), mock.patch.object(gaps, "write") as write:
+                with self.assertRaises(SystemExit) as stopped, contextlib.redirect_stdout(io.StringIO()):
+                    gaps.main([TOPIC, "--out", str(folder)])
+                self.assertIn("outside the project", str(stopped.exception))
+                write.assert_not_called()
+
 
 class Ignored(unittest.TestCase):
     """What Git must not take up. Needs only git, so it also runs where the pipeline's packages are missing."""
@@ -158,6 +249,13 @@ class Ignored(unittest.TestCase):
         for name in ("sources/METH_SUPP/cpr.pdf", "public/cpr/METH_SUPP.pdf", "README.md"):
             with self.subTest(name):
                 self.assertFalse(self.ignored(name))
+
+    def test_the_teams_list_is_the_one_word_file_that_is_not_ignored(self):
+        self.assertFalse(self.ignored(gaps.TABLE))
+        for name in ("docs/Other.docx", "docs/Missing-from-the-drawings - marked.docx", "x/Missing-from-the-drawings.docx",
+                     "sources/METH_SUPP/cpr.docx"):
+            with self.subTest(name):
+                self.assertTrue(self.ignored(name))
 
 
 if __name__ == "__main__":

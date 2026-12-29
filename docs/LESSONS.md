@@ -29,6 +29,7 @@ These are the ARIA supportive care pages, and this is an index of what has gone 
 | After a fix, reading the changed box again is not enough | Step: pathway step 8, every fault becomes a case, and the cases are walked |
 | A line fitted its box on one computer and not on Linux | Check: the browser journey (`e2e/journey.mjs`); `pipeline/layout.py` keeps room to spare unless a plan says none |
 | Some last edits were checked by the automatic checks only, not by a second reader | Person: the reading record says which |
+| The list of what the drawings leave out lay on one computer, and the team never saw it | Step: it is a file of the project, linked from the README, written again after any change of a `cases.json` ([pathway step 10](ADD-A-TOPIC.md#a-pathway-after-global-review)). Check: `tests_tools/test_pipeline.py` fails when it is out of date |
 
 ## Sharing and working together
 

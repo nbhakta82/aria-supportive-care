@@ -90,7 +90,7 @@ Nothing here removes or loosens a check. The whole set stays, and the checks on 
 ## Content
 
 - Every statement carries its source, in the format of the existing content.
-- The documents in `content/<TOPIC>/documents/` and `pathway.svg` are written by programs, never by hand. Change the CPR, the recipe (`topic.json`), `pathway.json` or the program, and build again.
+- The documents in `content/<TOPIC>/documents/` and `pathway.svg` are written by programs, never by hand; so is the list of what the drawings leave out (`docs/MISSING-FROM-THE-DRAWINGS.md`, `docs/Missing-from-the-drawings.docx`). Change the CPR, the recipe (`topic.json`), `pathway.json`, `cases.json` or the program, and build again (the list: `python3 pipeline/gaps.py --publish`).
 - Images and PDFs can stop a session with an error: let a helper look at pictures, never the main conversation.
 - Automatic browser tests run in Playwright's own browsers, hidden. Never start or close the person's own Chrome, Safari or Edge for a test. The person's signed-in Chrome is used only for the comparison with ARIA that they asked for ([docs/COMPARE-WITH-ARIA.md](docs/COMPARE-WITH-ARIA.md)), read-only.
 - Every fault found is written into [docs/LESSONS.md](docs/LESSONS.md), with what makes it happen next time, before the change is sent.

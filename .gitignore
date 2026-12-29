@@ -14,8 +14,10 @@ preview/
 STATUS.md
 # The Word file of a CPR is not published: it stays on the director's computer
 sources/*/cpr.docx
-# Word and PowerPoint files are never published (RULES.md, R7). PDFs are not ignored: the CPR PDFs are public on purpose
+# Word and PowerPoint files are not published (RULES.md, R7), but for the one below. PDFs are not ignored: the CPR PDFs are public on purpose
 *.[dD][oO][cC]
 *.[dD][oO][cC][xX]
 *.[pP][pP][tT]
 *.[pP][pP][tT][xX]
+# The list for the team, written by pipeline/gaps.py: the director's decision of 29 December 2026
+!docs/Missing-from-the-drawings.docx
