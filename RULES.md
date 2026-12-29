@@ -4,6 +4,8 @@ These rules hold for everybody who changes these supportive care pages: people, 
 
 **They are checked on every change. A change that breaks one waits until Nickhill overrides that rule for that change.** GitHub enforces the checks: nothing reaches `main` with a red one.
 
+One exception, decided by Nickhill on 29 December 2026: he may commit straight to `main` on GitHub, for his own edits. No check stops such a commit; the checks run afterwards and show what broke. AI agents never do this, although some work through his account. Force-pushing and deleting `main` stay blocked for everybody.
+
 ## The rules
 
 ### R1. The sources come first, in this order
