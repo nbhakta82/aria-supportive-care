@@ -13,6 +13,7 @@ These are the ARIA supportive care pages, and this is an index of what has gone 
 | A Word style the reader does not know makes lists come out as plain paragraphs | Step: "A new topic", step 4 |
 | A PDF's text can write some letters as other letters, so a passage of the Word file is not found | Check: `pipeline/read_cpr.py` stops where the Word file is; the reason goes into `pdf-differences.json` |
 | A document was older than the program that writes it | Check: `.github/workflows/checks.yml` builds the documents again and fails if they differ |
+| The test named "every topic" looked for topics in the scratch copy made for other tests, and read methotrexate only | Check: `tests_tools/test_pipeline.py` takes the topics of the project and fails if it did not visit each one |
 
 ## Drawing a pathway
 
@@ -40,9 +41,10 @@ These are the ARIA supportive care pages, and this is an index of what has gone 
 | "Explain first" is not an answer that differs from a later one | Check: `tests_tools/test_answers.py` |
 | A reply to an expert must keep signs such as < and > | Not yet covered |
 | An expert must be told truly who can read an answer | Person |
-| The list of what readers are told differently (`scripts/clinical-effect.mjs`) did not compare the panel text under a card's title, or the arrows with their Yes and No | Check: it compares both, and lists files that were removed; `tests/effect.test.js` |
+| The list of what readers are told differently (`scripts/clinical-effect.mjs`) did not compare the panel text under a card's title, or the arrows with their Yes and No | Check: it compares both; `tests/effect.test.js` |
+| That list did not name a compared file that was added or removed but held no sentence it reads | Check: every such file is named; `tests/effect.test.js` |
 | Compared with the newest `main`, that list would call a topic that somebody else published since the work started "removed" | Step: the script compares with the version the work started from (tried by hand; no automatic test) |
-| That list still does not compare the table titles, tab and section names or figure pictures of a topic, or anything of the pages by cancer, the Care Book lists or the review notes | Not yet covered: a person reads those changes in the files |
+| That list still does not compare the table titles, tab and section names or figure pictures of a topic, or anything of the pages by cancer, the Care Book lists or the review notes. A sentence moved to another place in the same document, and one of two identical sentences removed, do not show either | Not yet covered: a person reads those changes in the files |
 
 ## Learned in the other ARIA projects
 

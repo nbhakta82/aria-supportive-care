@@ -77,9 +77,12 @@ export function compare(before, after) {
     const has = new Set(is.map((i) => i.key))
     const gone = was.filter((i) => !has.has(i.key))
     const added = is.filter((i) => !had.has(i.key))
-    if (!gone.length && !added.length) continue
-    changes += gone.length + added.length
-    out.push(`\n### ${path}`, ...gone.map((i) => `- removed: ${i.text}`), ...added.map((i) => `- added: ${i.text}`))
+    // A file that comes or goes is named even when it holds nothing that is read above
+    const whole = [!(path in after) && '- removed: the whole file', !(path in before) && '- added: a new file'].filter(Boolean)
+    const lines = [...whole, ...gone.map((i) => `- removed: ${i.text}`), ...added.map((i) => `- added: ${i.text}`)]
+    if (!lines.length) continue
+    changes += lines.length
+    out.push(`\n### ${path}`, ...lines)
   }
   out.push(changes ? `\n${changes} sentences differ.` : 'No sentence that a reader sees has changed.')
   return out.join('\n')

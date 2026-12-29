@@ -65,8 +65,16 @@ test('a changed source is listed as the source, not as words of the box', () => 
 test('a file that is gone is listed as removed', () => {
   const document = 'content/X/documents/CARE.json'
   const report = compare({ [document]: JSON.stringify({ description: 'Hold the drug.' }), [path]: JSON.stringify(drawing()) }, {})
-  expect(report).toContain(`### ${document}\n- removed: Hold the drug.`)
+  expect(report).toContain(`### ${document}\n- removed: the whole file\n- removed: Hold the drug.`)
   expect(report).toContain('- removed: arrow: Symptoms? -> Monitoring (No)')
+})
+
+test('a file that comes or goes is named also when the list reads no sentence in it', () => {
+  const entry = 'content/X/documents/CAREBOOK_ENTRY.json'
+  const files = { [entry]: JSON.stringify({ itemName: 'Made up' }) }
+  expect(compare(files, {})).toBe(`\n### ${entry}\n- removed: the whole file\n\n1 sentences differ.`)
+  expect(compare({}, files)).toBe(`\n### ${entry}\n- added: a new file\n\n1 sentences differ.`)
+  expect(compare(files, files)).toBe(silent)
 })
 
 test('without --base the comparison is with origin/main', () => {
