@@ -52,11 +52,13 @@ Only when the lead asks ("let NAME publish without my approval", or stop it): ch
 
 ## Answers from experts
 
-`status` lists answers sent from the question form that are not yet handled; GitHub has already replied to the expert with what is missing or contradicts an earlier answer. When asked to handle them:
+The question form's **Send** button files answers in the private repository `nbhakta82/review-inbox` (only the lead can read it), one issue each, label `aria-supportive-care`: `gh issue list -R nbhakta82/review-inbox -l aria-supportive-care`. Its first lines say what was not answered and what differs from the same person's earlier answers. Never copy an answer into this public project beyond what the change needs, and record who answered only by name and role.
+
+`status` also lists answers opened as issues in this project; GitHub has already replied to the expert with what is missing or contradicts an earlier answer. When asked to handle answers:
 
 1. Read the issue and its comments, also later corrections. Use only answers whose question has not changed.
 2. **Clear answer:** make the change the question's option describes, record who answered and when, and use `finish`, not `publish`: the lead sees clinical changes that come from somebody's answers.
-3. **Unclear, contradicting or "something else":** ask the expert in a comment, or write a narrower follow-up question. Never choose for them.
+3. **Unclear, contradicting or "something else":** write a narrower follow-up question; for an answer sent privately, tell the lead what to ask. Never choose for them.
 4. Comment on the issue what was done, and close it when nothing is left.
 
 ## How much to check and review
