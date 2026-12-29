@@ -4,7 +4,7 @@ A question is written when the CPR contradicts itself, leaves a point open, or t
 
 Each question says, in plain words: what the pages show now, what is asked, what does not change, the options and what each would change, a suggestion only if a source supports it, and where in the CPR to look.
 
-**Answering:** open the form, choose answers, then "Download my answers" and email the file to Nickhill, or "Send through GitHub". **This project is public: anyone can read answers sent through GitHub, with your name.** To answer in private, use the email route. Nothing changes until the director decides; each change says where it comes from.
+**Answering:** open the form, choose answers, give your name and role, and press **Send** (no account needed). Send passes your name, role and answers through a web service (Cloudflare) to a private inbox on GitHub that only the director reads. If sending fails, press "Download my answers, to send by email" and email the file to Nickhill. Your answers stay in your browser, also after sending, until you press "Delete my answers"; on a shared computer, press it when you finish. Do not write anything about a real patient. **This project is public: anyone can read a comment or an issue opened on GitHub, with your name.** If an answer changes a page, your name may be recorded in this public project. Nothing changes until the director decides; each change says where it comes from.
 
 The form groups the questions by topic, and `#/review?topic=<slug>` opens it on one topic.
 

@@ -1,6 +1,8 @@
 """The pipeline must copy the CPR exactly and never drop a part of it. Needs pipeline/requirements.txt."""
 import json
+import os
 import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -93,6 +95,18 @@ class Pipeline(unittest.TestCase):
                     self.assertEqual(layout.layout(json.loads(plan.read_text(encoding="utf-8"))),
                                      json.loads((plan.parent / "pathway.json").read_text(encoding="utf-8")))
 
+    def test_a_changed_plan_gives_another_drawing(self):
+        plans = sorted(ROOT.glob("content/*/pathway-plan.json"))
+        self.assertTrue(plans)
+        for path in plans:
+            with self.subTest(path.parent.name):
+                plan = json.loads(path.read_text(encoding="utf-8"))  # a copy in memory: the file stays as it is
+                drawn = json.loads((path.parent / "pathway.json").read_text(encoding="utf-8"))
+                self.assertEqual(layout.layout(plan), drawn)
+                node = next(n for n in plan["nodes"] if n.get("text"))
+                node["text"] = [*node["text"], "Planted"]
+                self.assertNotEqual(layout.layout(plan), drawn)
+
     def block(self, topic, words):
         blocks = json.loads((ROOT / "sources" / topic / "cpr.json").read_text(encoding="utf-8"))["blocks"]
         return next(b for b in blocks if b.get("text", "").startswith(words))
@@ -119,6 +133,26 @@ class Gaps(unittest.TestCase):
                  "warnings": [item(9, "Never give X"), item(2, "Stop Y."), item(3, "Detail", harm="low"),
                               {"page": 4, "quote": "Drawn", "box": "a", "drawn": "Drawn"}]}
         self.assertEqual([i["page"] for i in gaps.rows(cases)], [2, 9])
+
+
+class Ignored(unittest.TestCase):
+    """What Git must not take up. Needs only git, so it also runs where the pipeline's packages are missing."""
+    def ignored(self, name):
+        # --no-index: a file that is saved already is judged by the patterns too
+        command = ["git", "-c", f"core.excludesFile={os.devnull}", "check-ignore", "--no-index", "-q", name]
+        code = subprocess.run(command, cwd=ROOT).returncode
+        self.assertIn(code, (0, 1))
+        return code == 0
+
+    def test_office_files_and_a_link_to_the_packages_are_ignored_and_the_pdfs_are_not(self):
+        # Nothing stands at docs/node_modules, so only the pattern without a slash, which takes a link too, matches it
+        for name in ("node_modules", "docs/node_modules", "sources/METH_SUPP/cpr.docx", "sources/NEW_SUPP/CPR Final.DOCX",
+                     "x/Old.DOC", "x/Old.ppt", "x/Slides.Pptx", "STATUS.md"):
+            with self.subTest(name):
+                self.assertTrue(self.ignored(name))
+        for name in ("sources/METH_SUPP/cpr.pdf", "public/cpr/METH_SUPP.pdf", "README.md"):
+            with self.subTest(name):
+                self.assertFalse(self.ignored(name))
 
 
 if __name__ == "__main__":

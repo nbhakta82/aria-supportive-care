@@ -1,11 +1,11 @@
 # Security and privacy
 
-Version 0.1.0.
+Version 0.2.1.
 
 | | |
 |---|---|
 | Patient data | None. The pages ask for none |
-| Stored data | The module stores nothing. The test site's question form keeps a reviewer's own answers and name in their browser until they send or delete them |
+| Stored data | The module stores nothing. The test site's question form keeps a reviewer's own answers, name and role in their browser until they delete them ("Delete my answers"); sending does not remove them |
 | Network | The module makes no requests of its own. Links open ARIA, Together, clinical tools and public guideline PDFs in new windows (`rel="noopener"`). The test site's question form (not part of the module) sends a reviewer's answers, only when they press Send, through a small service on Cloudflare to a private inbox only the director can read |
 | Text from documents | Escaped before display (`engine/text.js`); only `http` and `https` links are made |
 | Pathway drawing | Inserted as markup; written by `scripts/pathway.mjs`, which escapes all text. Publish only drawings from this pipeline |

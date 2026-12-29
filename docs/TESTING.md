@@ -4,11 +4,12 @@
 |---|---|---|
 | Content checks | For every topic: numbers of the pathway are in the CPR, quoted words are in the CPR, boxes open real sections, map and tools well formed, drawing up to date | `npm run check:content` |
 | Web tests (`tests/`) | For every topic: every box opens a section, every question has Yes and No, the way to every other topic, its row in the README. Pages and routes, pathway clicks and keys, text-only format, unknown addresses, safe text, ARIA's text sizes, documents' links | `npm test` |
-| Pipeline and team tools (`tests_tools/`) | For every topic the CPR as read, and the drawing laid out from its plan, equal the committed files; a part left off stops the build; a pathway needs global review; check-outs and rules | `python3 -m unittest discover -s tests_tools` |
+| Fixed rules in the code (`tests/rules.test.js`) | Only the colors of the ARIA Guide; the module takes its font from ARIA, sends nothing, stores nothing, imports nothing from the stand-in site, and uses `v-html` only in the files listed | `npm test` |
+| Pipeline and team tools (`tests_tools/`) | For every topic the CPR as read, and the drawing laid out from its plan, equal the committed files; a changed plan gives another drawing; a part left off stops the build; a pathway needs global review; Word and PowerPoint files are ignored; check-outs, rules and the website upload | `python3 -m unittest discover -s tests_tools` |
 | Browser journey | The one-file preview: every internal link; for every topic every pathway box, also at phone width (the list: every box, its text size, each card; then the whole drawing), the words under a card, Back to the box, the marked words, and "Other topics"; text inside boxes, widths, accessibility, console errors; `--external` checks outside links | `npm run preview:file && npm run e2e` |
 | Quotes of the map by cancer | Every quote is on its guideline page | `python3 pipeline/amg_map.py check` |
 
-On GitHub each pull request runs all of them except the last, rebuilds the documents and fails if they differ from the committed ones, lists the sentences that change, and keeps the preview file as a download.
+On GitHub each pull request runs all of them except the last (the browser journey only when something a page is made of has changed), rebuilds the documents and fails if they differ from the committed ones, lists the sentences that change, and keeps the preview file as a download.
 
 ## Acceptance test in ARIA
 
