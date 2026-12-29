@@ -9,7 +9,7 @@
  "start": {"section": "RESUSCITATION", "label": "the first hour"},
  "review": {
   "level": "global",
-  "note": "Pages built from the CPR; the pages themselves are not yet reviewed. The lead asked for the pathway on 27 December 2026. The CPR describes global context review as part of its method, but the files do not say when it was completed for this version: to be confirmed."
+  "note": "Pages built from the CPR; the pages themselves are not yet reviewed. The lead asked for the pathway on 27 December 2026. Content and context review complete (CPR 1.6), confirmed by the director of ARIA on 29 December 2026."
  },
  "pagesVersion": "0.1.0",
  "reviewed": false,

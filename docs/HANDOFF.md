@@ -40,7 +40,7 @@ Note that ARIA 6.3.0 already shows its topic view at `/care-book/supportive-care
 ## 3. Release gates
 
 - [ ] The clinical questions are answered (`#/review`), above all folinic acid with glucarpidase, fluids before anuria is checked, and dialysis (questions 1 to 4)
-- [ ] The same for pancreatitis and sepsis: their questions, box by box approval, every dose checked by a pharmacist, and confirmation that global review is complete
+- [ ] The same for pancreatitis and sepsis: their questions, box by box approval, and every dose checked by a pharmacist (global review of CPR 1.6 is complete for both: confirmed by the director of ARIA, 29 December 2026)
 - [ ] A clinician has approved the pathway wording box by box, and `reviewed` is set in `content/METH_SUPP/topic.json`
 - [ ] A pharmacist has checked every dose and time on the pages against the CPR
 - [ ] The map by cancer is reviewed, or the "by cancer" pages are left out
