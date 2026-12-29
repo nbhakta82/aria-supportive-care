@@ -1,9 +1,13 @@
 <!-- Written by pipeline/gaps.py --publish. Do not edit by hand. -->
 # What the drawings leave out
 
+**For expert review only. Not for clinical use.**
+
+List version: 093ffda0 (it changes whenever a line of the list changes)
+
 ## What this is
 
-Each pathway drawing is shorter than its Clinical Practice Recommendation (CPR), and AI helpers listed here what a drawing leaves out that could harm a child if a team followed only the drawing. No clinician has checked the list or the ratings, and a few lines say nearly the same thing twice. The text pages of each topic hold the CPR's full words, so the only question is what must be on the drawing.
+Each pathway drawing is shorter than its Clinical Practice Recommendation (CPR), and AI helpers listed here what a drawing leaves out that could harm a child if a team followed only the drawing. No clinician has checked the list or the ratings, and a few lines say nearly the same thing twice. The short description in the column "What is missing" was written by an AI helper and may leave out a condition (for example, "Delay debridement to 4 weeks" stands for "If possible, delay debridement until 4 weeks."). The guideline's own words stand beside it with the page; read the full passage in the CPR (linked under each topic) before you mark a line.
 
 ## What we ask you to do
 
@@ -17,17 +21,19 @@ For each line, mark one letter:
 
 1. [Download the Word table](https://github.com/nbhakta82/aria-supportive-care/raw/main/docs/Missing-from-the-drawings.docx).
 2. Write your name, role and the date at the top, and mark each line in the last column.
-3. Email the file to Nickhill. Do not put your answers in an issue or a comment: those are public.
+3. If you are unsure about a line, leave it blank or write your question beside it.
+4. Write nothing about a real patient.
+5. Email the file to Nickhill. Do not put your answers in an issue or a comment: those are public.
 
 You may take one topic and leave the others.
 
 ## What happens then
 
-Nothing changes until the director decides. A D becomes a change to the drawing, which is read a second time ([rule R8](../RULES.md)). How a T or an X is recorded is not built yet and is for the director to decide.
+Nothing changes until the director decides. A D that the director accepts becomes a change to the drawing, which is read a second time ([rule R8](../RULES.md)). How a T or an X is recorded is not built yet and is for the director to decide.
 
 ## Methotrexate-related nephrotoxicity: 42 lines
 
-[Open the drawing](https://nbhakta82.github.io/aria-supportive-care/#/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity) · [CPR (PDF)](../public/cpr/METH_SUPP.pdf)
+CPR version 1.6, October 2026 · [Open the drawing](https://nbhakta82.github.io/aria-supportive-care/#/care-book/supportive-care/topics/methotrexate-related-nephrotoxicity) · [CPR (PDF)](../public/cpr/METH_SUPP.pdf)
 
 | No. | What is missing | Page of the CPR | The guideline's words |
 |---|---|---|---|
@@ -76,7 +82,7 @@ Nothing changes until the director decides. A D becomes a change to the drawing,
 
 ## Pancreatitis: 6 lines
 
-[Open the drawing](https://nbhakta82.github.io/aria-supportive-care/#/care-book/supportive-care/topics/pancreatitis) · [CPR (PDF)](../public/cpr/PANC_SUPP.pdf)
+CPR version 1.6, September 2026 · [Open the drawing](https://nbhakta82.github.io/aria-supportive-care/#/care-book/supportive-care/topics/pancreatitis) · [CPR (PDF)](../public/cpr/PANC_SUPP.pdf)
 
 | No. | What is missing | Page of the CPR | The guideline's words |
 |---|---|---|---|
@@ -89,7 +95,7 @@ Nothing changes until the director decides. A D becomes a change to the drawing,
 
 ## Sepsis: 32 lines
 
-[Open the drawing](https://nbhakta82.github.io/aria-supportive-care/#/care-book/supportive-care/topics/sepsis) · [CPR (PDF)](../public/cpr/SEPSIS_SUPP.pdf)
+CPR version 1.6, June 2026 · [Open the drawing](https://nbhakta82.github.io/aria-supportive-care/#/care-book/supportive-care/topics/sepsis) · [CPR (PDF)](../public/cpr/SEPSIS_SUPP.pdf)
 
 | No. | What is missing | Page of the CPR | The guideline's words |
 |---|---|---|---|
