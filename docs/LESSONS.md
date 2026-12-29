@@ -40,7 +40,9 @@ These are the ARIA supportive care pages, and this is an index of what has gone 
 | "Explain first" is not an answer that differs from a later one | Check: `tests_tools/test_answers.py` |
 | A reply to an expert must keep signs such as < and > | Not yet covered |
 | An expert must be told truly who can read an answer | Person |
-| The list of what readers are told differently (`scripts/clinical-effect.mjs`) does not compare the panel text under a card's title, or the arrows with their Yes and No | Not yet covered |
+| The list of what readers are told differently (`scripts/clinical-effect.mjs`) did not compare the panel text under a card's title, or the arrows with their Yes and No | Check: it compares both, and lists files that were removed; `tests/effect.test.js` |
+| Compared with the newest `main`, that list would call a topic that somebody else published since the work started "removed" | Step: the script compares with the version the work started from (tried by hand; no automatic test) |
+| That list still does not compare the table titles, tab and section names or figure pictures of a topic, or anything of the pages by cancer, the Care Book lists or the review notes | Not yet covered: a person reads those changes in the files |
 
 ## Learned in the other ARIA projects
 
