@@ -903,7 +903,8 @@
    "linked": [],
    "followup": false,
    "topic": "PANC_SUPP",
-   "number": 26
+   "number": 26,
+   "settled": "29 December 2026"
   },
   {
    "id": "panc-combined-nutrition",
@@ -1396,7 +1397,8 @@
    "linked": [],
    "followup": false,
    "topic": "SEPSIS_SUPP",
-   "number": 42
+   "number": 42,
+   "settled": "29 December 2026"
   },
   {
    "id": "sep-bundle-scope",
