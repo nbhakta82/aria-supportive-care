@@ -8,6 +8,7 @@ Working supportive care pages for the [ARIA Guide](https://aria.stjude.org), bui
 
 - **Open the pages:** https://nbhakta82.github.io/aria-supportive-care/
 - **Clinical experts, please answer:** https://nbhakta82.github.io/aria-supportive-care/#/review
+- **Clinical experts, please mark what the drawings leave out:** [the list](docs/MISSING-FROM-THE-DRAWINGS.md). Download its Word table, mark each line D, T or X, and email the file to Nickhill.
 - **One file to download or email:** https://github.com/nbhakta82/aria-supportive-care/releases/latest/download/ARIA-supportive-care.html
 - **See who is working on what:** https://github.com/nbhakta82/aria-supportive-care/issues?q=is%3Aopen+label%3Acheck-out
 
@@ -61,6 +62,7 @@ Both formats use the same documents, so a topic moves from text to graphical wit
 | Read | For |
 |---|---|
 | [Working together](docs/WORKING-TOGETHER.md) | Comment, change something, approve. You do not need to program |
+| [What the drawings leave out](docs/MISSING-FROM-THE-DRAWINGS.md) | **Lines for the team to mark:** what a pathway drawing does not say and could harm a child. Download the Word table there, mark each line and email it to Nickhill |
 | [Add a topic](docs/ADD-A-TOPIC.md) | **What the topic team sends:** the CPR as PDF and Word, and whether global review is done |
 | [Pathway design](docs/PATHWAY-DESIGN.md) | The rules of the graphical format and the choices made for methotrexate |
 | [Lessons](docs/LESSONS.md) | What went wrong or nearly did, and what stops it next time |
