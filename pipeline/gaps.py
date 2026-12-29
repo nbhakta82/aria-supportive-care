@@ -7,6 +7,7 @@ Reads sources/<KEY>/cases.json. A private copy is one Word file, in a folder out
 The team's copy is a page and a Word table of every topic, public by the director's decision of 29 December 2026.
 """
 import argparse
+import hashlib
 import io
 import json
 import re
@@ -20,6 +21,14 @@ TABLE = 'docs/Missing-from-the-drawings.docx'
 SITE = 'https://nbhakta82.github.io/aria-supportive-care/#/care-book/supportive-care/topics/'
 DOWNLOAD = f'https://github.com/nbhakta82/aria-supportive-care/raw/main/{TABLE}'
 MARKS = {'D': 'must be on the drawing', 'T': 'the text page is enough', 'X': 'not a real concern'}
+PURPOSE = 'For expert review only. Not for clinical use.'
+# A short description that drops a condition, shown to the reader as long as the list still holds it
+EXAMPLE = ('Delay debridement to 4 weeks', 'If possible, delay debridement until 4 weeks.')
+
+
+def passage(quote):
+    """What makes two quotes the same passage: case, spacing and end punctuation do not; every sign and number does."""
+    return ' '.join(quote.lower().split()).rstrip(' .,;:')
 
 
 def rows(cases, every=False):
@@ -28,7 +37,7 @@ def rows(cases, every=False):
     found = {}
     for item in sorted(items, key=lambda i: i.get('harm') != 'high'):
         if item.get('not_drawn') and (every or item.get('harm') == 'high'):
-            found.setdefault((item['page'], re.sub(r'\W+', '', item['quote'].lower())), item)
+            found.setdefault((item['page'], passage(item['quote'])), item)
     return sorted(found.values(), key=lambda i: (i.get('harm') != 'high', i['page']))
 
 
@@ -44,12 +53,29 @@ def read(key, every=False):
     return recipe, rows(cases, every)
 
 
-def write(topics, path, every=False, team=False):
-    """The Word table. The team's copy also has a line for the reader's name and numbers its lines."""
+def cpr_version(key):
+    info = json.loads((ROOT / 'content' / key / 'cpr-info.json').read_text(encoding='utf-8'))
+    return f"CPR version {info['version']}, {info['updated']}"
+
+
+def list_version(topics):
+    """Eight characters that change when any line of any topic changes. topics: (key, lines)."""
+    lines = [[key, i['page'], i.get('say', ''), plain(i['quote'])] for key, items in topics for i in items]
+    return hashlib.sha256(json.dumps(lines).encode('utf-8')).hexdigest()[:8]
+
+
+def version_line(version):
+    return f'List version: {version} (it changes whenever a line of the list changes)'
+
+
+def write(topics, path, every=False, version=None):
+    """The Word table. topics: (name, lines, CPR version). With a list version it is the team's copy: it says what
+    it is for, has a line for the reader's name, numbers its lines and names the CPR versions."""
     from docx import Document
     from docx.enum.section import WD_ORIENT
     from docx.shared import Inches, Pt
 
+    team = version is not None
     doc = Document()
     page = doc.sections[0]
     page.orientation = WD_ORIENT.LANDSCAPE
@@ -57,8 +83,11 @@ def write(topics, path, every=False, team=False):
     page.left_margin = page.right_margin = page.top_margin = page.bottom_margin = Inches(0.6)
     doc.styles['Normal'].font.name = 'Arial'
     doc.styles['Normal'].font.size = Pt(9)
+    if team:
+        doc.add_paragraph(PURPOSE)
     doc.add_heading('What the drawings do not say', level=1)
     if team:
+        doc.add_paragraph(version_line(version))
         doc.add_paragraph('Name: ______________________    Role: ______________________    Date: ______________')
     doc.add_paragraph(
         f'For each line, please mark one: {"; ".join(f"{mark} = {means}" for mark, means in MARKS.items())}. '
@@ -66,10 +95,15 @@ def write(topics, path, every=False, team=False):
            'The harmful ones come first. ' if every else
            'AI helpers found these and rated them as possible harm if a team followed only the drawing. '
            'Those they rated harmless are left out. ')
-        + 'No clinician has checked the list or the ratings, and a few lines say nearly the same thing twice.')
+        + 'No clinician has checked the list or the ratings, and a few lines say nearly the same thing twice.'
+        + (' The short description under "What is missing" was written by an AI helper and may leave out a condition, '
+           "so read the guideline's words beside it and the full passage in the CPR before you mark a line."
+           if team else ''))
     widths = [Inches(w) for w in ([0.45, 2.7, 0.5, 5.15, 1.0] if team else [2.8, 0.5, 5.5, 1.0])]
-    for name, lines in topics:
+    for name, lines, cpr in topics:
         doc.add_heading(f'{name}: {len(lines)} lines', level=2)
+        if team:
+            doc.add_paragraph(cpr)
         table = doc.add_table(rows=1, cols=len(widths))
         table.style = 'Light Grid Accent 1'
         head = ['What is missing', 'Page', "Guideline's words", 'D, T or X']
@@ -91,17 +125,25 @@ def cell(text):
 
 
 def page(topics):
-    """The team's page. No date of today: the same cases.json give the same text."""
+    """The team's page. topics: (key, recipe, CPR version, lines). No date of today: the same files give the same text."""
+    held = any((i.get('say'), plain(i['quote'])) == EXAMPLE for *_, lines in topics for i in lines)
+    example = f' (for example, "{EXAMPLE[0]}" stands for "{EXAMPLE[1]}")' if held else ''
     text = [
         '<!-- Written by pipeline/gaps.py --publish. Do not edit by hand. -->',
         '# What the drawings leave out',
+        '',
+        f'**{PURPOSE}**',
+        '',
+        version_line(list_version([(key, lines) for key, _, _, lines in topics])),
         '',
         '## What this is',
         '',
         'Each pathway drawing is shorter than its Clinical Practice Recommendation (CPR), and AI helpers listed here what '
         'a drawing leaves out that could harm a child if a team followed only the drawing. No clinician has checked the '
-        "list or the ratings, and a few lines say nearly the same thing twice. The text pages of each topic hold the CPR's "
-        'full words, so the only question is what must be on the drawing.',
+        'list or the ratings, and a few lines say nearly the same thing twice. The short description in the column '
+        f'"What is missing" was written by an AI helper and may leave out a condition{example}. The guideline\'s own '
+        'words stand beside it with the page; read the full passage in the CPR (linked under each topic) before you '
+        'mark a line.',
         '',
         '## What we ask you to do',
         '',
@@ -113,21 +155,24 @@ def page(topics):
         '',
         f'1. [Download the Word table]({DOWNLOAD}).',
         '2. Write your name, role and the date at the top, and mark each line in the last column.',
-        '3. Email the file to Nickhill. Do not put your answers in an issue or a comment: those are public.',
+        '3. If you are unsure about a line, leave it blank or write your question beside it.',
+        '4. Write nothing about a real patient.',
+        '5. Email the file to Nickhill. Do not put your answers in an issue or a comment: those are public.',
         '',
         'You may take one topic and leave the others.',
         '',
         '## What happens then',
         '',
-        'Nothing changes until the director decides. A D becomes a change to the drawing, which is read a second time '
-        '([rule R8](../RULES.md)). How a T or an X is recorded is not built yet and is for the director to decide.',
+        'Nothing changes until the director decides. A D that the director accepts becomes a change to the drawing, '
+        'which is read a second time ([rule R8](../RULES.md)). How a T or an X is recorded is not built yet and is for '
+        'the director to decide.',
     ]
-    for key, recipe, lines in topics:
+    for key, recipe, cpr, lines in topics:
         text += [
             '',
             f"## {recipe['name']}: {len(lines)} lines",
             '',
-            f"[Open the drawing]({SITE}{recipe['slug']}) · [CPR (PDF)](../public/cpr/{key}.pdf)",
+            f"{cpr} · [Open the drawing]({SITE}{recipe['slug']}) · [CPR (PDF)](../public/cpr/{key}.pdf)",
             '',
             "| No. | What is missing | Page of the CPR | The guideline's words |",
             '|---|---|---|---|',
@@ -148,17 +193,21 @@ def words(path):
 
 def publish():
     """The team's two files, for every topic that has patient cases, in the order of their keys."""
-    topics = [(key, *read(key)) for key in sorted(p.parent.name for p in ROOT.glob('sources/*/cases.json'))]
+    topics = []
+    for key in sorted(p.parent.name for p in ROOT.glob('sources/*/cases.json')):
+        recipe, lines = read(key)
+        topics.append((key, recipe, cpr_version(key), lines))
     (ROOT / PAGE).write_bytes(page(topics).encode('utf-8'))
     # A Word file differs in its bytes each time it is saved: write it only when its words change
     new = io.BytesIO()
-    write([(recipe['name'], lines) for _, recipe, lines in topics], new, team=True)
+    write([(recipe['name'], lines, cpr) for _, recipe, cpr, lines in topics], new,
+          version=list_version([(key, lines) for key, _, _, lines in topics]))
     path = ROOT / TABLE
     same = path.is_file() and words(path) == words(new)
     if not same:
         path.write_bytes(new.getvalue())
     print(f'{PAGE} written; {TABLE} {"left as it is (same words)" if same else "written"}: '
-          + ', '.join(f"{recipe['name']} {len(lines)}" for _, recipe, lines in topics))
+          + ', '.join(f"{recipe['name']} {len(lines)}" for _, recipe, _, lines in topics))
 
 
 def main(argv=None):
@@ -181,10 +230,10 @@ def main(argv=None):
     topics = []
     for key in args.topics:
         recipe, lines = read(key, args.all)
-        topics.append((recipe['name'], lines))
-    path = out / f'Missing from the drawings - {", ".join(n for n, _ in topics)} - {date.today()}.docx'
+        topics.append((recipe['name'], lines, None))
+    path = out / f'Missing from the drawings - {", ".join(t[0] for t in topics)} - {date.today()}.docx'
     write(topics, path, args.all)
-    print(f'{path}: ' + ', '.join(f'{name} {len(lines)}' for name, lines in topics))
+    print(f'{path}: ' + ', '.join(f'{name} {len(lines)}' for name, lines, _ in topics))
 
 
 if __name__ == '__main__':

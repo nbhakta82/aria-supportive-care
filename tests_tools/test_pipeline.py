@@ -3,6 +3,7 @@ import contextlib
 import io
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -140,7 +141,7 @@ class Pipeline(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             copy = Path(folder)
             (copy / "docs").mkdir()
-            for path in [*ROOT.glob("sources/*/cases.json"), *ROOT.glob("content/*/topic.json")]:
+            for path in [*ROOT.glob("sources/*/cases.json"), *ROOT.glob("content/*/*.json")]:
                 (copy / path.relative_to(ROOT)).parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(path, copy / path.relative_to(ROOT))
             if plant:
@@ -179,6 +180,10 @@ class Pipeline(unittest.TestCase):
         self.assertIn("Planted line", text)
         self.assertNotEqual((ROOT / gaps.PAGE).read_text(encoding="utf-8"), text)
         self.assertNotEqual(self.words(ROOT / gaps.TABLE), words)
+        # A returned file is matched to its list by the version, the same in both files
+        version = lambda text: re.search(r"List version: ([0-9a-f]{8})", text)[1]
+        self.assertEqual(version(str(words)), version(text))
+        self.assertNotEqual(version(text), version((ROOT / gaps.PAGE).read_text(encoding="utf-8")))
 
     def test_publishing_again_rewrites_the_word_file_only_when_its_words_change(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -205,6 +210,12 @@ class Pipeline(unittest.TestCase):
                 path.write_text(json.dumps(cases), encoding="utf-8")
                 gaps.publish()
                 self.assertIn("Planted line", str(self.words(table)))
+                # A new CPR version changes a line above the tables, and no line of the list
+                path = copy / "content" / TOPIC / "cpr-info.json"
+                info = json.loads(path.read_text(encoding="utf-8"))
+                path.write_text(json.dumps({**info, "version": "99.9"}), encoding="utf-8")
+                gaps.publish()
+                self.assertIn("CPR version 99.9", str(self.words(table)))
 
 
 class Gaps(unittest.TestCase):
@@ -214,6 +225,25 @@ class Gaps(unittest.TestCase):
                  "warnings": [item(9, "Never give X"), item(2, "Stop Y."), item(3, "Detail", harm="low"),
                               {"page": 4, "quote": "Drawn", "box": "a", "drawn": "Drawn"}]}
         self.assertEqual([i["page"] for i in gaps.rows(cases)], [2, 9])
+
+    def test_lines_that_differ_by_a_sign_or_a_number_are_both_kept(self):
+        def lines(*quotes):
+            items = [{"page": 9, "quote": q, "not_drawn": "missing", "harm": "high"} for q in quotes]
+            return len(gaps.rows({"cases": [], "warnings": items}))
+
+        for a, b in (("<5", ">5"), ("≥10%", "10%"), ("≥10%", "≤10%"), ("0.5 mg", "5 mg"), ("5 mg/kg", "5 mg")):
+            with self.subTest(a=a, b=b):
+                self.assertEqual(lines(a, b), 2)
+        self.assertEqual(lines("Never give X.", "never  give\nx", "Never give X:"), 1)
+
+    def test_the_list_version_changes_with_any_line(self):
+        line = {"page": 9, "say": "Hold X", "quote": "Hold X if >5."}
+        version = gaps.list_version([("A", [line])])
+        self.assertEqual(gaps.list_version([("A", [dict(line)])]), version)
+        for change in ({"page": 10}, {"say": "Stop X"}, {"quote": "Hold X if <5."}):
+            with self.subTest(change):
+                self.assertNotEqual(gaps.list_version([("A", [{**line, **change}])]), version)
+        self.assertNotEqual(gaps.list_version([("A", [line, line])]), version)
 
     def test_a_private_copy_is_never_written_inside_the_project(self):
         for folder in (ROOT, ROOT / "docs"):
