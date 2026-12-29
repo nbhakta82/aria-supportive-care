@@ -63,6 +63,7 @@ Both formats use the same documents, so a topic moves from text to graphical wit
 | [Working together](docs/WORKING-TOGETHER.md) | Comment, change something, approve. You do not need to program |
 | [Add a topic](docs/ADD-A-TOPIC.md) | **What the topic team sends:** the CPR as PDF and Word, and whether global review is done |
 | [Pathway design](docs/PATHWAY-DESIGN.md) | The rules of the graphical format and the choices made for methotrexate |
+| [Lessons](docs/LESSONS.md) | What went wrong or nearly did, and what stops it next time |
 | [Questions for experts](docs/QUESTIONS.md) | How open points are asked and answered |
 | [Compare with ARIA](docs/COMPARE-WITH-ARIA.md) | Page by page against the running ARIA Guide, required for every new topic: [methotrexate](docs/aria-comparison/METH_SUPP.md), [pancreatitis](docs/aria-comparison/PANC_SUPP.md), [sepsis](docs/aria-comparison/SEPSIS_SUPP.md) |
 | [Redesign options](docs/UI-PROPOSALS.md) | Options for the director to decide, with clickable mock-ups |
