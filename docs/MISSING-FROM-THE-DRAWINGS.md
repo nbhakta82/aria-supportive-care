@@ -5,9 +5,17 @@
 
 List version: 093ffda0 (it changes whenever a line of the list changes)
 
+The same list can be read on the test site: https://nbhakta82.github.io/aria-supportive-care/#/left-out
+
 ## What this is
 
-Each pathway drawing is shorter than its Clinical Practice Recommendation (CPR), and AI helpers listed here what a drawing leaves out that could harm a child if a team followed only the drawing. No clinician has checked the list or the ratings, and a few lines say nearly the same thing twice. The short description in the column "What is missing" was written by an AI helper and may leave out a condition (for example, "Delay debridement to 4 weeks" stands for "If possible, delay debridement until 4 weeks."). The guideline's own words stand beside it with the page; read the full passage in the CPR (linked under each topic) before you mark a line.
+Each pathway drawing is shorter than its Clinical Practice Recommendation (CPR). AI helpers listed what each drawing leaves out. They rated each line: could it harm a child if a team followed only the drawing? The lines they rated as possible harm are listed. Those they rated harmless are left out.
+
+No clinician has checked the list or the ratings. A few lines say nearly the same thing twice.
+
+An AI helper wrote the short description of each line. It may leave out a condition. For example, "Delay debridement to 4 weeks" stands for "If possible, delay debridement until 4 weeks."
+
+Each line also shows the guideline's own words and the page of the CPR. Read the full passage in the CPR before you judge a line.
 
 ## What we ask you to do
 
@@ -19,7 +27,7 @@ For each line, mark one letter:
 
 ## How
 
-1. [Download the Word table](https://github.com/nbhakta82/aria-supportive-care/raw/main/docs/Missing-from-the-drawings.docx).
+1. [Download the Word table](https://github.com/nbhakta82/aria-supportive-care/raw/main/docs/Missing-from-the-drawings.docx): a Word file of the same lines, with a column to mark each one.
 2. Write your name, role and the date at the top, and mark each line in the last column.
 3. If you are unsure about a line, leave it blank or write your question beside it.
 4. Write nothing about a real patient.

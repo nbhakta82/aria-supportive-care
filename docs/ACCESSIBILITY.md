@@ -6,7 +6,7 @@ Target: WCAG 2.2 AA, as for the other ARIA prototypes.
 
 | Check | Result |
 |---|---|
-| Automated check (axe) of 11 kinds of page at 1440 and 390 pixels | No serious or critical finding (`e2e/journey.mjs`) |
+| Automated check (axe) of every kind of page, the question form and the list of what the drawings leave out included, at 1440 and 390 pixels | No serious or critical finding (`e2e/journey.mjs`) |
 | Sideways scrolling of the page at 1440, 1024 and 390 pixels | None; the pathway and wide tables scroll inside their own box |
 | Pathway by keyboard | Tab reaches each clickable box, Enter and Space open it |
 | Contrast | Colors of ARIA, with a darker grey where ARIA's is too faint |

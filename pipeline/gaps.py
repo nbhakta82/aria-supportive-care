@@ -4,7 +4,8 @@
     python3 pipeline/gaps.py --publish                                  the team's copy, in docs/
 
 Reads sources/<KEY>/cases.json. A private copy is one Word file, in a folder outside the project: it is public.
-The team's copy is a page and a Word table of every topic, public by the director's decision of 29 December 2026.
+The team's copy is a page and a Word table of every topic, public by the director's decision of 29 December 2026,
+and the same lines for the page #/left-out of the test site.
 """
 import argparse
 import hashlib
@@ -18,7 +19,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PAGE = 'docs/MISSING-FROM-THE-DRAWINGS.md'
 TABLE = 'docs/Missing-from-the-drawings.docx'
+LIST = 'src/host/left-out.json'
+ON_THE_SITE = 'https://nbhakta82.github.io/aria-supportive-care/#/left-out'
 SITE = 'https://nbhakta82.github.io/aria-supportive-care/#/care-book/supportive-care/topics/'
+# The kinds of warning a line of cases.json can have; a line without one of these stands under 'other'
+KINDS = ('never', 'stop', 'escalate', 'time', 'dose', 'other')
 DOWNLOAD = f'https://github.com/nbhakta82/aria-supportive-care/raw/main/{TABLE}'
 MARKS = {'D': 'must be on the drawing', 'T': 'the text page is enough', 'X': 'not a real concern'}
 PURPOSE = 'For expert review only. Not for clinical use.'
@@ -50,6 +55,10 @@ def read(key, every=False):
     """The recipe of a topic and its lines."""
     recipe = json.loads((ROOT / 'content' / key / 'topic.json').read_text(encoding='utf-8'))
     cases = json.loads((ROOT / 'sources' / key / 'cases.json').read_text(encoding='utf-8'))
+    # A line that says "this child" means the made-up child of its case: the test site shows who that is
+    for case in cases['cases']:
+        for item in case['must']:
+            item['case'] = {'id': case['id'], 'child': case['child']}
     return recipe, rows(cases, every)
 
 
@@ -89,16 +98,18 @@ def write(topics, path, every=False, version=None):
     if team:
         doc.add_paragraph(version_line(version))
         doc.add_paragraph('Name: ______________________    Role: ______________________    Date: ______________')
-    doc.add_paragraph(
-        f'For each line, please mark one: {"; ".join(f"{mark} = {means}" for mark, means in MARKS.items())}. '
-        + ('AI helpers found these and rated each as harmful or not if a team followed only the drawing. '
-           'The harmful ones come first. ' if every else
-           'AI helpers found these and rated them as possible harm if a team followed only the drawing. '
-           'Those they rated harmless are left out. ')
-        + 'No clinician has checked the list or the ratings, and a few lines say nearly the same thing twice.'
-        + (' The short description under "What is missing" was written by an AI helper and may leave out a condition, '
-           "so read the guideline's words beside it and the full passage in the CPR before you mark a line."
-           if team else ''))
+    marking = f'For each line, please mark one: {"; ".join(f"{mark} = {means}" for mark, means in MARKS.items())}.'
+    if team:
+        for text in (marking, *about([lines for _, lines, _ in topics]).split('\n\n')):
+            doc.add_paragraph(text)
+    else:
+        doc.add_paragraph(
+            f'{marking} '
+            + ('AI helpers found these and rated each as harmful or not if a team followed only the drawing. '
+               'The harmful ones come first. ' if every else
+               'AI helpers found these and rated them as possible harm if a team followed only the drawing. '
+               'Those they rated harmless are left out. ')
+            + 'No clinician has checked the list or the ratings, and a few lines say nearly the same thing twice.')
     widths = [Inches(w) for w in ([0.45, 2.7, 0.5, 5.15, 1.0] if team else [2.8, 0.5, 5.5, 1.0])]
     for name, lines, cpr in topics:
         doc.add_heading(f'{name}: {len(lines)} lines', level=2)
@@ -124,10 +135,23 @@ def cell(text):
     return '<br>'.join(re.sub(r'([\\`*_|<~])', r'\\\1', line) for line in text.split('\n'))
 
 
+def about(lists):
+    """What the list is: the same words on the team's page, in its Word table and on the test site. lists: the lines
+    of each topic. A blank line parts the paragraphs."""
+    held = any((i.get('say'), plain(i['quote'])) == EXAMPLE for lines in lists for i in lines)
+    example = f' For example, "{EXAMPLE[0]}" stands for "{EXAMPLE[1]}"' if held else ''
+    return '\n\n'.join((
+        'Each pathway drawing is shorter than its Clinical Practice Recommendation (CPR). AI helpers listed what each '
+        'drawing leaves out. They rated each line: could it harm a child if a team followed only the drawing? The lines '
+        'they rated as possible harm are listed. Those they rated harmless are left out.',
+        'No clinician has checked the list or the ratings. A few lines say nearly the same thing twice.',
+        'An AI helper wrote the short description of each line. It may leave out a condition.' + example,
+        "Each line also shows the guideline's own words and the page of the CPR. Read the full passage in the CPR "
+        'before you judge a line.'))
+
+
 def page(topics):
     """The team's page. topics: (key, recipe, CPR version, lines). No date of today: the same files give the same text."""
-    held = any((i.get('say'), plain(i['quote'])) == EXAMPLE for *_, lines in topics for i in lines)
-    example = f' (for example, "{EXAMPLE[0]}" stands for "{EXAMPLE[1]}")' if held else ''
     text = [
         '<!-- Written by pipeline/gaps.py --publish. Do not edit by hand. -->',
         '# What the drawings leave out',
@@ -136,14 +160,11 @@ def page(topics):
         '',
         version_line(list_version([(key, lines) for key, _, _, lines in topics])),
         '',
+        f'The same list can be read on the test site: {ON_THE_SITE}',
+        '',
         '## What this is',
         '',
-        'Each pathway drawing is shorter than its Clinical Practice Recommendation (CPR), and AI helpers listed here what '
-        'a drawing leaves out that could harm a child if a team followed only the drawing. No clinician has checked the '
-        'list or the ratings, and a few lines say nearly the same thing twice. The short description in the column '
-        f'"What is missing" was written by an AI helper and may leave out a condition{example}. The guideline\'s own '
-        'words stand beside it with the page; read the full passage in the CPR (linked under each topic) before you '
-        'mark a line.',
+        about([lines for *_, lines in topics]),
         '',
         '## What we ask you to do',
         '',
@@ -153,7 +174,7 @@ def page(topics):
         '',
         '## How',
         '',
-        f'1. [Download the Word table]({DOWNLOAD}).',
+        f'1. [Download the Word table]({DOWNLOAD}): a Word file of the same lines, with a column to mark each one.',
         '2. Write your name, role and the date at the top, and mark each line in the last column.',
         '3. If you are unsure about a line, leave it blank or write your question beside it.',
         '4. Write nothing about a real patient.',
@@ -191,13 +212,38 @@ def words(path):
             [[[c.text for c in row.cells] for row in table.rows] for table in doc.tables])
 
 
-def publish():
-    """The team's two files, for every topic that has patient cases, in the order of their keys."""
+def site_list(topics):
+    """What the test site shows: the lines of page() under the same numbers, with their kind and what the drawing says."""
+    return json.dumps({
+        'comment': 'Written by pipeline/gaps.py --publish. Do not edit by hand.',
+        'purpose': PURPOSE,
+        'version': list_version([(key, lines) for key, _, _, lines in topics]),
+        'about': about([lines for *_, lines in topics]),
+        'topics': [{
+            'key': key, 'slug': recipe['slug'], 'name': recipe['name'], 'cpr': cpr,
+            'lines': [{'number': number, 'kind': item.get('type') if item.get('type') in KINDS else 'other',
+                       'say': item.get('say', ''), 'page': item['page'], 'quote': plain(item['quote']),
+                       'not_drawn': item['not_drawn'], **({'case': item['case']} if 'case' in item else {})}
+                      for number, item in enumerate(lines, 1)],
+        } for key, recipe, cpr, lines in topics],
+    }, ensure_ascii=False, indent=1) + '\n'
+
+
+def collect():
+    """(key, recipe, CPR version, lines) of every topic that has patient cases, in the order of their keys."""
     topics = []
     for key in sorted(p.parent.name for p in ROOT.glob('sources/*/cases.json')):
         recipe, lines = read(key)
         topics.append((key, recipe, cpr_version(key), lines))
-    (ROOT / PAGE).write_bytes(page(topics).encode('utf-8'))
+    return topics
+
+
+def publish():
+    """The team's three files, for every topic that has patient cases."""
+    topics = collect()
+    for name, text in ((PAGE, page(topics)), (LIST, site_list(topics))):
+        (ROOT / name).parent.mkdir(parents=True, exist_ok=True)
+        (ROOT / name).write_bytes(text.encode('utf-8'))
     # A Word file differs in its bytes each time it is saved: write it only when its words change
     new = io.BytesIO()
     write([(recipe['name'], lines, cpr) for _, recipe, cpr, lines in topics], new,
@@ -206,7 +252,7 @@ def publish():
     same = path.is_file() and words(path) == words(new)
     if not same:
         path.write_bytes(new.getvalue())
-    print(f'{PAGE} written; {TABLE} {"left as it is (same words)" if same else "written"}: '
+    print(f'{PAGE} and {LIST} written; {TABLE} {"left as it is (same words)" if same else "written"}: '
           + ', '.join(f"{recipe['name']} {len(lines)}" for _, recipe, _, lines in topics))
 
 
@@ -215,7 +261,7 @@ def main(argv=None):
     parser.add_argument('topics', nargs='*', metavar='KEY')
     parser.add_argument('--out', type=Path, help='a folder outside the project, for a private copy')
     parser.add_argument('--all', action='store_true', help='also the lines rated harmless, after the harmful ones')
-    parser.add_argument('--publish', action='store_true', help=f"write the team's copy: {PAGE} and {TABLE}")
+    parser.add_argument('--publish', action='store_true', help=f"write the team's copy: {PAGE}, {TABLE} and {LIST}")
     args = parser.parse_args(argv)
     if args.publish:
         if args.topics or args.out or args.all:

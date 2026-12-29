@@ -123,6 +123,7 @@ const infoAreas = [...new Set(form.information.map((i) => i.topic))]
     <h1>Questions for clinical experts{{ topic ? ': ' + nameOf(topic) : '' }}</h1>
     <p v-if="changed.length" class="alert alert-warning">The words of question {{ changed.join(', ') }} have changed since you answered. Please answer again.</p>
     <p class="s-lead">These topic pages are drafts. In {{ form.items.length }} places a guideline (CPR) disagrees with itself, leaves a point open, or our pathway needs your word.{{ ' ' }}<template v-if="settled.length">{{ settled.length }} have an answer; <strong>{{ open.length }} {{ open.length === 1 ? 'is' : 'are' }} still open</strong>. </template>Please tell us what is right. You can answer as many or as few as you like.</p>
+    <p class="no-print"><RouterLink to="/left-out">What the drawings leave out</RouterLink> is listed on its own page, to read; it is not part of this form.</p>
 
     <p class="no-print"><button type="button" class="btn btn-primary" @click="toQuestions">Start with the questions ({{ visible.length }})</button></p>
 

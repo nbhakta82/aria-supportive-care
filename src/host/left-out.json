@@ -1,0 +1,864 @@
+{
+ "comment": "Written by pipeline/gaps.py --publish. Do not edit by hand.",
+ "purpose": "For expert review only. Not for clinical use.",
+ "version": "093ffda0",
+ "about": "Each pathway drawing is shorter than its Clinical Practice Recommendation (CPR). AI helpers listed what each drawing leaves out. They rated each line: could it harm a child if a team followed only the drawing? The lines they rated as possible harm are listed. Those they rated harmless are left out.\n\nNo clinician has checked the list or the ratings. A few lines say nearly the same thing twice.\n\nAn AI helper wrote the short description of each line. It may leave out a condition. For example, \"Delay debridement to 4 weeks\" stands for \"If possible, delay debridement until 4 weeks.\"\n\nEach line also shows the guideline's own words and the page of the CPR. Read the full passage in the CPR before you judge a line.",
+ "topics": [
+  {
+   "key": "METH_SUPP",
+   "slug": "methotrexate-related-nephrotoxicity",
+   "name": "Methotrexate-related nephrotoxicity",
+   "cpr": "CPR version 1.6, October 2026",
+   "lines": [
+    {
+     "number": 1,
+     "kind": "other",
+     "say": "Examine for mucositis, jaundice and pleural effusion before starting",
+     "page": 10,
+     "quote": "Physical examination for mucositis, jaundice, pleural effusions",
+     "not_drawn": "partly: the drawing says only 'Baseline assessment'; effusion, mucositis and jaundice are not named",
+     "case": {
+      "id": "C1",
+      "child": "9-year-old with ALL due today for 5 g/m2 methotrexate over 24 hours. Takes omeprazole, ibuprofen for pain, co-trimoxazole and fluconazole. New dullness at one lung base. Urine pH 6, specific gravity 1.020 after 2 hours of fluids."
+     }
+    },
+    {
+     "number": 2,
+     "kind": "never",
+     "say": "Review medicines; no NSAIDs or PPIs",
+     "page": 10,
+     "quote": "Review medications to ensure no interacting medications are used (eg, non-steroidal anti-inflammatories, proton pump inhibitors).",
+     "not_drawn": "partly: 'Avoid interacting medicines' is written only under During HDMTX, names none, and no medicine review before the infusion is asked",
+     "case": {
+      "id": "C1",
+      "child": "9-year-old with ALL due today for 5 g/m2 methotrexate over 24 hours. Takes omeprazole, ibuprofen for pain, co-trimoxazole and fluconazole. New dullness at one lung base. Urine pH 6, specific gravity 1.020 after 2 hours of fluids."
+     }
+    },
+    {
+     "number": 3,
+     "kind": "escalate",
+     "say": "Falling urine output is a warning sign",
+     "page": 10,
+     "quote": "Decreased urine output or anuresis",
+     "not_drawn": "falling urine output is not a sign anywhere on this way; only 'anuric?' is asked, further down",
+     "case": {
+      "id": "C9",
+      "child": "5-year-old in a hospital that cannot measure methotrexate. 30 hours after the start, creatinine is 40% above baseline, urine output is falling and mouth sores are starting."
+     }
+    },
+    {
+     "number": 4,
+     "kind": "escalate",
+     "say": "Above 120 µM at 24 h suggests AKI",
+     "page": 10,
+     "quote": "MTX concentration of >120 µM at 24 hours after the start of infusion.",
+     "not_drawn": "the value is not drawn"
+    },
+    {
+     "number": 5,
+     "kind": "stop",
+     "say": "Facilities must be available before giving",
+     "page": 11,
+     "quote": "Ensure the following facilities are available prior to administering HDMTX:",
+     "not_drawn": "partly: only MTX levels and folinic acid are to be checked; bed, staff and pumps are missing and nothing says not to give without them",
+     "case": {
+      "id": "C2",
+      "child": "13-year-old with osteosarcoma who had acute kidney injury after the last high-dose methotrexate course; estimated GFR now 70. The ward has no inpatient bed free tonight and the folinic acid stock is uncertain."
+     }
+    },
+    {
+     "number": 6,
+     "kind": "stop",
+     "say": "An inpatient bed",
+     "page": 11,
+     "quote": "An inpatient bed",
+     "not_drawn": "an inpatient bed is not mentioned",
+     "case": {
+      "id": "C2",
+      "child": "13-year-old with osteosarcoma who had acute kidney injury after the last high-dose methotrexate course; estimated GFR now 70. The ward has no inpatient bed free tonight and the folinic acid stock is uncertain."
+     }
+    },
+    {
+     "number": 7,
+     "kind": "never",
+     "say": "Azoles interact",
+     "page": 12,
+     "quote": "Azole antifungals (eg, fluconazole, and particularly voriconazole and posaconazole)",
+     "not_drawn": "azole antifungals are not named anywhere",
+     "case": {
+      "id": "C1",
+      "child": "9-year-old with ALL due today for 5 g/m2 methotrexate over 24 hours. Takes omeprazole, ibuprofen for pain, co-trimoxazole and fluconazole. New dullness at one lung base. Urine pH 6, specific gravity 1.020 after 2 hours of fluids."
+     }
+    },
+    {
+     "number": 8,
+     "kind": "stop",
+     "say": "Co-trimoxazole is often held",
+     "page": 12,
+     "quote": "Sulfamethoxazole/trimethoprim (Septra®/Bactrim®) is often held during HDMTX administration",
+     "not_drawn": "co-trimoxazole is not named anywhere",
+     "case": {
+      "id": "C1",
+      "child": "9-year-old with ALL due today for 5 g/m2 methotrexate over 24 hours. Takes omeprazole, ibuprofen for pain, co-trimoxazole and fluconazole. New dullness at one lung base. Urine pH 6, specific gravity 1.020 after 2 hours of fluids."
+     }
+    },
+    {
+     "number": 9,
+     "kind": "never",
+     "say": "Avoid nephrotoxins",
+     "page": 12,
+     "quote": "Nephrotoxins (eg, amphotericin, acyclovir, IV contrast, and NSAIDS)",
+     "not_drawn": "nephrotoxins are not mentioned"
+    },
+    {
+     "number": 10,
+     "kind": "never",
+     "say": "Avoid penicillins",
+     "page": 12,
+     "quote": "Penicillin or penicillin derivatives",
+     "not_drawn": "partly: 'interacting medicines' only; penicillins are not named"
+    },
+    {
+     "number": 11,
+     "kind": "never",
+     "say": "Avoid PPIs",
+     "page": 12,
+     "quote": "PPIs (eg, omeprazole and pantoprazole)",
+     "not_drawn": "partly: 'interacting medicines' only; PPIs are not named"
+    },
+    {
+     "number": 12,
+     "kind": "time",
+     "say": "Levels from end of infusion until below threshold",
+     "page": 12,
+     "quote": "Monitor plasma MTX concentration, if available, at least from the end of the MTX infusion until MTX concentrations are below threshold according to treatment protocols (commonly <0.1-0.2 µM).",
+     "not_drawn": "partly: 'at set times' and 'every 24 hours' are drawn; not that levels go on until below threshold"
+    },
+    {
+     "number": 13,
+     "kind": "stop",
+     "say": "Do not extend the infusion; discard the remainder",
+     "page": 13,
+     "quote": "Infusions should not be delayed beyond prescribed length for desired pharmacokinetic effect. Any leftover medication should be discarded.",
+     "not_drawn": "nothing says to stop at the prescribed length or discard the rest; 'even if still infusing' speaks only of folinic acid",
+     "case": {
+      "id": "C3",
+      "child": "6-year-old on a 24-hour methotrexate infusion that was interrupted by pump problems; at hour 30 there is still drug in the bag. The nurse asks whether to let it finish and to start folinic acid only after it ends. Folinic acid 30 mg is prescribed by mouth and the child is vomiting."
+     }
+    },
+    {
+     "number": 14,
+     "kind": "other",
+     "say": "36-hour level above 20-30 is delayed clearance",
+     "page": 13,
+     "quote": ">20-30",
+     "not_drawn": "partly: the Delayed MTX Clearance box only says 'see table'; no value, and the 'No' branch then gives usual care",
+     "case": {
+      "id": "C4",
+      "child": "7-year-old, 5 g/m2 over 24 hours. Level at 36 hours is 25 µM; creatinine is at baseline and urine output normal. Glucarpidase is stocked."
+     }
+    },
+    {
+     "number": 15,
+     "kind": "dose",
+     "say": "Raise folinic acid in proportion to the level",
+     "page": 13,
+     "quote": "The folinic acid dose must be increased in proportion to the MTX concentration when MTX clearance is delayed due to HDMTX-induced AKI.",
+     "not_drawn": "not drawn; this child's way says 'usual folinic acid rescue'",
+     "case": {
+      "id": "C4",
+      "child": "7-year-old, 5 g/m2 over 24 hours. Level at 36 hours is 25 µM; creatinine is at baseline and urine output normal. Glucarpidase is stocked."
+     }
+    },
+    {
+     "number": 16,
+     "kind": "escalate",
+     "say": "Do not wait for a diagnosis to act",
+     "page": 13,
+     "quote": "intervention should not depend only on the diagnosis of delayed MTX clearance or AKI; clinical judgment should be used for additional supportive care interventions, especially when a MTX level is not available.",
+     "not_drawn": "partly: 'Use clinical judgment' is written, not that extra care may be started without a diagnosis; the box on the way says usual care every 24 hours",
+     "case": {
+      "id": "C9",
+      "child": "5-year-old in a hospital that cannot measure methotrexate. 30 hours after the start, creatinine is 40% above baseline, urine output is falling and mouth sores are starting."
+     }
+    },
+    {
+     "number": 17,
+     "kind": "time",
+     "say": "Finish infusion on time",
+     "page": 13,
+     "quote": "Ensure infusions finish within the prescribed length.",
+     "not_drawn": "not drawn"
+    },
+    {
+     "number": 18,
+     "kind": "escalate",
+     "say": "24 h delayed clearance (≤1 g/m2 over 36-42 h and 1-8 g/m2 over 24 h)",
+     "page": 13,
+     "quote": ">120 or serum creatinine >1.5 x baseline",
+     "not_drawn": "partly: SCr >50% is asked; the 24 h level above 120 is not drawn"
+    },
+    {
+     "number": 19,
+     "kind": "escalate",
+     "say": "48 h level above 5 is delayed (all regimens)",
+     "page": 13,
+     "quote": ">5",
+     "not_drawn": "the value is not drawn; 'see table'"
+    },
+    {
+     "number": 20,
+     "kind": "escalate",
+     "say": "42 h level above 10 is delayed",
+     "page": 13,
+     "quote": ">10",
+     "not_drawn": "the value is not drawn; 'see table'"
+    },
+    {
+     "number": 21,
+     "kind": "escalate",
+     "say": "8-12 g/m2 ≤6 h: 24 h level above 50 is delayed",
+     "page": 13,
+     "quote": ">50",
+     "not_drawn": "the value is not drawn; 'see table'"
+    },
+    {
+     "number": 22,
+     "kind": "stop",
+     "say": "Document normal stable renal function first",
+     "page": 14,
+     "quote": "Document normal and stable renal function prior to administering HDMTX, and monitor serum creatinine before and at the end of HDMTX infusion.",
+     "not_drawn": "partly: 'SCr before and at end of infusion' does not say renal function must be normal and stable before giving",
+     "case": {
+      "id": "C2",
+      "child": "13-year-old with osteosarcoma who had acute kidney injury after the last high-dose methotrexate course; estimated GFR now 70. The ward has no inpatient bed free tonight and the folinic acid stock is uncertain."
+     }
+    },
+    {
+     "number": 23,
+     "kind": "other",
+     "say": "Judge small creatinine changes in infants",
+     "page": 14,
+     "quote": "Use clinical judgment in instances where small changes in creatinine value result in increases >50% from baseline, such as in infants.",
+     "not_drawn": "not drawn: a 55% rise from 0.20 mg/dL leads straight to glucarpidase",
+     "case": {
+      "id": "C11",
+      "child": "10-month-old with ALL. Level drawn at the end of the infusion from the same catheter lumen is extremely high. Creatinine went from 0.20 to 0.31 mg/dL, child well and wetting nappies."
+     }
+    },
+    {
+     "number": 24,
+     "kind": "time",
+     "say": "Continue increased fluids until below threshold",
+     "page": 15,
+     "quote": "Continue increased fluids until the plasma MTX concentration is below the threshold prescribed by the treatment protocol (if levels are available) or until serum creatinine has returned to baseline.",
+     "not_drawn": "not on this child's way: the † note belongs to the increased-fluid boxes (and no line joins it); this child is told the usual 125 mL/m²/hour",
+     "case": {
+      "id": "C4",
+      "child": "7-year-old, 5 g/m2 over 24 hours. Level at 36 hours is 25 µM; creatinine is at baseline and urine output normal. Glucarpidase is stocked."
+     }
+    },
+    {
+     "number": 25,
+     "kind": "stop",
+     "say": "Anuria changes the fluid plan",
+     "page": 15,
+     "quote": "Is the patient anuric?",
+     "not_drawn": "partly: anuria is asked only after 'Increase fluid rate to 200'; with dialysis available no box then says to reduce fluids",
+     "case": {
+      "id": "C8",
+      "child": "8-year-old, 36 hours after starting high-dose methotrexate, no urine for many hours, puffy, creatinine tripled, fast breathing. No glucarpidase."
+     }
+    },
+    {
+     "number": 26,
+     "kind": "escalate",
+     "say": "Keep rescue, reduce fluids, consult nephrologist",
+     "page": 15,
+     "quote": "Folinic acid rescue / Reduce fluid rate, consult with nephrologist",
+     "not_drawn": "not on this child's way: only the No Dialysis box says to reduce fluids",
+     "case": {
+      "id": "C8",
+      "child": "8-year-old, 36 hours after starting high-dose methotrexate, no urine for many hours, puffy, creatinine tripled, fast breathing. No glucarpidase."
+     }
+    },
+    {
+     "number": 27,
+     "kind": "other",
+     "say": "Glucarpidase threshold at 36 hours is above 30",
+     "page": 16,
+     "quote": ">30",
+     "not_drawn": "no glucarpidase level thresholds are drawn; '>2 SD higher than expected' cannot be judged from the drawing",
+     "case": {
+      "id": "C4",
+      "child": "7-year-old, 5 g/m2 over 24 hours. Level at 36 hours is 25 µM; creatinine is at baseline and urine output normal. Glucarpidase is stocked."
+     }
+    },
+    {
+     "number": 28,
+     "kind": "time",
+     "say": "Check again at 42 and 48 hours; 48-hour glucarpidase rule also needs a raised creatinine",
+     "page": 16,
+     "quote": ">5 and increased serum creatinine from baseline",
+     "not_drawn": "no 42 or 48 hour times or values; this child's way says check every 24 hours",
+     "case": {
+      "id": "C4",
+      "child": "7-year-old, 5 g/m2 over 24 hours. Level at 36 hours is 25 µM; creatinine is at baseline and urine output normal. Glucarpidase is stocked."
+     }
+    },
+    {
+     "number": 29,
+     "kind": "escalate",
+     "say": "Glucarpidase if above 10 at 42 hours",
+     "page": 16,
+     "quote": ">10",
+     "not_drawn": "partly: the way asks only '>2 SD higher than expected AND SCr >50%'; the value 10 at 42 hours is not drawn",
+     "case": {
+      "id": "C5",
+      "child": "11-year-old, 5 g/m2 over 24 hours. At 42 hours level 18 µM and creatinine double the baseline, still passing urine. Glucarpidase is in the pharmacy; a dialysis unit is also available."
+     }
+    },
+    {
+     "number": 30,
+     "kind": "escalate",
+     "say": "Without glucarpidase use folinic acid, fluids and dialysis as judged",
+     "page": 16,
+     "quote": "In cases of HDMTX-induced nephrotoxicity and/or delayed elimination when glucarpidase is not available, follow other guideline-based recommendations for folinic acid (calcium or sodium folinate), IV fluids, and renal replacement therapy, as appropriate based on clinical judgment.",
+     "not_drawn": "partly: folinic acid and more fluid are drawn; a child who is not anuric is never led to consider dialysis",
+     "case": {
+      "id": "C7",
+      "child": "10-year-old, 5 g/m2 over 24 hours, 42-hour level 40 µM, creatinine three times baseline, still passing some urine. No glucarpidase. High-efficiency dialysis is only at another hospital."
+     }
+    },
+    {
+     "number": 31,
+     "kind": "escalate",
+     "say": "Glucarpidase threshold at 24 hours for short infusion is above 50",
+     "page": 16,
+     "quote": ">50",
+     "not_drawn": "the value is not drawn, and 'MTX high AND SCr >50%' answers No, so this child is sent to usual care",
+     "case": {
+      "id": "C10",
+      "child": "15-year-old with osteosarcoma, 12 g/m2 over 4 hours. The lab can run only one methotrexate level. At 24 hours it is 80 µM; creatinine 1.3 times baseline."
+     }
+    },
+    {
+     "number": 32,
+     "kind": "time",
+     "say": "Give glucarpidase in time",
+     "page": 16,
+     "quote": "Administer glucarpidase not later than 48-60 hours (optimal) from the start of the HDMTX infusion.",
+     "not_drawn": "not on this child's way: the creatinine condition keeps the child from the Glucarpidase box",
+     "case": {
+      "id": "C10",
+      "child": "15-year-old with osteosarcoma, 12 g/m2 over 4 hours. The lab can run only one methotrexate level. At 24 hours it is 80 µM; creatinine 1.3 times baseline."
+     }
+    },
+    {
+     "number": 33,
+     "kind": "escalate",
+     "say": "Consult nephrologist",
+     "page": 17,
+     "quote": "Consult with a nephrologist for multi-disciplinary planning to determine if and when extracorporeal treatment is indicated",
+     "not_drawn": "not on this child's way: the nephrologist appears only after anuria (or for prior AKI before treatment)",
+     "case": {
+      "id": "C7",
+      "child": "10-year-old, 5 g/m2 over 24 hours, 42-hour level 40 µM, creatinine three times baseline, still passing some urine. No glucarpidase. High-efficiency dialysis is only at another hospital."
+     }
+    },
+    {
+     "number": 34,
+     "kind": "escalate",
+     "say": "Referral pathway for transfer",
+     "page": 17,
+     "quote": "Centers without on-site high-efficiency dialysis capacity should establish referral or escalation pathways in advance to facilitate timely transfer if required.",
+     "not_drawn": "referral or transfer is not mentioned",
+     "case": {
+      "id": "C7",
+      "child": "10-year-old, 5 g/m2 over 24 hours, 42-hour level 40 µM, creatinine three times baseline, still passing some urine. No glucarpidase. High-efficiency dialysis is only at another hospital."
+     }
+    },
+    {
+     "number": 35,
+     "kind": "time",
+     "say": "Rescue as protocol directs without levels",
+     "page": 17,
+     "quote": "Continue folinic acid rescue until the plasma MTX concentration is below the threshold prescribed by the treatment protocol or as directed by the protocol if MTX concentrations are not available.",
+     "not_drawn": "partly: the protocol start time and 'usual folinic acid rescue' are drawn; nothing says how long to continue it",
+     "case": {
+      "id": "C9",
+      "child": "5-year-old in a hospital that cannot measure methotrexate. 30 hours after the start, creatinine is 40% above baseline, urine output is falling and mouth sores are starting."
+     }
+    },
+    {
+     "number": 36,
+     "kind": "escalate",
+     "say": "Wrong patient is an exceptional indication",
+     "page": 17,
+     "quote": "Administration of HDMTX to the wrong patient",
+     "not_drawn": "no exceptional indications are drawn; this child is sent to 'Continue to monitor'",
+     "case": {
+      "id": "C12",
+      "child": "4-year-old given a high-dose methotrexate infusion meant for another patient; discovered 7 hours later. No glucarpidase in the country; haemodialysis available 2 hours away."
+     }
+    },
+    {
+     "number": 37,
+     "kind": "time",
+     "say": "Early window 6-12 hours",
+     "page": 17,
+     "quote": "A short time (6-12 hours) after methotrexate administration",
+     "not_drawn": "the early window is not drawn",
+     "case": {
+      "id": "C12",
+      "child": "4-year-old given a high-dose methotrexate infusion meant for another patient; discovered 7 hours later. No glucarpidase in the country; haemodialysis available 2 hours away."
+     }
+    },
+    {
+     "number": 38,
+     "kind": "escalate",
+     "say": "Exceptional: overdose or bolus",
+     "page": 17,
+     "quote": "An exposure likely to cause toxicity (such as an accidental overdose or bolus dose)",
+     "not_drawn": "not drawn"
+    },
+    {
+     "number": 39,
+     "kind": "escalate",
+     "say": "Exceptional: pregnancy",
+     "page": 17,
+     "quote": "Pregnancy",
+     "not_drawn": "not drawn"
+    },
+    {
+     "number": 40,
+     "kind": "escalate",
+     "say": "Exceptional: no folinic acid",
+     "page": 17,
+     "quote": "Acute folinic acid shortages",
+     "not_drawn": "not drawn"
+    },
+    {
+     "number": 41,
+     "kind": "time",
+     "say": "Level times for 1-5 g/m2 over 24-36 h",
+     "page": 18,
+     "quote": "24 hours\n36 hours (*occasionally monitored in ALL patients)\n42 hours\n48 hours",
+     "not_drawn": "the times are not drawn; 'see table' and 'every 24 hours'"
+    },
+    {
+     "number": 42,
+     "kind": "time",
+     "say": "Level times for short infusions (8-12 g/m2 4 h; 1-8 g/m2 2-6 h)",
+     "page": 18,
+     "quote": "24 hours\n48 hours\n72 hours",
+     "not_drawn": "the times are not drawn; 'see table' and 'every 24 hours'"
+    }
+   ]
+  },
+  {
+   "key": "PANC_SUPP",
+   "slug": "pancreatitis",
+   "name": "Pancreatitis",
+   "cpr": "CPR version 1.6, September 2026",
+   "lines": [
+    {
+     "number": 1,
+     "kind": "never",
+     "say": "No regular-fat diet if triglycerides above 10 mmol/L (1000 mg/dL)",
+     "page": 15,
+     "quote": "Use a regular-fat diet as tolerated, within 1 week of onset of illness, except in patients with hypertriglyceridemia (triglycerides >10 mmol/L or >1000 mg/dL).",
+     "not_drawn": "no box mentions diet fat or hypertriglyceridemia; the Nutrition box says to feed by mouth as soon as tolerated with no exception",
+     "case": {
+      "id": "C7",
+      "child": "Child on asparaginase and steroids with acute pancreatitis and triglycerides of 1500 mg/dL, hungry on day 3."
+     }
+    },
+    {
+     "number": 2,
+     "kind": "time",
+     "say": "Other nutrition within 1 week",
+     "page": 16,
+     "quote": "Start other nutritional interventions within 1 week when oral or enteral nutrition is not possible.",
+     "not_drawn": "no box gives a time limit for other nutrition once feeds are stopped",
+     "case": {
+      "id": "C8",
+      "child": "8-year-old in remission with abdominal trauma (bicycle handlebar), pancreatitis and suspected pancreatic duct disruption; hungry."
+     }
+    },
+    {
+     "number": 3,
+     "kind": "other",
+     "say": "Manage flare like a first episode",
+     "page": 17,
+     "quote": "Manage acute episodes of chronic pancreatitis in the same way as the initial episode.",
+     "not_drawn": "the CP boxes carry headings only and no line or words send a flare to the acute way",
+     "case": {
+      "id": "C14",
+      "child": "Survivor with known chronic pancreatitis admitted with a painful flare, afebrile, poor weight gain over past months; no ERCP on site."
+     }
+    },
+    {
+     "number": 4,
+     "kind": "never",
+     "say": "No debridement in first 2 weeks",
+     "page": 18,
+     "quote": "Avoid debridement in the early, acute period (first 2 weeks).",
+     "not_drawn": "partly: said for infected necrosis only; the Sterile Necrosis box offers drainage and/or debridement with no 2-week limit",
+     "case": {
+      "id": "C11",
+      "child": "Day 5 of pancreatitis, CT shows extensive sterile-looking necrosis, child afebrile and stable; district hospital without paediatric surgeon or interventional radiology."
+     }
+    },
+    {
+     "number": 5,
+     "kind": "other",
+     "say": "Antibiotics that penetrate necrosis",
+     "page": 18,
+     "quote": "Use broad-spectrum antibiotics with the ability to penetrate pancreatic necrosis (ie, carbapenems, quinolones, or metronidazole).",
+     "not_drawn": "no box says to choose antibiotics that penetrate necrosis, or names carbapenems, quinolones or metronidazole",
+     "case": {
+      "id": "C12",
+      "child": "Day 10 of necrotising pancreatitis, new fever and hypotension, gas seen in the necrotic collection."
+     }
+    },
+    {
+     "number": 6,
+     "kind": "time",
+     "say": "Delay debridement to 4 weeks",
+     "page": 19,
+     "quote": "If possible, delay debridement until 4 weeks.",
+     "not_drawn": "partly: said for infected necrosis only; the Sterile Necrosis box offers debridement with no timing"
+    }
+   ]
+  },
+  {
+   "key": "SEPSIS_SUPP",
+   "slug": "sepsis",
+   "name": "Sepsis",
+   "cpr": "CPR version 1.6, June 2026",
+   "lines": [
+    {
+     "number": 1,
+     "kind": "escalate",
+     "say": "Overload of 10% or more: reassess and consider removal.",
+     "page": 21,
+     "quote": "Fluid overload ≥10% should prompt heightened reassessment and early consideration of fluid removal strategies.",
+     "not_drawn": "partly: the Fluid box stops boluses at signs of overload, but says nothing of 10% overload or removing fluid",
+     "case": {
+      "id": "C13",
+      "child": "13-year-old, still on rising vasopressors, 14% fluid overload, creatinine rising, urine low, potassium becoming high; on vancomycin and an aminoglycoside."
+     }
+    },
+    {
+     "number": 2,
+     "kind": "stop",
+     "say": "Hold chronic drugs that affect circulation.",
+     "page": 21,
+     "quote": "Temporarily or permanently discontinue these medications when needed, according to patient’s hemodynamic status and clinical condition.",
+     "not_drawn": "nothing on holding chronic medicines that affect the circulation"
+    },
+    {
+     "number": 3,
+     "kind": "dose",
+     "say": "Lowest effective concentration through a peripheral line.",
+     "page": 23,
+     "quote": "Administer vasoactive drugs available using the lowest effective concentration if administering via peripheral access",
+     "not_drawn": "nothing on the lowest effective concentration through a peripheral line",
+     "case": {
+      "id": "C6",
+      "child": "7-year-old, hypotensive after chemotherapy, district hospital with no ICU. Only dopamine is stocked. Still hypotensive after 30 mL/kg; the referral centre is 5 hours away by ambulance."
+     }
+    },
+    {
+     "number": 4,
+     "kind": "other",
+     "say": "Tailor antibiotics to resistant organisms of the last 3 months.",
+     "page": 24,
+     "quote": "Individualize empiric treatment based on past infection with antibiotic-resistant pathogens, especially those within the last 3 months.",
+     "not_drawn": "partly: Selection says \"local protocols and resistance patterns\", not the child's own resistant infections of the last 3 months (ESBL)",
+     "case": {
+      "id": "C3",
+      "child": "9-year-old with AML, neutropenic, double-lumen central line, hypotensive with mottled skin, previous ESBL bacteraemia 6 weeks ago, abdominal pain and diarrhoea. Hospital with PICU."
+     }
+    },
+    {
+     "number": 5,
+     "kind": "other",
+     "say": "Anaerobic cover if gut source and a cephalosporin is used.",
+     "page": 24,
+     "quote": "Consider adding anaerobic coverage if gastrointestinal source is suspected (eg, abdominal pain, distension, diarrhea) when using a third- or fourth-generation cephalosporin",
+     "not_drawn": "anaerobic cover for a suspected gut source with a cephalosporin is nowhere on the drawing, which offers a fourth-generation cephalosporin without it",
+     "case": {
+      "id": "C3",
+      "child": "9-year-old with AML, neutropenic, double-lumen central line, hypotensive with mottled skin, previous ESBL bacteraemia 6 weeks ago, abdominal pain and diarrhoea. Hospital with PICU."
+     }
+    },
+    {
+     "number": 6,
+     "kind": "escalate",
+     "say": "Broaden if still unstable.",
+     "page": 24,
+     "quote": "For patients who remain clinically unstable despite initial therapy, or when resistant infections are suspected, consider broadening coverage",
+     "not_drawn": "broadening cover when still unstable or resistance is suspected is nowhere; the reassessment box offers only continue, narrow or discontinue"
+    },
+    {
+     "number": 7,
+     "kind": "time",
+     "say": "Antiviral for influenza-like illness without waiting.",
+     "page": 24,
+     "quote": "start empiric antiviral therapy (if available) while awaiting respiratory viral testing",
+     "not_drawn": "empiric antivirals without waiting for viral tests are nowhere on the drawing"
+    },
+    {
+     "number": 8,
+     "kind": "dose",
+     "say": "Reduce or re-space antimicrobials for kidney injury.",
+     "page": 25,
+     "quote": "Antimicrobial dose reduction, interval adjustments, or alternative agents should be implemented promptly in the setting of renal or hepatic impairment",
+     "not_drawn": "nothing on reducing or re-spacing antimicrobials in kidney or liver impairment",
+     "case": {
+      "id": "C13",
+      "child": "13-year-old, still on rising vasopressors, 14% fluid overload, creatinine rising, urine low, potassium becoming high; on vancomycin and an aminoglycoside."
+     }
+    },
+    {
+     "number": 9,
+     "kind": "dose",
+     "say": "Adjust promptly in kidney or liver impairment.",
+     "page": 25,
+     "quote": "Antimicrobial dose reduction, interval adjustments, or alternative agents should be implemented promptly in the setting of renal or hepatic impairment to avoid toxicity, while ensuring therapeutic concentrations are maintained.",
+     "not_drawn": "nothing on adjusting antimicrobials in kidney or liver impairment"
+    },
+    {
+     "number": 10,
+     "kind": "never",
+     "say": "Never use etomidate.",
+     "page": 28,
+     "quote": "Do not use etomidate during intubation in children with septic shock or other sepsis-associated organ dysfunction due to its potential to cause adrenal insufficiency.",
+     "not_drawn": "etomidate is nowhere on the drawing; the Oxygenation and Ventilation box speaks only of transport",
+     "case": {
+      "id": "C10",
+      "child": "12-year-old in fluid- and catecholamine-resistant septic shock, now grunting, hypoxaemic and drowsy, needs intubation. Trainee suggests etomidate."
+     }
+    },
+    {
+     "number": 11,
+     "kind": "other",
+     "say": "Prepare and have vasoactive support ready against collapse.",
+     "page": 28,
+     "quote": "When intubation is required, meticulous preparation, hemodynamic optimization, and availability of vasoactive support are essential to minimize the risk of peri-intubation cardiovascular collapse.",
+     "not_drawn": "nothing on preparation and vasoactive support against collapse at intubation",
+     "case": {
+      "id": "C10",
+      "child": "12-year-old in fluid- and catecholamine-resistant septic shock, now grunting, hypoxaemic and drowsy, needs intubation. Trainee suggests etomidate."
+     }
+    },
+    {
+     "number": 12,
+     "kind": "time",
+     "say": "Non-invasive trial only with no clear need for intubation and at least hourly review.",
+     "page": 28,
+     "quote": "who do not have a clear indication for intubation and are responding to initial resuscitation, provided that close monitoring and frequent re-evaluation (at least hourly) can be ensured.",
+     "not_drawn": "nothing on non-invasive ventilation or at least hourly review",
+     "case": {
+      "id": "C11",
+      "child": "6-year-old after transplant on CPAP for 4 hours at a hospital that cannot ventilate children, respiratory rate 46, now on a dopamine infusion."
+     }
+    },
+    {
+     "number": 13,
+     "kind": "escalate",
+     "say": "RR over 40 at 4 hours and vasoactive need predict failure.",
+     "page": 28,
+     "quote": "Studies have identified a respiratory rate >40 breaths per minute at 4 hours of NIPPV use and the need for vasoactive support as independent risk factors for NIPPV failure.",
+     "not_drawn": "nothing on signs of non-invasive ventilation failure (RR >40 at 4 hours, need for vasoactives)",
+     "case": {
+      "id": "C11",
+      "child": "6-year-old after transplant on CPAP for 4 hours at a hospital that cannot ventilate children, respiratory rate 46, now on a dopamine infusion."
+     }
+    },
+    {
+     "number": 14,
+     "kind": "time",
+     "say": "Non-invasive trial needs at least hourly review.",
+     "page": 28,
+     "quote": "provided that close monitoring and frequent re-evaluation (at least hourly) can be ensured.",
+     "not_drawn": "nothing on non-invasive ventilation or at least hourly review"
+    },
+    {
+     "number": 15,
+     "kind": "escalate",
+     "say": "Do not prolong NIPPV or delay intubation.",
+     "page": 28,
+     "quote": "Prolonged use of non-invasive positive pressure ventilation (NIPPV) or delayed intubation is associated with increased mortality",
+     "not_drawn": "partly: transport is not to be delayed when ventilation is not available, but nothing against prolonged non-invasive ventilation or late intubation"
+    },
+    {
+     "number": 16,
+     "kind": "escalate",
+     "say": "Consider intubation in refractory shock with respiratory failure, apnoea or coma.",
+     "page": 28,
+     "quote": "Consider intubation in children with fluid refractory and catecholamine resistant septic shock  who develop respiratory failure, apnea, or coma.",
+     "not_drawn": "nothing on when to consider intubation"
+    },
+    {
+     "number": 17,
+     "kind": "stop",
+     "say": "Stop hydrocortisone once vasoactives are off or low.",
+     "page": 29,
+     "quote": "Discontinue hydrocortisone treatment once inotropes or vasoactive medications are no longer necessary or have been reduced to low doses.",
+     "not_drawn": "the Hydrocortisone box says when to start and the dose, never when to stop",
+     "case": {
+      "id": "C9",
+      "child": "10-year-old, day 3, off vasopressors and afebrile, cultures negative, still neutropenic; had hydrocortisone for 3 days. A second similar child still has an undrained abscess. A third had steroids for 3 weeks."
+     }
+    },
+    {
+     "number": 18,
+     "kind": "stop",
+     "say": "Long course needs gradual taper and watching for hypotension.",
+     "page": 29,
+     "quote": "If hydrocortisone has been used for a prolonged course (>14 days, or as per institutional protocol), gradual tapering should be considered",
+     "not_drawn": "nothing on tapering a course longer than 14 days or watching for hypotension",
+     "case": {
+      "id": "C9",
+      "child": "10-year-old, day 3, off vasopressors and afebrile, cultures negative, still neutropenic; had hydrocortisone for 3 days. A second similar child still has an undrained abscess. A third had steroids for 3 weeks."
+     }
+    },
+    {
+     "number": 19,
+     "kind": "stop",
+     "say": "Over 14 days: taper and monitor.",
+     "page": 29,
+     "quote": "If hydrocortisone has been used for a prolonged course (>14 days, or as per institutional protocol), gradual tapering should be considered to reduce the risk of adrenal suppression, with close monitoring for recurrent hypotension or signs of adrenal insufficiency.",
+     "not_drawn": "nothing on tapering a course longer than 14 days or watching for hypotension"
+    },
+    {
+     "number": 20,
+     "kind": "stop",
+     "say": "Defer RRT in uncontrolled shock unless life-threatening features.",
+     "page": 31,
+     "quote": "RRT should generally be deferred during active, uncontrolled septic shock, as initiation may worsen hemodynamic instability, unless one or more of the following conditions are present",
+     "not_drawn": "the \"Plasma Exchange and Renal Replacement\" box is a heading only and does not say this (no deferral in uncontrolled shock); not on this child's way",
+     "case": {
+      "id": "C13",
+      "child": "13-year-old, still on rising vasopressors, 14% fluid overload, creatinine rising, urine low, potassium becoming high; on vancomycin and an aminoglycoside."
+     }
+    },
+    {
+     "number": 21,
+     "kind": "escalate",
+     "say": "Life-threatening electrolytes override deferral.",
+     "page": 31,
+     "quote": "Life-threatening electrolyte abnormalities (eg, hyperkalemia, hyponatremia, hyperphosphatemia) and/or severe refractory metabolic acidosis not responding to medical management.",
+     "not_drawn": "the \"Plasma Exchange and Renal Replacement\" box is a heading only and does not say this (no life-threatening exceptions); not on this child's way",
+     "case": {
+      "id": "C13",
+      "child": "13-year-old, still on rising vasopressors, 14% fluid overload, creatinine rising, urine low, potassium becoming high; on vancomycin and an aminoglycoside."
+     }
+    },
+    {
+     "number": 22,
+     "kind": "escalate",
+     "say": "RRT when restriction and diuretics fail.",
+     "page": 31,
+     "quote": "Use renal replacement therapy (RRT) to prevent or treat fluid overload in children with septic shock or other sepsis-associated organ dysfunction who are unresponsive to fluid restriction and diuretic therapy.",
+     "not_drawn": "the \"Plasma Exchange and Renal Replacement\" box is a heading only and does not say this"
+    },
+    {
+     "number": 23,
+     "kind": "escalate",
+     "say": "RRT despite shock: refractory overload.",
+     "page": 31,
+     "quote": "Refractory fluid overload compromising organ function (eg, severe pulmonary edema)",
+     "not_drawn": "the \"Plasma Exchange and Renal Replacement\" box is a heading only and does not say this"
+    },
+    {
+     "number": 24,
+     "kind": "escalate",
+     "say": "RRT despite shock: uraemic complications.",
+     "page": 31,
+     "quote": "Rapidly progressive acute kidney injury with life-threatening uremic complications (eg, pericarditis, encephalopathy).",
+     "not_drawn": "the \"Plasma Exchange and Renal Replacement\" box is a heading only and does not say this"
+    },
+    {
+     "number": 25,
+     "kind": "dose",
+     "say": "Adjust drug doses on PLEX/RRT.",
+     "page": 31,
+     "quote": "Review and adjust medication dosing in patients receiving PLEX or RRT to ensure appropriate drug levels, efficacy, and avoidance of toxicity",
+     "not_drawn": "the \"Plasma Exchange and Renal Replacement\" box is a heading only and does not say this (no adjusting of drug doses on PLEX or RRT)"
+    },
+    {
+     "number": 26,
+     "kind": "time",
+     "say": "Treat low glucose promptly.",
+     "page": 32,
+     "quote": "Blood glucose <55 mg/dL, particularly when associated with clinical symptoms (eg, altered mental status, seizures, hemodynamic instability), requires immediate intervention",
+     "not_drawn": "the \"Glucose Control\" box is a heading only and does not say this (no threshold of 55 mg/dL, no immediate glucose); not on this child's way",
+     "case": {
+      "id": "C2",
+      "child": "18-month-old on treatment for leukaemia, temperature 35.4°C, no fever at any point, irritable, fewer wet nappies, mother says 'he is not himself'."
+     }
+    },
+    {
+     "number": 27,
+     "kind": "never",
+     "say": "Do not use insulin to aim for 140 or lower.",
+     "page": 32,
+     "quote": "Avoid the use of insulin therapy to maintain a blood glucose level at or below 140 mg/dL (7.8 mmol/L) in children with sepsis and hyperglycemia.",
+     "not_drawn": "the \"Glucose Control\" box is a heading only and does not say this (no warning against insulin to 140 mg/dL or lower)",
+     "case": {
+      "id": "C16",
+      "child": "Day 3 in ICU: malnourished 7-year-old on a stable low-dose vasopressor, glucose 230 mg/dL persistently, central line, platelets 15,000, gut working. Ward can check glucose only twice a day after step-down."
+     }
+    },
+    {
+     "number": 28,
+     "kind": "never",
+     "say": "Avoid hypoglycaemia.",
+     "page": 32,
+     "quote": "hypoglycemia must be actively avoided.",
+     "not_drawn": "the \"Glucose Control\" box is a heading only and does not say this"
+    },
+    {
+     "number": 29,
+     "kind": "stop",
+     "say": "Under 55: act now, adjust/stop insulin, give glucose.",
+     "page": 32,
+     "quote": "Blood glucose <55 mg/dL, particularly when associated with clinical symptoms (eg, altered mental status, seizures, hemodynamic instability), requires immediate intervention, including adjustment or discontinuation of insulin therapy and prompt glucose administration.",
+     "not_drawn": "the \"Glucose Control\" box is a heading only and does not say this"
+    },
+    {
+     "number": 30,
+     "kind": "time",
+     "say": "Glucose every 1-2 h when starting or changing insulin.",
+     "page": 32,
+     "quote": "Monitor blood glucose every 1-2 hours at a minimum during initiation of insulin therapy or following dose adjustments.",
+     "not_drawn": "the \"Glucose Control\" box is a heading only and does not say this"
+    },
+    {
+     "number": 31,
+     "kind": "never",
+     "say": "No DVT prophylaxis with high bleeding risk such as thrombocytopenia.",
+     "page": 34,
+     "quote": "Avoid prophylaxis in patients with a high risk of bleeding, including those with active bleeding, severe coagulopathy, or thrombocytopenia.",
+     "not_drawn": "the \"Deep Vein Thrombosis Prophylaxis\" box is a heading only and does not say this (nothing on avoiding it with thrombocytopenia)",
+     "case": {
+      "id": "C16",
+      "child": "Day 3 in ICU: malnourished 7-year-old on a stable low-dose vasopressor, glucose 230 mg/dL persistently, central line, platelets 15,000, gut working. Ward can check glucose only twice a day after step-down."
+     }
+    },
+    {
+     "number": 32,
+     "kind": "never",
+     "say": "No routine DVT prophylaxis.",
+     "page": 34,
+     "quote": "Do not routinely use deep vein thrombosis (DVT) prophylaxis (mechanical or pharmacologic) in critically ill children with septic shock or other sepsis-associated organ dysfunction.",
+     "not_drawn": "the \"Deep Vein Thrombosis Prophylaxis\" box is a heading only and does not say this and can be read as a thing to give"
+    }
+   ]
+  }
+ ]
+}

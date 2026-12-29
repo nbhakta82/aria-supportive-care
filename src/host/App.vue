@@ -3,6 +3,7 @@ import { nextTick, ref, watch } from 'vue'
 import { RouterView, useRoute } from 'vue-router'
 import AriaFooter from './AriaFooter.vue'
 import AriaHeader from './AriaHeader.vue'
+import LeftOutStrip from './LeftOutStrip.vue'
 
 defineProps({ repo: { type: Object, required: true } })
 
@@ -28,6 +29,7 @@ watch(() => route.path, async () => {
   <AriaHeader />
   <p class="d-none d-print-block"><strong>Prototype for testing. Not for clinical use. Not reviewed by a clinician or pharmacist.</strong></p>
   <main id="main-content" ref="main" tabindex="-1">
+    <LeftOutStrip />
     <RouterView />
   </main>
   <AriaFooter :repo="repo" />
