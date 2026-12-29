@@ -18,15 +18,11 @@ import gaps  # needs nothing installed to choose its lines
 
 try:
     import build
+    import docx
     import layout
     import read_cpr
 except ImportError:
-    build = layout = read_cpr = None
-
-try:
-    import docx
-except ImportError:
-    docx = None
+    build = docx = layout = read_cpr = None
 
 TOPIC = "METH_SUPP"
 
@@ -138,15 +134,7 @@ class Pipeline(unittest.TestCase):
         self.assertTrue(rows[at - 1]["description"].startswith("Pain completely resolves"))
         self.assertTrue(rows[at + 1]["description"].startswith("Complete normalization"))
 
-
-class Gaps(unittest.TestCase):
-    def test_the_experts_list_holds_each_harmful_gap_once(self):
-        item = lambda page, quote, **more: {"page": page, "quote": quote, "not_drawn": "missing", "harm": "high", **more}
-        cases = {"cases": [{"must": [item(9, "Never give X.")]}],
-                 "warnings": [item(9, "Never give X"), item(2, "Stop Y."), item(3, "Detail", harm="low"),
-                              {"page": 4, "quote": "Drawn", "box": "a", "drawn": "Drawn"}]}
-        self.assertEqual([i["page"] for i in gaps.rows(cases)], [2, 9])
-
+    # The list for the team. These read the project's own files under ROOT and gaps.ROOT, which setUp does not redirect
     def publish(self, plant=None):
         """The team's two files, written from a copy of the committed cases: their text and their words."""
         with tempfile.TemporaryDirectory() as folder:
@@ -169,12 +157,10 @@ class Gaps(unittest.TestCase):
         return ([p.text for p in document.paragraphs],
                 [[[c.text for c in row.cells] for row in table.rows] for table in document.tables])
 
-    @unittest.skipIf(docx is None, "python-docx is not installed")
     def test_the_teams_page_is_what_the_program_writes_now(self):
         self.assertEqual((ROOT / gaps.PAGE).read_text(encoding="utf-8"), self.publish()[0],
                          "run python3 pipeline/gaps.py --publish")
 
-    @unittest.skipIf(docx is None, "python-docx is not installed")
     def test_the_teams_word_table_holds_the_lines_the_program_lists_now(self):
         expected = []
         for path in sorted(ROOT.glob("sources/*/cases.json")):
@@ -187,7 +173,6 @@ class Gaps(unittest.TestCase):
         # Headings, instructions and the empty column to mark too
         self.assertEqual(committed, self.publish()[1], "run python3 pipeline/gaps.py --publish")
 
-    @unittest.skipIf(docx is None, "python-docx is not installed")
     def test_a_new_harmful_gap_makes_the_teams_files_out_of_date(self):
         text, words = self.publish({"page": 99, "quote": "Planted words", "say": "Planted line",
                                     "not_drawn": "planted", "harm": "high"})
@@ -195,7 +180,6 @@ class Gaps(unittest.TestCase):
         self.assertNotEqual((ROOT / gaps.PAGE).read_text(encoding="utf-8"), text)
         self.assertNotEqual(self.words(ROOT / gaps.TABLE), words)
 
-    @unittest.skipIf(docx is None, "python-docx is not installed")
     def test_publishing_again_rewrites_the_word_file_only_when_its_words_change(self):
         with tempfile.TemporaryDirectory() as folder:
             copy = Path(folder)
@@ -221,6 +205,15 @@ class Gaps(unittest.TestCase):
                 path.write_text(json.dumps(cases), encoding="utf-8")
                 gaps.publish()
                 self.assertIn("Planted line", str(self.words(table)))
+
+
+class Gaps(unittest.TestCase):
+    def test_the_experts_list_holds_each_harmful_gap_once(self):
+        item = lambda page, quote, **more: {"page": page, "quote": quote, "not_drawn": "missing", "harm": "high", **more}
+        cases = {"cases": [{"must": [item(9, "Never give X.")]}],
+                 "warnings": [item(9, "Never give X"), item(2, "Stop Y."), item(3, "Detail", harm="low"),
+                              {"page": 4, "quote": "Drawn", "box": "a", "drawn": "Drawn"}]}
+        self.assertEqual([i["page"] for i in gaps.rows(cases)], [2, 9])
 
     def test_a_private_copy_is_never_written_inside_the_project(self):
         for folder in (ROOT, ROOT / "docs"):
