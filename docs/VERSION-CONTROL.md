@@ -41,4 +41,4 @@ To make one: "Prepare release ___". The agent updates `CHANGELOG.md` and version
 
 ## Never
 
-Never keep a work folder in OneDrive, iCloud, Dropbox, Documents or Desktop: they damage the history. GitHub does not let anything reach `main` except through a pull request with green checks.
+Never keep a work folder in OneDrive, iCloud, Dropbox, Documents or Desktop: they damage the history. GitHub does not let anything reach `main` except through a pull request with green checks, apart from Nickhill's own direct commits (29 December 2026); force-push and deletion are blocked for all.

@@ -11,6 +11,7 @@ Version 0.2.1.
 | Pathway drawing | Inserted as markup; written by `scripts/pathway.mjs`, which escapes all text. Publish only drawings from this pipeline |
 | The preview file | One HTML file with its script inline; opens from disk. It is not for a web server with a strict policy |
 | Repository | Public, with its website, by the director's decision (27 December 2026): it holds unpublished drafts and the CPR PDFs, not the Word files. Add no other confidential document without the director |
+| Who can change the live version | Everybody through a pull request with green checks; force-push and deletion of `main` are blocked for all. Nickhill may also commit straight to `main` (29 December 2026). The limit: an AI agent working through his account could too, though the rules forbid it |
 | Contributor names | The CPR names its authors as it will be published; no personal contact details are stored |
 
 ## Checklist before ARIA production
