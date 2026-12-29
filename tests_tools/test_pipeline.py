@@ -75,7 +75,10 @@ class Pipeline(unittest.TestCase):
         self.assertIn("global review", str(stopped.exception))
 
     def test_for_every_topic_the_cpr_as_read_and_the_drawing_are_those_committed(self):
-        for topic in build.topics():
+        # The project's own topics: build.topics() looks under the copy made by setUp, which holds one topic
+        visited = []
+        for topic in sorted(path.parent.name for path in ROOT.glob("content/*/topic.json")):
+            visited.append(topic)
             with self.subTest(topic), tempfile.TemporaryDirectory() as copy:
                 shutil.copytree(ROOT / "sources" / topic, Path(copy) / "sources" / topic)
                 word = word_file(topic)
@@ -94,6 +97,8 @@ class Pipeline(unittest.TestCase):
                 if plan.is_file():
                     self.assertEqual(layout.layout(json.loads(plan.read_text(encoding="utf-8"))),
                                      json.loads((plan.parent / "pathway.json").read_text(encoding="utf-8")))
+        self.assertEqual(set(visited), {f.name for f in (ROOT / "content").iterdir() if (f / "topic.json").is_file()})
+        self.assertGreater(len(visited), 1)
 
     def test_a_changed_plan_gives_another_drawing(self):
         plans = sorted(ROOT.glob("content/*/pathway-plan.json"))
