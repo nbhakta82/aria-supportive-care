@@ -44,7 +44,7 @@ while (queue.length) {
     if (href.startsWith('#/')) queue.push(href)
     else if (href.startsWith(`${REPO}/blob/main/`)) {
       // A file of this project on GitHub: check that it is here, without asking the network
-      const path = href.slice(`${REPO}/blob/main/`.length)
+      const path = href.slice(`${REPO}/blob/main/`.length).split('#')[0] // a PDF may be opened at a page
       if (path.startsWith('public/') && !existsSync(path)) say(`${hash}: missing file ${path}`)
     } else if (href.startsWith(REPO)) continue
     else if (href.startsWith('http')) external.add(href)
@@ -188,7 +188,7 @@ const topic = topics[0].address
 // 3. Widths, and accessibility of each kind of page
 const kinds = ['#/', '#/care-book/supportive-care', '#/care-book/supportive-care/topics', `${topics.find((t) => t.key === 'METH_SUPP').address}/delayed`,
   ...topics.flatMap((t) => [t.address, `${t.address}/${t.tabs[1].sections[0].code.toLowerCase()}`, `${t.address}/${t.tabs[2].sections[0].code.toLowerCase()}`, `${t.address}/references`]), '#/care-book/supportive-care/by-cancer', '#/care-book/supportive-care/by-cancer/acute-lymphoblastic-leukemia',
-  '#/care-book/supportive-care/tools', '#/review']
+  '#/care-book/supportive-care/tools', '#/review', '#/left-out']
 mkdirSync('.cache/shots', { recursive: true })
 await page.mouse.move(0, 0) // or a button under the mouse is measured halfway through its change of color
 for (const width of [1440, 1024, 390]) {

@@ -245,6 +245,58 @@ class Gaps(unittest.TestCase):
                 self.assertNotEqual(gaps.list_version([("A", [{**line, **change}])]), version)
         self.assertNotEqual(gaps.list_version([("A", [line, line])]), version)
 
+    # src/host/left-out.json is the same list for the test site
+    def test_the_sites_list_is_what_the_program_writes_now(self):
+        self.assertEqual((ROOT / gaps.LIST).read_text(encoding="utf-8"), gaps.site_list(gaps.collect()),
+                         "run python3 pipeline/gaps.py --publish")
+
+    def test_the_sites_list_has_the_numbers_words_and_versions_of_the_teams_page(self):
+        data = json.loads((ROOT / gaps.LIST).read_text(encoding="utf-8"))
+        page = (ROOT / gaps.PAGE).read_text(encoding="utf-8")
+        rows = [f"| {line['number']} | {gaps.cell(line['say'])} | {line['page']} | {gaps.cell(line['quote'])} |"
+                for topic in data["topics"] for line in topic["lines"]]
+        self.assertEqual([row for row in page.splitlines() if re.match(r"\| \d", row)], rows)
+        for words in (data["purpose"], gaps.version_line(data["version"]), data["about"]):
+            self.assertIn(words, page)
+        for topic in data["topics"]:
+            self.assertIn(f"## {topic['name']}: {len(topic['lines'])} lines\n\n{topic['cpr']} · ", page)
+
+    def test_a_line_from_a_patient_case_carries_who_that_child_is(self):
+        data = json.loads(gaps.site_list(gaps.collect()))
+        for topic in data["topics"]:
+            cases = json.loads((ROOT / "sources" / topic["key"] / "cases.json").read_text(encoding="utf-8"))["cases"]
+            for line in topic["lines"]:
+                # The first case with the passage, as the list takes its words; a warning has no case
+                first = next((c for c in cases for m in c["must"]
+                              if m.get("not_drawn") and m.get("harm") == "high" and m["page"] == line["page"]
+                              and gaps.passage(gaps.plain(m["quote"])) == gaps.passage(line["quote"])), None)
+                self.assertEqual(line.get("case"), first and {"id": first["id"], "child": first["child"]})
+                if "this child" in f"{line['say']} {line['quote']} {line['not_drawn']}".lower():
+                    self.assertIsNotNone(first, f"{topic['name']} line {line['number']} does not say which child")
+
+    def test_a_planted_line_changes_the_sites_list(self):
+        with tempfile.TemporaryDirectory() as folder:
+            copy = Path(folder)
+            for path in [*ROOT.glob("sources/*/cases.json"), *ROOT.glob("content/*/*.json")]:
+                (copy / path.relative_to(ROOT)).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(path, copy / path.relative_to(ROOT))
+            path = copy / "sources" / TOPIC / "cases.json"
+            cases = json.loads(path.read_text(encoding="utf-8"))
+            cases["warnings"].append({"page": 99, "quote": "Planted words", "say": "Planted line",
+                                      "not_drawn": "planted", "harm": "high"})
+            path.write_text(json.dumps(cases), encoding="utf-8")
+            with mock.patch.object(gaps, "ROOT", copy):
+                planted = gaps.site_list(gaps.collect())
+        committed = (ROOT / gaps.LIST).read_text(encoding="utf-8")
+        self.assertNotEqual(planted, committed)
+        before, after = json.loads(committed), json.loads(planted)
+        self.assertNotEqual(after["version"], before["version"])
+        count = lambda data: sum(len(topic["lines"]) for topic in data["topics"])
+        self.assertEqual(count(after), count(before) + 1)
+        line = next(x for t in after["topics"] for x in t["lines"] if x["say"] == "Planted line")
+        # A line without a kind of warning stands under "other"
+        self.assertEqual((line["kind"], line["quote"], line["not_drawn"]), ("other", "Planted words", "planted"))
+
     def test_a_private_copy_is_never_written_inside_the_project(self):
         for folder in (ROOT, ROOT / "docs"):
             with self.subTest(folder), mock.patch.object(gaps, "write") as write:

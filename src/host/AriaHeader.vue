@@ -32,7 +32,7 @@ const subLinks = computed(() => [
   { label: 'Palliative Care', href: 'https://aria.stjude.org/care-book/palliative-care' },
   { label: 'Survivorship', href: 'https://nbhakta82.github.io/aria-survivorship/#/care-book/survivorship' }
 ])
-const ownPages = [{ label: 'Questions for experts', to: '/review' }, { label: 'Who is working', to: '/team' }]
+const ownPages = [{ label: 'Questions for experts', to: '/review' }, { label: 'What the drawings leave out', to: '/left-out' }, { label: 'Who is working', to: '/team' }]
 
 function print() {
   // let the menu close before the print dialogue takes the page

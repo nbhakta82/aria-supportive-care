@@ -7,6 +7,7 @@ const choices = [
   ...TOPICS.map((t) => ({ to: `/care-book/supportive-care/topics/${t.slug}`, icon: t.stage === 'pathway' ? 'fa-project-diagram' : 'fa-file-alt', title: `${t.name}: ${t.stage === 'pathway' ? 'the new pathway' : 'text pages'}`, text: `Built from CPR version ${t.info.version} (${t.info.updated}).` })),
   { to: '/care-book/supportive-care/by-cancer', icon: 'fa-ribbon', title: 'Supportive care by cancer', text: 'What each disease guideline says, and where it belongs.' },
   { to: '/review', icon: 'fa-check-double', title: 'Questions for experts', text: 'Clinical questions that wait for your answer.' },
+  { to: '/left-out', icon: 'fa-list-ul', title: 'What the drawings leave out', text: 'For expert review: what a pathway drawing does not say and could harm a child. A list to read, not a form.' },
   { to: '/team', icon: 'fa-users', title: 'Who is working', text: 'The people building and checking these pages.' }
 ]
 </script>
